@@ -7,3 +7,6 @@ html body header.tm-cinema .tmc-final-copy h1,html body header.tm-cinema .tmc-fi
 @media(max-width:600px){html body header.tm-cinema .tmc-question br{display:initial!important}html body header.tm-cinema .tmc-question{font-size:clamp(2.45rem,10.4vw,4rem)!important}}
 .tm-cinema[data-scene="2"] .tmc-space{opacity:1;transform:scale(1)}.tm-cinema[data-scene="2"] .tmc-earth{mask-image:linear-gradient(transparent 0%,#000 35%)}.tmc-horizon-flare{filter:blur(18px);opacity:.25!important;background:radial-gradient(ellipse,#d0faff88,transparent 65%);box-shadow:none}.tm-cinema:not([data-scene="0"]):not([data-scene="1"]) .tmc-horizon-flare{opacity:0!important}
 @media(prefers-reduced-motion:reduce){.tm-cinema *,.tm-cinema *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.tmc-replay{display:none!important}}
+
+/* Keep the presentation clock and visuals waiting for the loader and hero assets. */
+.tm-cinema.tmc-waiting :is(.tmc-world,.tmc-webgl,.tmc-story,.tmc-final-copy,.tmc-fallback-art,.tmc-client-icons,.tmc-chip-mark){opacity:0!important;transition:none!important}

@@ -4,7 +4,7 @@ Se reemplazó únicamente el hero de `index.html` y `en/index.html`. La siguient
 
 ## Secuencia
 
-0–1,5 s: Tierra nocturna y “El mundo cambió.”. 1,5–3 s: circuitos y procesador. 3–4,8 s: necesidades de los clientes, interfaces flotantes y conexiones. Desde 4,8 s se forma la composición final; queda disponible a los 6 s y permanece sin reinicio automático.
+La secuencia espera a que termine el preloader y se decodifiquen los fondos y las fuentes. Las escenas duran 4, 4 y 5 segundos; la escena final aparece a los 13 segundos y permanece disponible. El tiempo se pausa con la ventana oculta y no consume saltos largos de renderizado.
 
 Se puede saltar con el botón, Escape o al comenzar a hacer scroll. `sessionStorage` reproduce la intro una vez por sesión. Hay un botón discreto de reproducción. Movimiento reducido muestra directamente la escena final. El CTA funciona incluso sin JavaScript o WebGL mediante un respaldo SVG.
 
@@ -30,7 +30,7 @@ Fondos generados con la herramienta integrada imagegen, sin textos, logos ni int
 
 Reconstrucción: `node scripts/build-home-isotype.cjs` y `node scripts/build-home-cinema.cjs`. Verificación: `scripts/check-home-cinema.cjs` y `scripts/check-home-cinema-final.cjs`. Se comprueban 375, 768, 1024, 1440 y 1920 px; ambas versiones; secuencia, navegación, skip, Escape, sesión, scroll, movimiento reducido, respaldo estático, traducciones y pausa fuera de pantalla.
 
-No se publicaron los cambios.
+Publicada en GitHub Pages desde la rama main.
 
 ## Definición de las cuatro barras
 
@@ -43,3 +43,5 @@ No se publicaron los cambios.
 El reflejo móvil se integra en el shader de la propia superficie, sin una segunda cara superpuesta. El material utiliza reflejos del entorno en lugar de refracción de pantalla. Las luces del entorno tienen bordes suaves y los buffers de bloom usan RGBA8 sin multisampling para evitar artefactos de transparencia y compatibilidad.
 
 `scripts/check-home-logo-motion.cjs` captura seis posiciones del cursor durante la animación a 375 y 1440 px, comprueba errores de shaders, las cuatro barras y el CTA. Se revisaron las secuencias capturadas sin observar los cuadrados negros reportados.
+
+La prueba `scripts/check-home-cinema-timing.cjs` retiene el preloader y las descargas de fondos para verificar el arranque y los tiempos de lectura en ES/EN, desktop y mobile.
