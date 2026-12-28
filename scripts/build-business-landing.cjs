@@ -1,0 +1,28 @@
+const fs=require('node:fs'),path=require('node:path');
+const D=require('../js/business-data.js'),R=require('../js/marketing-landing-render.js'),Demo=require('../js/business-render.js'),Hero=require('../js/business-hero.js');
+const stamp='20261228-business-complete',root=path.resolve(__dirname,'..');
+function retarget(html,from,to){return html.replace(/\b(href|src)="([^"]+)"/g,(all,attr,raw)=>{if(/^(?:[a-z]+:|#|\/\/)/i.test(raw))return all;const url=new URL(raw,'https://local/'+from),relative=path.posix.relative(path.posix.dirname(to),url.pathname.slice(1));return `${attr}="${relative||'./'}${url.search}${url.hash}"`;});}
+for(const s of D.copy.es.specialties)fs.writeFileSync(path.join(root,'img/services/business-data',s.key+'.svg'),D.art(s.key).replace('viewBox=', 'width="180" height="180" viewBox='));
+for(const lang of ['es','en']){
+ const file=(lang==='en'?'en/':'')+'servicios/data-analytics.html',base=lang==='en'?'../../':'../',source=fs.readFileSync(path.join(root,file),'utf8'),homeFile=lang==='en'?'en/index.html':'index.html',home=fs.readFileSync(path.join(root,homeFile),'utf8');
+ const nav=source.match(/<nav\b[^>]*class="[^"]*tm-floating-nav[\s\S]*?<\/nav>/)?.[0];if(!nav)throw Error('Navigation not found');
+ let head=source.slice(0,source.indexOf('</head>'));
+ head=head.replace(/<link[^>]*rel="stylesheet"[^>]*>/g,'').replace(/<noscript id="seo-noscript">[\s\S]*?<\/noscript>/g,'');
+ const title=lang==='es'?'Business Consulting & Data: estrategia y analítica | TrendMakers':'Business Consulting & Data: strategy and analytics | TrendMakers',description=lang==='es'?D.copy.es.intro:D.copy.en.intro;
+ head=head.replace(/<title>[\s\S]*?<\/title>/,`<title>${R.esc(title)}</title>`).replace(/(<meta\b[^>]*(?:name="description"|property="og:description"|name="twitter:description")[^>]*content=")[^"]*/g,'$1'+R.esc(description)).replace(/(<meta\b[^>]*(?:property="og:title"|name="twitter:title")[^>]*content=")[^"]*/g,'$1'+R.esc(title));
+ head=head.replace(/(<script id="page-seo"[^>]*>)([\s\S]*?)(<\/script>)/,(all,a,json,z)=>{const d=JSON.parse(json);d.title=title;d.description=description;return a+JSON.stringify(d)+z;});
+ const preview='https://trendmakers.agency/img/services/business-consulting-dashboard.png';
+ head=head.replace(/https:\/\/trendmakers\.agency\/img\/(?:optimized\/web-ecommerce\.webp|services\/digital-development-app\.png)/g,preview).replace(/(<meta property="og:image:type" content=")[^"]*/,'$1image/png').replace(/(<meta property="og:image:width" content=")[^"]*/,(all,prefix)=>prefix+'1200').replace(/(<meta property="og:image:height" content=")[^"]*/,(all,prefix)=>prefix+'630');
+ head=head.replace(/(<meta (?:property="og:image"|property="og:image:secure_url"|name="twitter:image") content=")[^"]*/g,(all,prefix)=>prefix+preview);
+ const imageAlt=lang==='es'?'Dashboard de inteligencia comercial con datos ficticios':'Commercial intelligence dashboard with fictional data';
+ head=head.replace(/(<meta (?:property="og:image:alt"|name="twitter:image:alt") content=")[^"]*/g,'$1'+imageAlt);
+ head=head.replace(/(<script id="seo-entity-schema"[^>]*>)([\s\S]*?)(<\/script>)/,(all,a,json,z)=>{const d=JSON.parse(json);d['@graph']=d['@graph'].filter(e=>e['@type']!=='FAQPage');d['@graph'].forEach(e=>{if(e['@type']==='WebPage'){e.name=title;e.description=description;}if(e['@type']==='Service')e.description=description;if(e['@type']==='ImageObject'&&e['@id']?.endsWith('#image')){e.url=preview;e.width=1200;e.height=630;}});d['@graph'].push({'@type':'FAQPage','@id':'https://trendmakers.agency/'+file+'#faq',inLanguage:lang,mainEntity:D.copy[lang].faqs.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))});return a+JSON.stringify(d)+z;});
+ head=head.replace(/<script id="business-faq-schema"[^>]*>[\s\S]*?<\/script>/g,'');
+ head+=['fonts.css','social-footer.css','navigation.css','marketing-landing.css','business-data.css'].map(css=>`<link rel="stylesheet" href="${base}css/${css}?v=${stamp}">`).join('');
+ let footer=retarget(home.match(/<footer>[\s\S]*?<\/footer>/)[0],homeFile,file);
+ const c=D.copy[lang],linkBase=base+(lang==='en'?'en/':'');
+ footer=footer.replace('<footer>',`<footer><div class="ml-footer-top"><a href="${linkBase}index.html"><img src="${base}img/optimized/trendmakers-header.webp" alt="TrendMakers — Your Growth Partner" width="1024" height="229" loading="lazy"></a><a href="mailto:info@trendmakers.agency">info@trendmakers.agency</a></div><nav class="ml-footer-nav" aria-label="${lang==='es'?'Navegación del footer':'Footer navigation'}">${[[c.services,'servicios/'],[lang==='es'?'Equipo':'Team','equipo/'],[lang==='es'?'Academia':'Academy','academy/'],[c.contact,'index.html#contact-form']].map(([name,url])=>`<a href="${linkBase}${url}">${name}</a>`).join('')}</nav>`);
+ const scripts=['script.js','navigation.js','marketing-landing-data.js','marketing-landing-render.js','business-data.js','business-render.js','service-landing-ui.js','business-interactions.js','business-hero.js'].map(js=>`<script src="${base}js/${js}?v=${stamp}"></script>`).join('');
+ const output=head+`</head><body class="marketing-page bc-page"><div class="content">${nav}<main id="business-consulting" data-business-landing data-language="${lang}" data-base="${base}">${R.page(lang,base,D,Demo.demo).replace('<div class="hero-visual mp-stage" data-marketing-dashboard aria-label="Marketing performance dashboard"></div>','<div class="hero-visual bc-stage" data-business-dashboard aria-label="Business intelligence dashboard">'+Hero.render(c,lang)+'</div>').replace(/<section\b[^>]*id="casos"[^>]*>[\s\S]*?<\/section>/,Demo.feature(lang))}</main>${footer}</div>${scripts}</body></html>`;
+ fs.writeFileSync(path.join(root,file),output);console.log('Built '+file);
+}

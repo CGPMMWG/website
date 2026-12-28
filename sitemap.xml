@@ -37,18 +37,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/servicios/marketing-automation.html"/>
   </url>
   <url>
-    <loc>https://trendmakers.agency/servicios/branding-communication.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/servicios/branding-communication.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/servicios/branding-communication.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/servicios/branding-communication.html"/>
-  </url>
-  <url>
-    <loc>https://trendmakers.agency/en/servicios/branding-communication.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/servicios/branding-communication.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/servicios/branding-communication.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/servicios/branding-communication.html"/>
-  </url>
-  <url>
     <loc>https://trendmakers.agency/servicios/web-ecommerce.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/servicios/web-ecommerce.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/servicios/web-ecommerce.html"/>
@@ -147,6 +135,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/blog-email-marketing-automatizacion.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/blog-email-marketing-automatizacion.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/blog/blog-email-marketing-automatizacion.html"/>
+  </url>
+  <url>
+    <loc>https://trendmakers.agency/blog/seguimiento-leads-pymes.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/seguimiento-leads-pymes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
+  </url>
+  <url>
+    <loc>https://trendmakers.agency/en/blog/seguimiento-leads-pymes.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/seguimiento-leads-pymes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
   </url>
   <url>
     <loc>https://trendmakers.agency/blog/blog-errores-marketing.html</loc>
@@ -328,27 +328,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/academy-cursos/academy-webs-que-convierten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/academy-cursos/academy-webs-que-convierten.html"/>
   </url>
-  <url><loc>https://trendmakers.agency/blog/cybermonday-historia-beneficios-empresas.html</loc><lastmod>2026-11-04</lastmod></url>
   <url>
-    <loc>https://trendmakers.agency/blog/seguimiento-leads-pymes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/seguimiento-leads-pymes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
+    <loc>https://trendmakers.agency/blog/cybermonday-historia-beneficios-empresas.html</loc>
+
   </url>
   <url>
-    <loc>https://trendmakers.agency/en/blog/seguimiento-leads-pymes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/seguimiento-leads-pymes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/blog/seguimiento-leads-pymes.html"/>
+    <loc>https://trendmakers.agency/academy-cursos/academy-automatizacion-procesos-comerciales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/academy-cursos/academy-automatizacion-procesos-comerciales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/academy-cursos/academy-automatizacion-procesos-comerciales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/academy-cursos/academy-automatizacion-procesos-comerciales.html"/>
   </url>
-<url><loc>https://trendmakers.agency/blog/guia-marketing-pymes.html</loc><lastmod>2026-11-26</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/guia-marketing-pymes.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/guia-marketing-pymes.html"/></url>
-<url><loc>https://trendmakers.agency/en/blog/guia-marketing-pymes.html</loc><lastmod>2026-11-26</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/guia-marketing-pymes.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/guia-marketing-pymes.html"/></url>
-<url><loc>https://trendmakers.agency/blog/digital-marketing-for-pymes.html</loc><lastmod>2026-11-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/digital-marketing-for-pymes.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/digital-marketing-for-pymes.html"/></url>
-<url><loc>https://trendmakers.agency/en/blog/digital-marketing-for-pymes.html</loc><lastmod>2026-11-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/digital-marketing-for-pymes.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/digital-marketing-for-pymes.html"/></url>
-<url><loc>https://trendmakers.agency/blog/marketing-para-pymes-con-acciones-concretas.html</loc><lastmod>2026-11-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/marketing-para-pymes-con-acciones-concretas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/marketing-para-pymes-con-acciones-concretas.html"/></url>
-<url><loc>https://trendmakers.agency/en/blog/marketing-para-pymes-con-acciones-concretas.html</loc><lastmod>2026-11-27</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/marketing-para-pymes-con-acciones-concretas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/marketing-para-pymes-con-acciones-concretas.html"/></url>
-<url><loc>https://trendmakers.agency/blog/marketing-para-pymes-acciones-concretas-para-crecer-es.html</loc><lastmod>2026-11-28</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/marketing-para-pymes-acciones-concretas-para-crecer-es.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/marketing-para-pymes-acciones-concretas-para-crecer-es.html"/></url>
-<url><loc>https://trendmakers.agency/en/blog/marketing-para-pymes-acciones-concretas-para-crecer-es.html</loc><lastmod>2026-11-28</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/marketing-para-pymes-acciones-concretas-para-crecer-es.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/marketing-para-pymes-acciones-concretas-para-crecer-es.html"/></url>
-<url><loc>https://trendmakers.agency/blog/reportaje-trendmakers-inversion-marketing-aplicaciones-argentina.html</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/reportaje-trendmakers-inversion-marketing-aplicaciones-argentina.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/reportaje-trendmakers-inversion-marketing-aplicaciones-argentina.html"/></url>
-<url><loc>https://trendmakers.agency/en/blog/reportaje-trendmakers-inversion-marketing-aplicaciones-argentina.html</loc><lastmod>2026-12-09</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/blog/reportaje-trendmakers-inversion-marketing-aplicaciones-argentina.html"/><xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/blog/reportaje-trendmakers-inversion-marketing-aplicaciones-argentina.html"/></url>
+  <url>
+    <loc>https://trendmakers.agency/en/academy-cursos/academy-automatizacion-procesos-comerciales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trendmakers.agency/academy-cursos/academy-automatizacion-procesos-comerciales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trendmakers.agency/en/academy-cursos/academy-automatizacion-procesos-comerciales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trendmakers.agency/academy-cursos/academy-automatizacion-procesos-comerciales.html"/>
+  </url>
 </urlset>

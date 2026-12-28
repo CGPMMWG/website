@@ -132,8 +132,15 @@
   function choose(accepted) { apply(save(accepted)); hide(); }
   window.TrendMakersConsent = {read: read, open: function () { if (banner) show(); }};
   function init() {
-    var en = document.documentElement.lang === 'en';
-    var text = en ? {
+    // Old static English snapshots included a rendered, inert copy of this UI.
+    // Only the live controls below may manage the stored choice.
+    document.querySelectorAll('.tm-consent').forEach(function (el) { el.remove(); });
+    document.querySelectorAll('.tm-privacy-links').forEach(function (el) {
+      el.querySelectorAll('.tm-footer-social-inline').forEach(function (social) { document.body.appendChild(social); });
+      el.remove();
+    });
+    document.querySelectorAll('link[href*="css/consent.css"]').forEach(function (el) { el.remove(); });
+    function labels() { return document.documentElement.lang === 'en' ? {
       title: 'Your privacy matters',
       body: 'With your permission, we use Google Analytics to measure visits and improve this website. Optional analytics stays off unless you accept. You can change your choice at any time.',
       accept: 'Accept analytics', reject: 'Reject analytics', privacy: 'Privacy notice', prefs: 'Cookie preferences', close: 'Close',
@@ -143,9 +150,10 @@
       body: 'Con tu permiso, usamos Google Analytics para medir visitas y mejorar el sitio. La analítica opcional queda apagada si no aceptás. Podés cambiar tu elección en cualquier momento.',
       accept: 'Aceptar analítica', reject: 'Rechazar analítica', privacy: 'Aviso de privacidad', prefs: 'Preferencias de cookies', close: 'Cerrar',
       path: '/privacy.html'
-    };
+    }; }
+    var text = labels();
     var style = document.createElement('link');
-    style.rel = 'stylesheet'; style.href = new URL('css/consent.css?v=20261014-local-paths', consentRoot).href;
+    style.rel = 'stylesheet'; style.href = new URL('css/consent.css?v=20261226-single-consent', consentRoot).href;
     document.head.appendChild(style);
     banner = document.createElement('section');
     banner.className = 'tm-consent'; banner.hidden = true;
@@ -173,6 +181,16 @@
     var socialLinks = document.querySelector('body > .tm-footer-social-inline');
     if (socialLinks) footer.insertBefore(socialLinks, legal);
     document.body.appendChild(footer);
+    function updateLanguage() {
+      var current = labels();
+      banner.setAttribute('aria-label', current.title);
+      heading.textContent = current.title; body.textContent = current.body;
+      accept.textContent = current.accept; reject.textContent = current.reject;
+      close.textContent = current.close; prefs.textContent = current.prefs;
+      more.textContent = current.privacy; policy.textContent = current.privacy;
+      more.href = policy.href = new URL(current.path.replace(/^\//, ''), consentRoot).href;
+    }
+    new MutationObserver(updateLanguage).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
     banner.addEventListener('keydown', function (event) { if (event.key === 'Escape' && read()) hide(); });
     var choice = read();
     apply(choice);

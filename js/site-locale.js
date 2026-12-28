@@ -91,7 +91,7 @@
     icon.rel = 'icon';
     icon.type = 'image/png';
     icon.sizes = '192x192';
-    icon.href = '/favicon.png';
+    icon.href = new URL('../favicon.png', document.currentScript.src).href;
     document.head.appendChild(icon);
   }
 })();

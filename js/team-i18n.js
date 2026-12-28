@@ -1,218 +1,65 @@
-﻿// Lightweight i18n for /equipo/ (ES/EN)
-(function(){
-  const copy = {
-    es: {
-      heroTitle: "Mentes estratégicas que convierten visión en crecimiento.",
-      heroTagline: "Estrategia, creatividad, datos y tecnología alineados para escalar tu marca con foco en resultados.",
-      heading: "Nuestro equipo",
-      subtitle: "Talento multidisciplinario para estrategia, datos, tecnología y ejecución.",
-      back: "&#8592; Volver",
-      credHeading: "Sumate a nuestro equipo",
-      credTitle: "¿Te interesa trabajar con nosotros?",
-      credText: "En TrendMakers buscamos profesionales con experiencia que quieran formar parte de una agencia de marketing y tecnología que opera con estándares de calidad a nivel internacional.<br><br>Trabajamos con procesos claros, enfoque en datos y una cultura colaborativa, acompañando el crecimiento de marcas que buscan escalar de manera sostenible. Si tenés experiencia en marketing, datos, tecnología, diseño o áreas afines y te motiva crecer en un entorno dinámico, profesional y en constante evolución, nos interesa conocerte.",
-      credEmail: "talent@trendmakers.agency",
-      cards: [
-        ["Consultores en Marketing", "Diseñan roadmaps y definen objetivos de negocio medibles."],
-        ["Diseñadores UX/UI, Gráficos y Multimedia", "Construyen experiencias visuales consistentes y orientadas a conversión."],
-        ["Analistas de Datos", "Transforman métricas en decisiones accionables y dashboards en tiempo real."],
-        ["Especialistas en Campañas Digitales", "Operan y optimizan medios para maximizar ROAS y volumen de leads."],
-        ["Desarrolladores Web", "Implementan sitios y productos digitales de alto rendimiento y seguridad."],
-        ["Especialistas en SEO", "Escalan visibilidad orgánica con contenido, técnica y autoridad."],
-        ["Especialistas en Business Intelligence", "Modelan datos para detectar oportunidades y priorizar decisiones."],
-        ["Community Managers", "Gestionan comunidades y reputación para impulsar engagement."]
-      ],
-      ctaTitle: "¿Listo para sumar a este equipo a tu crecimiento?",
-      ctaText: "Contanos tu proyecto y te proponemos un plan con especialistas dedicados.",
-      ctaButton: "Hablemos",
-      operatingEyebrow: "Modelo operativo",
-      operatingTitle: "Talento multidisciplinario.<br>Ejecuci&oacute;n integrada.",
-      operatingSubtitle: "Un equipo especializado que integra estrategia, datos, creatividad y tecnolog&iacute;a para escalar negocios con estructura y precisi&oacute;n.",
-      operatingSupport: "Trabajamos como una extensi&oacute;n de tu negocio: diagnosticamos oportunidades, priorizamos acciones y ejecutamos con foco en indicadores comerciales reales.",
-      operatingCards: [
-        ["Estrategia &amp; Crecimiento", "Consultores en marketing y performance que dise&ntilde;an roadmaps claros y objetivos de negocio medibles. Ordenamos prioridades para que cada acci&oacute;n tenga impacto comercial."],
-        ["Dise&ntilde;o Digital &amp; Desarrollo Web", "Dise&ntilde;adores UX/UI, visuales, multimedia y desarrolladores web enfocados en conversi&oacute;n, usabilidad, rendimiento y consistencia de marca. Creamos activos digitales pensados para escalar."],
-        ["Datos &amp; Business Intelligence", "Analistas de datos y especialistas en BI que transforman m&eacute;tricas en informaci&oacute;n accionable para la toma de decisiones. Convertimos performance, clientes y canales en aprendizaje continuo."],
-        ["Activaci&oacute;n &amp; Performance", "Especialistas en campa&ntilde;as digitales, SEO y contenidos orientados a resultados sostenibles y escalables. Probamos, medimos y optimizamos para mejorar volumen, eficiencia y calidad de leads."]
-      ]
-    },
-    en: {
-      heroTitle: "Strategic minds that turn vision into growth.",
-      heroTagline: "Strategy, creativity, data, and technology aligned to scale your brand with a focus on results.",
-      heading: "Our Team",
-      subtitle: "Multidisciplinary talent across strategy, data, technology, and execution.",
-      back: "&#8592; Back",
-      credHeading: "Join our team",
-      credTitle: "Interested in working with us?",
-      credText: "At TrendMakers, we are looking for experienced professionals who want to be part of a marketing and technology agency operating under international quality standards.<br><br>We work with clear processes, a data-driven mindset, and a collaborative culture, supporting the sustainable growth of ambitious brands. If you have experience in marketing, data, technology, design, or related fields and are motivated to grow within a dynamic, professional, and evolving environment, we’d love to hear from you.",
-      credEmail: "talent@trendmakers.agency",
-      cards: [
-        ["Marketing Consultants", "Design roadmaps and define measurable business objectives."],
-        ["UX/UI, Graphic & Multimedia Designers", "Build consistent, conversion-focused visual experiences."],
-        ["Data Analysts", "Turn metrics into actionable insights and real-time dashboards."],
-        ["Digital Campaign Specialists", "Manage and optimize media to maximize ROAS and lead volume."],
-        ["Web Developers", "Deliver high-performance, secure websites and digital products."],
-        ["SEO Specialists", "Scale organic visibility through content, technical optimization, and authority."],
-        ["Business Intelligence Specialists", "Model data to identify opportunities and prioritize decisions."],
-        ["Community Managers", "Manage communities and brand reputation to drive engagement."]
-      ],
-      ctaTitle: "Ready to add this team to your growth?",
-      ctaText: "Tell us about your project and we’ll propose a plan with dedicated specialists.",
-      ctaButton: "Let’s talk",
-      operatingEyebrow: "Operating model",
-      operatingTitle: "Multidisciplinary talent.<br>Integrated execution.",
-      operatingSubtitle: "A specialized team bringing together strategy, data, creativity, and technology to scale businesses with structure and precision.",
-      operatingSupport: "We work as an extension of your business: diagnosing opportunities, prioritizing actions, and executing against real commercial indicators.",
-      operatingCards: [
-        ["Strategy &amp; Growth", "Marketing and performance consultants who design clear roadmaps and measurable business objectives. We organize priorities so every action has commercial impact."],
-        ["Digital Design &amp; Web Development", "UX/UI, visual, and multimedia designers together with web developers focused on conversion, usability, performance, and brand consistency."],
-        ["Data &amp; Business Intelligence", "Data analysts and BI specialists who turn metrics into actionable information for decision-making and continuous learning."],
-        ["Activation &amp; Performance", "Digital campaign, SEO, and content specialists focused on sustainable, scalable results. We test, measure, and optimize continuously."]
-      ]
-    }
-  };
+/* Shared team page copy and renderer for static ES/EN pages. */
+(function(root,factory){
+ const api=factory();
+ if(typeof module==='object'&&module.exports)module.exports=api;
+ if(!root?.document)return;
+ const base=new URL('../',document.currentScript.src).href;
+ function apply(){
+  const lang=document.documentElement.lang==='en'?'en':'es',main=document.getElementById('equipo');
+  if(main&&main.dataset.teamLanguage!==lang){main.innerHTML=api.render(lang,base,root.TMTeamConfig||{});main.dataset.teamLanguage=lang;}
+  api.enhance();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
+ new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})(typeof window==='undefined'?null:window,function(){
+ const copy={
+  es:{intro:'Miradas distintas. Una dirección compartida. Integramos negocios, marketing y tecnología para entender los desafíos y trabajar con una visión de conjunto.',heroLink:'Conocé cómo pensamos',scroll:'Explorá nuestro equipo',expertise:'Nuestras disciplinas',expertiseIntro:'Conocimiento especializado. Criterio compartido.',expertiseText:'Distintas especialidades que se complementan para conectar las decisiones con la ejecución.',
+   disciplines:[['Marketing & Growth','Estrategia, creatividad y conocimiento del cliente.',['Growth Strategy','Performance Marketing','Brand Strategy','Content & Communication']],['Digital Development','Diseño y desarrollo con foco en las necesidades del negocio.',['Web Development','Software Development','UX/UI Design','E-Commerce']],['Business Consulting & Data','Visión de negocio y análisis para dar contexto a las decisiones.',['Business Strategy','Financial Analysis','Business Intelligence','Process Optimization']],['AI & Automation','Criterio técnico y procesos para aplicar inteligencia artificial.',['Artificial Intelligence','Workflow Automation','AI Agents','Systems Integration']]],
+   culture:'Nuestra cultura',cultureTitle:'Una forma compartida de hacer las cosas.',principles:[['Business First','Cada decisión comienza entendiendo el negocio.'],['Think Beyond','Cuestionamos lo establecido y exploramos nuevas posibilidades.'],['Driven by Data','Fundamentamos nuestras decisiones en evidencia.'],['Take Ownership','Asumimos la responsabilidad de nuestro trabajo.']],
+   ecosystem:'Nuestro ecosistema tecnológico',ecosystemTitle:'Herramientas que conectan nuestras capacidades.',ecosystemText:'Tecnologías que utilizamos en nuestro trabajo, según las necesidades de cada proyecto.',leadership:'Nuestro liderazgo',founderAlt:'Retrato de Matías Gottler, fundador y director de TrendMakers',
+   bio:['Contador Público y Licenciado en Administración, con más de seis años de experiencia profesional en consultoría, finanzas y transformación empresarial.','Su experiencia en firmas multinacionales como EY y PwC combina consultoría, análisis financiero y optimización de procesos dentro de entornos corporativos.','Actualmente lidera TrendMakers con foco en la adopción de nuevas tecnologías y su aplicación práctica a los negocios, integrando estrategia, marketing, inteligencia artificial y automatización.'],linkedin:'Perfil de Matías Gottler en LinkedIn',people:'Las personas detrás de TrendMakers',peopleTitle:'El valor está en cómo trabajamos juntos.',peopleText:'Colaboramos desde distintas disciplinas, compartimos conocimientos y conectamos perspectivas para abordar cada desafío con una mirada más completa.',teamAlt:'Equipo de TrendMakers trabajando en conjunto',abstractAlt:'Composición abstracta de líneas que convergen en una visión compartida',careerText:'Buscamos profesionales con curiosidad y criterio en negocios, marketing, creatividad y tecnología. Si compartís nuestra forma de pensar, nos gustaría conocerte.',careerCta:'Sumate a nuestro equipo',metaTitle:'Equipo y liderazgo | TrendMakers',metaDescription:'Conocé las disciplinas, la cultura y el liderazgo de TrendMakers. Un equipo que integra negocios, marketing, datos y tecnología con una visión compartida.'},
+  en:{intro:'Different perspectives. A shared direction. We bring business, marketing and technology together to understand challenges and work with a broader view.',heroLink:'Discover how we think',scroll:'Explore our team',expertise:'Our disciplines',expertiseIntro:'Specialist knowledge. Shared judgment.',expertiseText:'Complementary disciplines that connect decisions with execution.',
+   disciplines:[['Marketing & Growth','Strategy, creativity and an understanding of customers.',['Growth Strategy','Performance Marketing','Brand Strategy','Content & Communication']],['Digital Development','Design and development focused on business needs.',['Web Development','Software Development','UX/UI Design','E-Commerce']],['Business Consulting & Data','Business perspective and analysis to inform decisions.',['Business Strategy','Financial Analysis','Business Intelligence','Process Optimization']],['AI & Automation','Technical judgment and processes to put AI to work.',['Artificial Intelligence','Workflow Automation','AI Agents','Systems Integration']]],
+   culture:'Our culture',cultureTitle:'A shared approach to the way we work.',principles:[['Business First','Every decision starts with understanding the business.'],['Think Beyond','We question assumptions and explore new possibilities.'],['Driven by Data','We ground our decisions in evidence.'],['Take Ownership','We take responsibility for our work.']],ecosystem:'Our technology ecosystem',ecosystemTitle:'Tools that connect our capabilities.',ecosystemText:'Technologies we use in our work, according to the needs of each project.',leadership:'Our leadership',founderAlt:'Portrait of Matías Gottler, founder and managing director of TrendMakers',
+   bio:['A Public Accountant and Business Administration graduate with more than six years of professional experience in consulting, finance and business transformation.','His experience at multinational firms such as EY and PwC combines consulting, financial analysis and process optimization within corporate environments.','He now leads TrendMakers with a focus on adopting new technologies and applying them to business needs, bringing together strategy, marketing, artificial intelligence and automation.'],linkedin:'Matías Gottler’s LinkedIn profile',people:'The people behind TrendMakers',peopleTitle:'Our strength is in how we work together.',peopleText:'We collaborate across disciplines, share knowledge and connect perspectives to approach each challenge with a more complete view.',teamAlt:'The TrendMakers team working together',abstractAlt:'Abstract composition of lines converging around a shared vision',careerText:'We welcome curious, thoughtful professionals in business, marketing, creativity and technology. If you share our approach, we would like to get to know you.',careerCta:'Join our team',metaTitle:'Team & Leadership | TrendMakers',metaDescription:'Meet the disciplines, culture and leadership behind TrendMakers. A team connecting business, marketing, data and technology through a shared vision.'}
+ };
 
-  const ids = {
-    heroTitle: "team-hero-title",
-    heroTagline: "team-hero-tagline",
-    heading: "team-heading",
-    subtitle: "team-subtitle",
-    backBtn: "team-back-btn",
-    ctaTitle: "team-cta-title",
-    ctaText: "team-cta-text",
-    ctaButton: "team-cta-button",
-    credTitle: "team-cred-title",
-    credText: "team-cred-text",
-    credEmail: "team-cred-email",
-    credHeading: "team-cred-heading"
-  };
-
-  function setText(id, text){
-    const el = document.getElementById(id);
-    if (el && text !== undefined) el.innerHTML = text;
-  }
-
-  function applyTeamLang(lang){
-    const l = (lang === "en") ? "en" : "es";
-    const t = copy[l];
-    if (!t) return;
-
-    setText(ids.heroTitle, t.heroTitle);
-    setText(ids.heroTagline, t.heroTagline);
-    setText(ids.heading, t.heading);
-    setText(ids.subtitle, t.subtitle);
-
-    t.cards.forEach((pair, idx) => {
-      const [title, body] = pair;
-      setText(`team-card${idx+1}-title`, title);
-      setText(`team-card${idx+1}-text`, body);
-    });
-
-    setText(ids.ctaTitle, t.ctaTitle);
-    setText(ids.ctaText, t.ctaText);
-    setText(ids.ctaButton, t.ctaButton);
-    setText(ids.backBtn, t.back);
-    setText(ids.credTitle, t.credTitle);
-    setText(ids.credText, t.credText);
-    setText(ids.credHeading, t.credHeading);
-    setText("operating-eyebrow", t.operatingEyebrow);
-    setText("operating-title", t.operatingTitle);
-    setText("operating-subtitle", t.operatingSubtitle);
-    setText("operating-support", t.operatingSupport);
-    t.operatingCards.forEach((pair, idx) => {
-      setText(`operating-card${idx + 1}-title`, pair[0]);
-      setText(`operating-card${idx + 1}-text`, pair[1]);
-    });
-    const email = document.getElementById(ids.credEmail);
-    if (email) {
-      email.innerHTML = t.credEmail;
-      email.setAttribute("href", "mailto:" + t.credEmail);
-    }
-  }
-
-  // Apply on initial load
-  document.addEventListener("DOMContentLoaded", function(){
-    const initial = (typeof getRequestedLanguage === "function" && getRequestedLanguage()) || "es";
-    applyTeamLang(initial);
-  });
-
-  // Hook into global setLanguage if present
-  if (typeof window !== "undefined" && typeof window.setLanguage === "function" && !window.__teamLangWrapped){
-    const _orig = window.setLanguage;
-    window.setLanguage = function(lang){
-      _orig(lang);
-      applyTeamLang(lang);
-    };
-    window.__teamLangWrapped = true;
-  } else if (typeof window !== "undefined" && !window.setLanguage) {
-    // Fallback: expose minimal setter
-    window.setLanguage = function(lang){ applyTeamLang(lang); };
-  }
-})();
-
-// Leaner team-page copy override.
-(function(){
-  const lean = {
-    es: {
-      heading: "",
-      subtitle: "Estrategia, datos y ejecuci&oacute;n en una sola mesa.",
-      cards: [
-        ["Strategy", "Roadmaps, prioridades y foco comercial para ordenar el crecimiento sin perder velocidad."],
-        ["Design", "Experiencias visuales consistentes que hacen simple entender, confiar y convertir."],
-        ["Data", "M&eacute;tricas accionables para leer oportunidades, fricciones y pr&oacute;ximos pasos."],
-        ["Performance", "Medios, audiencias y conversi&oacute;n optimizados con aprendizaje continuo."],
-        ["Web", "Sitios, landings y productos r&aacute;pidos, seguros y preparados para escalar."],
-        ["SEO", "Arquitectura, contenido y t&eacute;cnica para construir tracci&oacute;n org&aacute;nica sostenible."],
-        ["BI", "Dashboards y modelos que convierten datos dispersos en decisiones claras."],
-        ["Social", "Comunidad, narrativa y reputaci&oacute;n para sostener presencia de marca."]
-      ]
-    },
-    en: {
-      heading: "",
-      subtitle: "Strategy, data and execution at one table.",
-      cards: [
-        ["Strategy", "Roadmaps, priorities, and commercial focus to organize growth without losing speed."],
-        ["Design", "Consistent visual experiences that make it easier to understand, trust, and convert."],
-        ["Data", "Actionable metrics to read opportunities, friction points, and next steps."],
-        ["Performance", "Media, audiences, and conversion optimized through continuous learning."],
-        ["Web", "Fast, secure websites, landing pages, and products built to scale."],
-        ["SEO", "Architecture, content, and technical foundations for sustainable organic traction."],
-        ["BI", "Dashboards and models that turn scattered data into clear decisions."],
-        ["Social", "Community, narrative, and reputation to sustain brand presence."]
-      ]
-    }
-  };
-
-  function setText(id, text) {
-    const el = document.getElementById(id);
-    if (el) el.innerHTML = text;
-  }
-
-  function applyLean(lang) {
-    const t = lean[lang === "en" ? "en" : "es"];
-    setText("team-heading", t.heading);
-    setText("team-subtitle", t.subtitle);
-    t.cards.forEach((pair, idx) => {
-      setText(`team-card${idx + 1}-title`, pair[0]);
-      setText(`team-card${idx + 1}-text`, pair[1]);
-    });
-  }
-
-  document.addEventListener("DOMContentLoaded", function(){
-    const lang = (typeof getRequestedLanguage === "function" && getRequestedLanguage()) || "es";
-    window.setTimeout(() => applyLean(lang), 0);
-  });
-
-  const wrap = function(){
-    if (!window.setLanguage || window.__teamLeanWrapped) return;
-    const original = window.setLanguage;
-    window.setLanguage = function(lang) {
-      original(lang);
-      applyLean(lang);
-    };
-    window.__teamLeanWrapped = true;
-  };
-
-  document.addEventListener("DOMContentLoaded", wrap);
-  wrap();
-})();
-
+ const ui={
+  es:{hero:'Mentes distintas.<br><em>Una visión.</em>',vision:'UNA<br>VISIÓN.',business:'NEGOCIOS',technology:'TECNOLOGÍA',sections:['NUESTRAS DISCIPLINAS','NUESTRO ADN','ECOSISTEMA TECNOLÓGICO','LIDERAZGO','NUESTRO EQUIPO','OPORTUNIDADES'],role:'Fundador y director general',tags:['Estrategia de negocios','Finanzas','IA y automatización','Transformación digital'],careers:'Las grandes ideas<br>crecen <em>en equipo.</em>'},
+  en:{hero:'Different minds.<br><em>One vision.</em>',vision:'ONE<br>VISION.',business:'BUSINESS',technology:'TECHNOLOGY',sections:['OUR EXPERTISE','OUR DNA','TECHNOLOGY ECOSYSTEM','LEADERSHIP','OUR TEAM','CAREERS'],role:'Founder & Managing Director',tags:['Business Strategy','Finance','AI & Automation','Digital Transformation'],careers:'Great things<br>happen <em>together.</em>'}
+ };
+ copy.es.disciplines.forEach((d,i)=>d[2]=[
+  ['Estrategia de crecimiento','Marketing de resultados','Estrategia de marca','Contenido y comunicación'],
+  ['Desarrollo web','Desarrollo de software','Diseño UX/UI','Comercio electrónico'],
+  ['Estrategia de negocios','Análisis financiero','Inteligencia de negocios','Optimización de procesos'],
+  ['Inteligencia artificial','Automatización de procesos','Agentes de IA','Integración de sistemas']
+ ][i]);
+ copy.es.principles.forEach((p,i)=>p[0]=['El negocio primero','Pensar más allá','Decidir con datos','Asumir el compromiso'][i]);
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const arrow='<span aria-hidden="true">↗</span>';
+ const paths=['<path d="M4 19V9m8 10V5m8 14V2M3 5l5-3 6 1 7-2"/>','<path d="m8 5-6 7 6 7m8-14 6 7-6 7M14 3l-4 18"/>','<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12m5-4h4m-4-4h4"/>','<circle cx="12" cy="12" r="4"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6M5 5l4 4m6 6 4 4M5 19l4-4m6-6 4-4"/>'];
+ const icon=i=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[i]}</svg>`;
+ const tools=[['googleanalytics','Google Analytics'],['googleads','Google Ads'],['meta','Meta'],['microsoft','Microsoft'],['powerbi','Power BI'],['python','Python'],['openai','OpenAI'],['n8n','n8n'],['github','GitHub']];
+ function graphic(i){
+  const art=['<path d="M25 130h270M45 130V96m48 34V74m48 56V53m48 77V30m48 100V16m-202 71 61-25 48 4 65-42 64-8"/><circle cx="209" cy="24" r="5"/>','<rect x="37" y="26" width="246" height="122" rx="7"/><path d="M37 51h246M52 39h3m9 0h3m9 0h3m18 34L78 94l19 21m119-42 19 21-19 21m-42-50-18 60"/>','<rect x="39" y="25" width="242" height="123" rx="6"/><path d="M39 55h242M123 55v93M144 126v-21m30 21V86m30 40V75m30 51V67M59 78h43M59 99h29M59 120h37"/>','<circle cx="160" cy="86" r="27"/><circle cx="160" cy="86" r="8"/><circle cx="62" cy="42" r="9"/><circle cx="260" cy="42" r="9"/><circle cx="62" cy="132" r="9"/><circle cx="260" cy="132" r="9"/><path d="m70 46 65 29m50 0 67-29m-182 82 65-31m50 0 67 31"/>'];
+  return `<svg class="tm-discipline-art" viewBox="0 0 320 174" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">${art[i]}</svg>`;
+ }
+ function render(lang,base,config={}){
+  const t=copy[lang==='en'?'en':'es'],u=ui[lang==='en'?'en':'es'],asset=name=>esc(base+'img/team/'+name);
+  const linkedin=/^https:\/\/(?:www\.)?linkedin\.com\/in\//.test(config.founderLinkedIn||'')?`<a class="tm-founder-link" href="${esc(config.founderLinkedIn)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t.linkedin)}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.4 8H2v14h3.4V8ZM3.7 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM22 13.7C22 9.5 19.8 8 17.3 8c-2 0-3.1 1.1-3.6 1.9V8H10v14h3.7v-7.8c0-2.1 1.3-2.9 2.4-2.9 1.2 0 2.2.7 2.2 2.9V22H22v-8.3Z"/></svg>LinkedIn ${arrow}</a>`:'';
+  const members=(config.members||[]).filter(m=>m.name&&m.role&&m.photo).map(m=>`<article class="tm-member"><img src="${esc(m.photo)}" alt="${esc(m.name)}" width="480" height="600" loading="lazy"><h3>${esc(m.name)}</h3><p>${esc(m.role)}</p>${/^https:\/\/.*linkedin\.com\//.test(m.linkedin||'')?`<a href="${esc(m.linkedin)}" target="_blank" rel="noopener noreferrer">LinkedIn ${arrow}</a>`:''}</article>`).join('');
+  return `<section class="tm-team-hero" aria-labelledby="team-hero-title"><div class="tm-team-wrap tm-hero-layout"><div class="tm-hero-copy"><p class="tm-team-eyebrow"><span>01 /</span> TRENDMAKERS — YOUR GROWTH PARTNER</p><h1 id="team-hero-title">${u.hero}</h1><p class="tm-team-lead">${t.intro}</p><a class="tm-team-text-link" href="#expertise">${t.heroLink} ${arrow}</a></div><div class="tm-vision-art" aria-hidden="true"><div class="tm-orbit tm-orbit-one"></div><div class="tm-orbit tm-orbit-two"></div><div class="tm-orbit tm-orbit-three"></div><span class="tm-vision-core"></span><span class="tm-vision-word">${u.vision}</span><span class="tm-orbit-label tm-label-one">${u.business}</span><span class="tm-orbit-label tm-label-two">MARKETING</span><span class="tm-orbit-label tm-label-three">${u.technology}</span></div><a class="tm-team-scroll" href="#expertise"><span aria-hidden="true">↓</span> ${t.scroll}</a></div></section>
+  <section class="tm-team-section tm-expertise" id="expertise" aria-labelledby="team-expertise-title"><div class="tm-team-wrap"><div class="tm-section-heading tm-reveal"><p class="tm-team-eyebrow"><span>02 /</span> ${u.sections[0]}</p><h2 id="team-expertise-title">${t.expertise}</h2><div><p class="tm-section-intro">${t.expertiseIntro}</p><p>${t.expertiseText}</p></div></div><div class="tm-discipline-grid">${t.disciplines.map(([title,desc,skills],i)=>`<article class="tm-discipline tm-reveal"><div class="tm-discipline-top"><span class="tm-discipline-number">0${i+1}</span>${graphic(i)}</div><h3>${esc(title)}</h3><p class="tm-discipline-description">${desc}</p><ul class="tm-specialties">${skills.map(s=>`<li>${s}</li>`).join('')}</ul></article>`).join('')}</div></div></section>
+  <section class="tm-team-section tm-culture" aria-labelledby="team-culture-title"><div class="tm-team-wrap"><div class="tm-culture-heading tm-reveal"><p class="tm-team-eyebrow"><span>03 /</span> ${u.sections[1]} — ${t.culture}</p><h2 id="team-culture-title">${t.cultureTitle}</h2></div><div class="tm-principles">${t.principles.map(([title,text],i)=>`<article class="tm-principle tm-reveal">${icon(i)}<h3>${title}</h3><p>${text}</p></article>`).join('')}</div></div></section>
+  <section class="tm-team-section tm-ecosystem" aria-labelledby="team-ecosystem-title"><div class="tm-team-wrap"><div class="tm-section-heading tm-reveal"><p class="tm-team-eyebrow"><span>04 /</span> ${u.sections[2]}</p><h2 id="team-ecosystem-title">${t.ecosystem}</h2><div><p class="tm-section-intro">${t.ecosystemTitle}</p><p>${t.ecosystemText}</p></div></div><ul class="tm-tools">${tools.map(([file,name])=>`<li class="tm-tool tm-reveal"><img src="${asset('logos/'+file+'.svg')}" alt="${name}" width="40" height="40" loading="lazy"><span>${name}</span></li>`).join('')}</ul></div></section>
+  <section class="tm-team-section tm-leadership" aria-labelledby="team-leadership-title"><div class="tm-team-wrap"><p class="tm-team-eyebrow tm-reveal"><span>05 /</span> ${u.sections[3]} — ${t.leadership}</p><div class="tm-founder-layout"><figure class="tm-founder-photo tm-reveal"><img src="${asset('founder.webp')}" alt="${esc(t.founderAlt)}" width="676" height="676" loading="lazy" decoding="async"></figure><div class="tm-founder-copy tm-reveal"><p class="tm-founder-role">${esc(u.role)}</p><h2 id="team-leadership-title">Matías Gottler<span>.</span></h2><div class="tm-founder-bio">${t.bio.map(p=>`<p>${p}</p>`).join('')}</div><ul class="tm-founder-tags">${u.tags.map(tag=>`<li>${esc(tag)}</li>`).join('')}</ul>${linkedin}</div></div></div></section>
+  <section class="tm-team-section tm-people" aria-labelledby="team-people-title"><div class="tm-team-wrap"><div class="tm-section-heading tm-reveal"><p class="tm-team-eyebrow"><span>06 /</span> ${u.sections[4]}</p><h2 id="team-people-title">${t.peopleTitle}</h2><div><p class="tm-section-intro">${t.people}</p><p>${t.peopleText}</p></div></div><figure class="tm-team-panorama tm-reveal"><img src="${asset(lang==='en'&&!config.teamImageIsPhoto?'team-en.webp':'team.webp')}" alt="${esc(config.teamImageIsPhoto?t.teamAlt:t.abstractAlt)}" width="1800" height="720" loading="lazy" decoding="async"></figure>${members?`<div class="tm-members">${members}</div>`:''}</div></section>
+  <section class="tm-team-section tm-careers" aria-labelledby="team-careers-title"><div class="tm-team-wrap tm-careers-layout tm-reveal"><div><p class="tm-team-eyebrow"><span>07 /</span> ${u.sections[5]}</p><h2 id="team-careers-title">${u.careers}</h2></div><div class="tm-careers-copy"><p>${t.careerText}</p><a class="tm-team-button" href="mailto:info@trendmakers.agency?subject=Trabaj%C3%A1%20con%20nosotros">${t.careerCta} ${arrow}</a></div></div></section>`;
+ }
+ function enhance(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window))return;
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('tm-in-view');observer.unobserve(entry.target);}}),{threshold:.08});
+  document.querySelectorAll('#equipo .tm-reveal:not(.tm-in-view)').forEach(el=>observer.observe(el));
+ }
+ return {copy,render,enhance};
+});

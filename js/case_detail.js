@@ -3,121 +3,85 @@
   const LANG_KEY = "trendLang";
 
   const CASE_COPY = {
-    prontoled: {
-      es: {
-        pageTitle: "TrendMakers - Caso Prontoled",
-        eyebrow: "Caso de &eacute;xito &middot; Prontoled",
-        title: "Email marketing y automatización para Prontoled",
-        summary:
-          "Encendimos la demanda directa con un mix creativo + performance sin fricci&oacute;n. Diagnosticamos el funnel B2B y conectamos automatizaciones para responder, priorizar y nutrir cada lead en segundos.",
-        hook: "Creatividad, automatizaci&oacute;n y media para ventas directas.",
-        subtitle: "Prontoled &middot; Retargeting din&aacute;mico y nurturing con IA",
-        body: "Activamos su base de clientes con una estrategia de email marketing enfocada en conversi&oacute;n. Segmentamos audiencias, dise&ntilde;amos campa&ntilde;as promocionales y automatizamos flujos de reactivaci&oacute;n y recompra. Mientras el canal captaba demanda, un sistema de emails nutr&iacute;a leads, impulsaba pedidos recurrentes y manten&iacute;a activa la relaci&oacute;n comercial.",
-        stats: [
-          "ventas online en 90 d&iacute;as",
-          "leads calificados vs. trimestre anterior",
-          "tiempo promedio de primera respuesta",
-        ],
-        stackValue: "Meta + Google Performance Max &middot; HubSpot &middot; Flujos IA",
-        cta: "Planifiquemos tu caso",
-        back: "Volver a Casos de &eacute;xito",
-      },
-      en: {
-        pageTitle: "TrendMakers - Prontoled Case Study",
-        eyebrow: "Success Story &middot; Prontoled",
-        title: "Email marketing and automation for Prontoled",
-        summary:
-          "We ignited direct demand with a frictionless creative + performance mix. We diagnosed their B2B funnel and connected automation to answer, prioritize, and nurture every lead in seconds.",
-        hook: "Creativity, automation, and media aligned to drive direct sales.",
-        subtitle: "Prontoled &middot; Dynamic retargeting & AI nurturing",
-        body: "We activated their customer database through a conversion-focused email marketing strategy. We segmented audiences, designed promotional campaigns, and built automated flows for reactivation and repeat purchases. While the channel captured demand, a structured email system nurtured leads, increased recurring orders, and kept the commercial pipeline active.",
-        stats: [
-          "online sales in 90 days",
-          "qualified leads vs. prior quarter",
-          "average first-response time",
-        ],
-        stackValue: "Meta + Google Performance Max &middot; HubSpot &middot; AI flows",
-        cta: "Let's plan your case",
-        back: "Back to Success Stories",
-      },
+  "prontoled": {
+    "es": {
+      "pageTitle": "TrendMakers - Caso Prontoled",
+      "eyebrow": "Caso de &eacute;xito &middot; Prontoled",
+      "title": "Email marketing y automatización para Prontoled",
+      "summary": "Trabajamos la base de clientes de ProntoLED con segmentación, campañas de email y flujos de seguimiento orientados a reactivación y recompra.",
+      "hook": "Reactivación de clientes, automatización comercial y fidelización.",
+      "subtitle": "Prontoled &middot; Retargeting din&aacute;mico y nurturing con IA",
+      "body": "Segmentamos la base de clientes, diseñamos campañas de email y configuramos flujos de reactivación y seguimiento. Las comunicaciones acompañaron el recorrido comercial y la relación con los clientes.",
+      "stackValue": "Meta + Google Performance Max &middot; HubSpot &middot; Flujos IA",
+      "cta": "Planifiquemos tu caso",
+      "back": "Volver a Casos de &eacute;xito"
     },
-    letratec: {
-      es: {
-        pageTitle: "TrendMakers - Caso Letratec",
-        eyebrow: "Caso de &eacute;xito &middot; Letratec",
-        title: "Desarrollo web, SEO y crecimiento para Letratec",
-        summary:
-          "Reconstruimos la presencia digital desde cero con una arquitectura SEO s&oacute;lida, un sitio ligero en Jamstack y sprints de growth que empujaron cada cotizaci&oacute;n sin inflar el presupuesto.",
-        hook: "Reconstruimos la presencia digital de cero con foco en autoridad y conversi&oacute;n.",
-        subtitle: "Letratec &middot; Website modular + growth sprints",
-        body: "Estructuramos una arquitectura de contenidos basada en SEO t&eacute;cnico y desarrollamos un sitio web de alto rendimiento, optimizado para posicionamiento org&aacute;nico y conversi&oacute;n. Las campa&ntilde;as always-on se integraron directamente con el pipeline comercial. Cada sprint se enfoc&oacute; en experimentaci&oacute;n CRO, logrando aumentos sostenidos en cotizaciones calificadas y mejoras en eficiencia sin incrementar el gasto en medios.",
-        stats: [
-          "facturaci&oacute;n intermensual",
-          "sesiones org&aacute;nicas en 60 d&iacute;as",
-          "tasa de cierre en leads asistidos",
-        ],
-        stackValue: "Next.js &middot; GA4 &middot; Search Ads &middot; Tableros Looker",
-        cta: "Planifiquemos tu caso",
-        back: "Volver a Casos de &eacute;xito",
-      },
-      en: {
-        pageTitle: "TrendMakers - Letratec Case Study",
-        eyebrow: "Success Story &middot; Letratec",
-        title: "Website development, SEO and growth for Letratec",
-        summary:
-          "We rebuilt their digital presence from scratch with a solid SEO architecture, a lightweight Jamstack site, and growth sprints that pushed every quote without inflating spend.",
-        hook: "Authority, performance, and operations connected in one playbook.",
-        subtitle: "Letratec &middot; Modular website + growth sprints",
-        body: "We structured a content architecture based on technical SEO and developed a high-performance website optimized for organic visibility and conversion. Always-on campaigns were directly integrated into the commercial pipeline. Each sprint focused on CRO experimentation, achieving sustained increases in qualified quotes and improvements in efficiency without increasing media spend.",
-        stats: [
-          "month-over-month revenue",
-          "organic sessions in 60 days",
-          "close rate on assisted leads",
-        ],
-        stackValue: "Next.js &middot; GA4 &middot; Search Ads &middot; Looker dashboards",
-        cta: "Let's plan your case",
-        back: "Back to Success Stories",
-      },
+    "en": {
+      "pageTitle": "TrendMakers - Prontoled Case Study",
+      "eyebrow": "Success Story &middot; Prontoled",
+      "title": "Email marketing and automation for Prontoled",
+      "summary": "We worked on ProntoLED’s customer database through segmentation, email campaigns and follow-up workflows focused on reactivation and repeat purchases.",
+      "hook": "Customer reactivation, sales automation and customer loyalty.",
+      "subtitle": "Prontoled &middot; Dynamic retargeting & AI nurturing",
+      "body": "We segmented the customer database, designed email campaigns and configured reactivation and follow-up workflows. Communications supported the sales journey and customer relationships.",
+      "stackValue": "Meta + Google Performance Max &middot; HubSpot &middot; AI flows",
+      "cta": "Let's plan your case",
+      "back": "Back to Success Stories"
+    }
+  },
+  "letratec": {
+    "es": {
+      "pageTitle": "TrendMakers - Caso Letratec",
+      "eyebrow": "Caso de &eacute;xito &middot; Letratec",
+      "title": "Desarrollo web, SEO y crecimiento para Letratec",
+      "summary": "Desarrollamos la presencia digital de Letratec con una arquitectura web orientada a SEO y un recorrido de consulta conectado con el proceso comercial.",
+      "hook": "Presencia digital, posicionamiento SEO y conversión alineados con el negocio.",
+      "subtitle": "Letratec &middot; Website modular + growth sprints",
+      "body": "Estructuramos los contenidos y el SEO técnico, desarrollamos el sitio web y organizamos el recorrido de consulta. El trabajo conectó la presentación de la oferta con la captación y el seguimiento comercial.",
+      "stackValue": "Next.js &middot; GA4 &middot; Search Ads &middot; Tableros Looker",
+      "cta": "Planifiquemos tu caso",
+      "back": "Volver a Casos de &eacute;xito"
     },
-    vcg: {
-      es: {
-        pageTitle: "TrendMakers - Caso GOPE Consulting",
-        eyebrow: "Caso de &eacute;xito &middot; GOPE Consulting",
-        title: "Branding y desarrollo web para GOPE Consulting",
-        summary:
-          "Diseñamos una identidad de marca y una experiencia web coherentes, alineadas con una estrategia de posicionamiento y conversión.",
-        hook: "Branding y desarrollo web alineados con una estrategia de posicionamiento y crecimiento.",
-        subtitle: "GOPE Consulting &middot; Branding y desarrollo web",
-        body: "Dise&ntilde;amos y desarrollamos la identidad de marca y el sitio web, construyendo una experiencia visual coherente, funcional y pensada para convertir. Desde el branding hasta la ejecuci&oacute;n digital, cada decisi&oacute;n respondi&oacute; a una estrategia clara de posicionamiento y crecimiento.",
-        stats: [
-          "contactos el primer mes",
-          "brand lift recordado espont&aacute;neo",
-          "de la idea al lanzamiento en 30 d&iacute;as",
-        ],
-        stackValue: "VS Code &middot; Brand Strategy &middot; UX/UI &middot; Front-End Development",
-        cta: "Planifiquemos tu caso",
-        back: "Volver a Casos de &eacute;xito",
-      },
-      en: {
-        pageTitle: "TrendMakers - GOPE Consulting Case Study",
-        eyebrow: "Success Story &middot; GOPE Consulting",
-        title: "Branding and website development for GOPE Consulting",
-        summary:
-          "We build brand identity and web experiences to position, communicate, and convert.",
-        hook: "Branding and web aligned with a clear positioning and growth strategy.",
-        subtitle: "GOPE Consulting &middot; Branding and website development",
-        body: "We designed and developed the brand identity and website, creating a cohesive, functional visual experience built to convert. From branding to digital execution, every decision was driven by a clear positioning and growth strategy.",
-        stats: [
-          "contacts in the first month",
-          "spontaneous brand recall lift",
-          "from concept to launch in 30 days",
-        ],
-        stackValue: "VS Code &middot; Brand Strategy &middot; UX/UI &middot; Front-End Development",
-        cta: "Let's plan your case",
-        back: "Back to Success Stories",
-      },
+    "en": {
+      "pageTitle": "TrendMakers - Letratec Case Study",
+      "eyebrow": "Success Story &middot; Letratec",
+      "title": "Website development, SEO and growth for Letratec",
+      "summary": "We developed Letratec’s digital presence with an SEO-focused web architecture and an inquiry journey connected to the sales process.",
+      "hook": "Digital presence, SEO positioning and conversion aligned with the business.",
+      "subtitle": "Letratec &middot; Modular website + growth sprints",
+      "body": "We structured content and technical SEO, developed the website and organized the inquiry journey. The work connected the presentation of the offering with lead capture and sales follow-up.",
+      "stackValue": "Next.js &middot; GA4 &middot; Search Ads &middot; Looker dashboards",
+      "cta": "Let's plan your case",
+      "back": "Back to Success Stories"
+    }
+  },
+  "vcg": {
+    "es": {
+      "pageTitle": "TrendMakers - Caso GOPE Consulting",
+      "eyebrow": "Caso de &eacute;xito &middot; GOPE Consulting",
+      "title": "Branding y desarrollo web para GOPE Consulting",
+      "summary": "Diseñamos la identidad corporativa y el sitio web de GOPE Consulting, alineando la comunicación con su propuesta de valor y especialización.",
+      "hook": "Identidad corporativa, desarrollo web y posicionamiento digital.",
+      "subtitle": "GOPE Consulting &middot; Branding y desarrollo web",
+      "body": "Definimos la identidad visual y los mensajes de la consultora. Diseñamos y desarrollamos un sitio web que presenta sus servicios, comunica su especialización y facilita el contacto comercial.",
+      "stackValue": "VS Code &middot; Brand Strategy &middot; UX/UI &middot; Front-End Development",
+      "cta": "Planifiquemos tu caso",
+      "back": "Volver a Casos de &eacute;xito"
     },
-  };
+    "en": {
+      "pageTitle": "TrendMakers - GOPE Consulting Case Study",
+      "eyebrow": "Success Story &middot; GOPE Consulting",
+      "title": "Branding and website development for GOPE Consulting",
+      "summary": "We designed GOPE Consulting’s corporate identity and website, aligning communication with its value proposition and specialization.",
+      "hook": "Corporate identity, web development and digital positioning.",
+      "subtitle": "GOPE Consulting &middot; Branding and website development",
+      "body": "We defined the consultancy’s visual identity and messaging. We designed and developed a website that presents its services, communicates its specialization and makes business contact easier.",
+      "stackValue": "VS Code &middot; Brand Strategy &middot; UX/UI &middot; Front-End Development",
+      "cta": "Let's plan your case",
+      "back": "Back to Success Stories"
+    }
+  }
+};
   const CASE_STORY_COPY = {
     letratec: {
       es: {
@@ -328,10 +292,7 @@
     assign("case-hook", copy.hook);
     assign("case-subtitle", copy.subtitle);
     assign("case-body", copy.body);
-    const stats = copy.stats || [];
-    stats.forEach(function (text, index) {
-      assign("stat" + (index + 1) + "-text", text);
-    });
+    if (window.TMCaseImpact) window.TMCaseImpact.render(lang);
     assign("stack-label", "Stack:");
     assign("stack-value", copy.stackValue);
     assign("case-cta", copy.cta);
@@ -436,95 +397,6 @@
     }
   }
 
-  function setupStatCounters() {
-    const counters = document.querySelectorAll(".case-detail-stats .stat-counter");
-    if (!counters.length) return;
-
-    counters.forEach(function (counter) {
-      const raw = counter.dataset.value !== undefined
-        ? (counter.dataset.prefix || "") + counter.dataset.value + (counter.dataset.suffix || "")
-        : counter.textContent.trim();
-      const match = raw.match(/^([^0-9+\-]*)([+\-]?)([\d.,]+)(.*)$/);
-      if (!match) return;
-      const prefix = (match[1] || "") + (match[2] || "");
-      const numberPart = match[3] || "0";
-      const suffix = match[4] || "";
-      let decimals = 0;
-      if (numberPart.indexOf(".") !== -1) {
-        decimals = numberPart.split(".")[1].length;
-      } else if (numberPart.indexOf(",") !== -1) {
-        decimals = numberPart.split(",")[1].length;
-      }
-      counter.dataset.prefix = prefix;
-      counter.dataset.suffix = suffix;
-      counter.dataset.value = numberPart.replace(",", ".");
-      counter.dataset.decimals = decimals;
-      counter.textContent = prefix + numberPart + suffix;
-    });
-
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          const el = entry.target;
-          if (entry.isIntersecting) {
-            startAnimation(el);
-            observer.unobserve(el);
-          } else {
-            resetCounter(el);
-          }
-        });
-      },
-      { threshold: 0.15 }
-    );
-
-    counters.forEach(function (counter) {
-      observer.observe(counter);
-    });
-
-    function startAnimation(el) {
-      if (el.dataset.animating === "true") return;
-      el.dataset.animating = "true";
-      const target = parseFloat(el.dataset.value || "0");
-      const decimals = parseInt(el.dataset.decimals || "0", 10);
-      const prefix = el.dataset.prefix || "";
-      const suffix = el.dataset.suffix || "";
-      let start = null;
-      const duration = 1600;
-
-      function step(timestamp) {
-        if (!start) start = timestamp;
-        const progress = Math.min((timestamp - start) / duration, 1);
-        const value = target * progress;
-        el.textContent = prefix + formatNumber(value, decimals) + suffix;
-        if (progress < 1) {
-          el._raf = requestAnimationFrame(step);
-        } else {
-          el.dataset.animating = "false";
-          el.textContent = prefix + formatNumber(target, decimals) + suffix;
-        }
-      }
-
-      el._raf = requestAnimationFrame(step);
-    }
-
-    function resetCounter(el) {
-      if (el._raf) {
-        cancelAnimationFrame(el._raf);
-        el._raf = null;
-      }
-      el.dataset.animating = "false";
-      el.textContent = (el.dataset.prefix || "") + (el.dataset.value || "0") + (el.dataset.suffix || "");
-    }
-
-    function formatNumber(value, decimals) {
-      if (decimals > 0) {
-        return value.toFixed(decimals);
-      }
-      return Math.round(value).toString();
-    }
-  }
-
   document.addEventListener("DOMContentLoaded", function () {
     const body = document.body;
     if (!body || !body.classList.contains("case-detail-page")) return;
@@ -533,7 +405,6 @@
     let lang = getLangFromRequest() || "es";
     if (lang !== "es" && lang !== "en") lang = "es";
     applyCaseLanguage(caseKey, lang);
-    setupStatCounters();
     bindLangDropdown();
   });
 })();

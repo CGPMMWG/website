@@ -84,10 +84,11 @@ function takeI18nSnapshot(){
 
 const translations = {
   es: {
-    title: "<span class=\"hero-title-line\">Convertimos tu marketing en un <strong>sistema que escala</strong></span><em>No campa&ntilde;as que se apagan</em>",
+    title: "<span class=\"hero-title-line\">Tu empresa creció.</span><span class=\"hero-title-line hero-title-accent\">Tus procesos también deberían hacerlo.</span>",
+    heroDescription: "Analizamos tu negocio, identificamos oportunidades de mejora y desarrollamos soluciones que impulsan su crecimiento.",
     heroContactCta: "Solicitar diagn&oacute;stico gratuito",
     heroCasesCta: "Ver casos de &eacute;xito",
-    heroKicker: "<span></span> Tu socio de crecimiento",
+    heroKicker: "<span></span> Your Growth Partner",
     heroAcademyLink: "Conoc&eacute; nuestra academia <span aria-hidden=\"true\">-&gt;</span>",
     heroPartnersLabel: "Partners",
     heroScrollLabel: "Desliz&aacute;",
@@ -108,9 +109,9 @@ const translations = {
     navAcademy: "Academia",
     navcasosexito: "Casos de &eacute;xito",
     blogNav: "Blog",
-    introTitle: "Estrategia, datos e Inteligencia Artificial al servicio del crecimiento",
-    introTagline: "Impulsamos el crecimiento de tu negocio con marketing, datos, automatizaci&oacute;n e IA.",
-    introText: "Dise&ntilde;amos y ejecutamos sistemas digitales basados en informaci&oacute;n para escalar resultados de forma sostenible.",
+    introTitle: "Consultoría de negocios, marketing y tecnología",
+    introTagline: "Más ingresos, menos costos y equipos más productivos.",
+    introText: "Analizamos los problemas de tu negocio y conectamos estrategia, marketing y tecnología para mejorar ventas, procesos y rentabilidad.",
     aboutTitle: "C&oacute;mo trabajamos",
     aboutMethodKicker: "Nuestra metodolog&iacute;a",
     aboutSubtitle: "No arrancamos a ejecutar sin entender primero. Cada proyecto empieza por un diagn&oacute;stico real, sin supuestos ni plantillas gen&eacute;ricas.",
@@ -118,7 +119,7 @@ const translations = {
     aboutText: "Trabajamos con sistemas, datos y disciplina en la ejecuci&oacute;n.",
     why0Step: "Paso 00",
     why0Title: "Diagn&oacute;stico",
-    why0Text: "Analizamos tu negocio, tu funnel actual y tus m&eacute;tricas reales. Identificamos d&oacute;nde est&aacute; el cuello de botella antes de proponer cualquier soluci&oacute;n.",
+    why0Text: "Analizamos ingresos, costos, procesos y oportunidades comerciales para identificar dónde se frena el crecimiento.",
     why0Time: "Semana 1",
     why1Step: "Paso 01",
     why1Title: "Estrategia y Visi&oacute;n",
@@ -126,16 +127,16 @@ const translations = {
     why1Time: "Semanas 2-3",
     why2Step: "Paso 02",
     why2Title: "Ejecuci&oacute;n y Tecnolog&iacute;a",
-    why2Text: "Implementamos soluciones de marketing, automatizaci&oacute;n, UX e inteligencia artificial definidas en la estrategia. Ejecutamos con foco en rendimiento y escalabilidad.",
+    why2Text: "Implementamos las mejoras priorizadas: campañas, software, integraciones, análisis de datos y automatización, según el problema de negocio.",
     why2Time: "Mes 1-3",
     why3Step: "Paso 03",
     why3Title: "Crecimiento y Optimizaci&oacute;n",
-    why3Text: "Medimos resultados, iteramos de forma continua y optimizamos cada decisi&oacute;n con datos reales. El sistema mejora solo en el tiempo.",
+    why3Text: "Medimos resultados y ajustamos las acciones para mejorar ingresos, eficiencia operativa y rentabilidad con datos reales.",
     why3Time: "Mes 3 en adelante",
-    servicesTitle: "Soluciones dise&ntilde;adas para escalar negocios",
-    servicesPortfolio: "PORTFOLIO DE SOLUCIONES",
+    servicesTitle: "Nuestras <span class=\"solutions-heading-accent\">soluciones</span>",
+    servicesPortfolio: "Ver portfolio completo <span aria-hidden=\"true\">↗</span>",
     successtitle: "Experiencia aplicada en negocios reales",
-    successIntro: "Ejecuci&oacute;n real, resultados medibles.",
+    successIntro: "Estrategia y ejecución aplicadas a cada negocio.",
     successCardHint: "Explorar caso &#8594;",
     successDescProntoled: "Estrategia digital, performance y crecimiento comercial.",
     successDescLetratec: "Redise&ntilde;o web, posicionamiento y optimizaci&oacute;n digital.",
@@ -146,19 +147,19 @@ const translations = {
     successTestimonialLetratec: "La nueva web dej&oacute; de ser una simple vidriera: hoy comunica mejor, genera consultas claras y sostiene una base real para crecer.",
     successTestimonialVcg: "El proceso orden&oacute; nuestro mensaje y consolid&oacute; una identidad profesional que transmite confianza desde el primer contacto.",
     successCtaButton: "Ver todos los casos",
-    successCase1: "Prontoled: Afectamos directamente la facturaci&oacute;n con la implementaci&oacute;n de automatizaciones de IA, gesti&oacute;n de anuncios y la realizaci&oacute;n de un plan exhaustivo de mercado que deriv&oacute; en un plan de acci&oacute;n.",
-    successCase2: "Letratec: Aumentamos la facturaci&oacute;n en un 37% con la implementaci&oacute;n de un plan de marketing digital, la creaci&oacute;n de una p&aacute;gina web y gesti&oacute;n de leads.",
-    successCase3: "GOPE Consulting: Automatizamos la nutrici&oacute;n de leads y optimizamos campa&ntilde;as de performance para duplicar la tasa de conversi&oacute;n en solo 60 d&iacute;as.",
-    servicesText: "Conectamos estrategia, datos, tecnolog&iacute;a y ejecuci&oacute;n para transformar oportunidades en crecimiento medible y sostenible.",
+    successCase1: "ProntoLED: Segmentamos la base de clientes, diseñamos campañas de email y configuramos flujos de reactivación y seguimiento. Las comunicaciones acompañaron el recorrido comercial y la relación con los clientes.",
+    successCase2: "Letratec: Estructuramos los contenidos y el SEO técnico, desarrollamos el sitio web y organizamos el recorrido de consulta. El trabajo conectó la presentación de la oferta con la captación y el seguimiento comercial.",
+    successCase3: "GOPE Consulting: Definimos la identidad visual y los mensajes de la consultora. Diseñamos y desarrollamos un sitio web que presenta sus servicios, comunica su especialización y facilita el contacto comercial.",
+    servicesText: "Combinamos las especialidades que tu proyecto necesita, desde el diagnóstico hasta la implementación.",
     closingCtaTitle: "<span>No trabajamos con intuici&oacute;n.</span><span>Trabajamos con sistemas.</span>",
     blogKicker: "Marketing &middot; Datos &middot; automatizaci&oacute;n",
     blogTitle: "Conoc&eacute; nuestro blog",
     blogSubtitle: "Aprend&eacute; con nuestros especialistas los errores m&aacute;s comunes y c&oacute;mo evitarlos con datos y automatizaci&oacute;n.",
-    blogMeta: "Por TrendMakers &middot; 19/11/2025",
+    blogMeta: "Por TrendMakers · E-commerce & Growth · Noviembre 2026",
     blogEyebrow: "Art&iacute;culo destacado",
-    blogArticleTitle: "Marketing Automation &amp; Growth: cómo dejar de perder leads",
-    blogExcerpt: "Conectá funnels, CRM, automatización y datos para dar seguimiento a cada lead y construir un sistema de crecimiento medible.",
-    blogCta: "Leer art&iacute;culo",
+    blogArticleTitle: "CyberMonday: historia y estrategias para hacer crecer tu empresa",
+    blogExcerpt: "Descubrí cómo nació el CyberMonday y cómo conectar planificación, campañas y datos para atraer clientes y crecer con rentabilidad.",
+    blogCta: "Leer artículo",
     blogViewAll: "Ver todos los art&iacute;culos",
     blogStat1: "De los usuarios juzga la credibilidad por el dise&ntilde;o visual",
     blogStat2: "De ingresos al mantener identidad consistente",
@@ -211,34 +212,13 @@ const translations = {
       </div>
     `,
 
-    aboutUsText: "Somos una agencia de marketing a nivel global que se dedica a brindar servicios de excelencia a clientes de todas partes del mundo. Con un equipo de expertos en diversas &aacute;reas del marketing digital, nos especializamos en crear estrategias personalizadas que se adaptan a las necesidades espec&iacute;ficas de cada negocio. Nuestra misi&oacute;n es impulsar el crecimiento y &eacute;xito de nuestros clientes a trav&eacute;s de soluciones innovadoras y efectivas. Desde la gesti&oacute;n de redes sociales hasta el desarrollo de campa&ntilde;as publicitarias integrales, estamos comprometidos con la excelencia y la satisfacci&oacute;n del cliente en cada proyecto que emprendemos.",
+    aboutUsText: "Somos una consultora de negocios, marketing y tecnología. Ayudamos a empresas a identificar qué limita su crecimiento, priorizar inversiones y ejecutar mejoras en ventas, procesos y productividad. Integramos estrategia, creatividad, desarrollo, datos e IA con foco en rentabilidad.",
 
     serviceDetails: `
-      <a class="service-card animate__animated" href="/servicios/marketing-automation.html" data-service-id="marketing-automation" data-hover-label="Explorar servicio">
-        <img src="${serviceAssetURL('/img/MATION.png')}" alt="Marketing Automation &amp; Growth">
-        <h3>Marketing Automation &amp; Growth</h3>
-        <p>Automatizamos tus procesos y funnels para generar m&aacute;s leads y conversiones con menos esfuerzo.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/branding-communication.html" data-service-id="branding-communication" data-hover-label="Explorar servicio">
-        <img src="${serviceAssetURL('/img/BRANDING.png')}" alt="Branding &amp; Communication">
-        <h3>Branding &amp; Communication</h3>
-        <p>Creamos marcas coherentes y comunicaci&oacute;n clara que conecta con tu audiencia.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/web-ecommerce.html" data-service-id="web-ecommerce" data-hover-label="Explorar servicio">
-        <img src="${serviceAssetURL('/img/WEB-ECOMM.png')}" alt="Web &amp; E-Commerce Development">
-        <h3>Web &amp; E-Commerce Development</h3>
-        <p>Desarrollamos sitios y tiendas r&aacute;pidas, seguras y optimizadas para convertir.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/data-analytics.html" data-service-id="consulting-data-strategy" data-hover-label="Explorar servicio">
-        <img src="${serviceAssetURL('/img/DATA-STRAT.png')}" alt="Consulting, Data &amp; Strategy">
-        <h3>Consulting, Data &amp; Strategy</h3>
-        <p>Definimos tu rumbo con an&aacute;lisis, datos y estrategia para escalar tu negocio.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/ia-hub.html" data-service-id="ai-innovation" data-hover-label="Explorar servicio">
-        <img src="${serviceAssetURL('/img/IA-HUB.png')}" alt="AI &amp; Innovation Hub">
-        <h3>AI &amp; Innovation Hub</h3>
-        <p>Implementamos IA y automatizaciones que mejoran procesos y crean ventaja competitiva.</p>
-      </a>
+<a class="service-card animate__animated" href="/servicios/marketing-automation.html" data-service-id="marketing-automation" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/marketing-growth-wordmark.png')}" alt="Marketing &amp; Growth"></span><h3>Marketing &amp; Growth</h3><p>Atraé clientes y convertí oportunidades en ingresos con una marca clara, campañas y seguimiento comercial.</p></a>
+<a class="service-card animate__animated" href="/servicios/web-ecommerce.html" data-service-id="web-ecommerce" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/digital-development-wordmark.png')}" alt="Digital Development"></span><h3>Digital Development</h3><p>Resolvé tareas manuales y sistemas desconectados con software, aplicaciones, sitios web e integraciones.</p></a>
+<a class="service-card animate__animated" href="/servicios/data-analytics.html" data-service-id="consulting-data-strategy" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/business-consulting-data-wordmark.png')}" alt="Business Consulting &amp; Data"></span><h3>Business Consulting &amp; Data</h3><p>Identificá qué frena la rentabilidad y priorizá decisiones con estrategia, análisis financiero y Business Intelligence.</p></a>
+<a class="service-card animate__animated" href="/servicios/ia-hub.html" data-service-id="ai-innovation" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/ai-automation-wordmark.png')}" alt="AI &amp; Automation"></span><h3>AI &amp; Automation</h3><p>Reducí trabajo repetitivo y mejorá la productividad con agentes de IA, asistentes y automatización de procesos.</p></a>
     `,
 
     contactFormTitle: "Inici&aacute; tu proceso de crecimiento",
@@ -258,10 +238,11 @@ const translations = {
   },
 
   en: {
-    title: "<span class=\"hero-title-line\">We turn your marketing into a <strong>system that scales</strong></span><em>Not campaigns that fade out</em>",
+    title: "<span class=\"hero-title-line\">Your company has grown.</span><span class=\"hero-title-line hero-title-accent\">Your processes should grow with it.</span>",
+    heroDescription: "We analyze your business, identify opportunities for improvement and develop solutions that drive its growth.",
     heroContactCta: "Request a free diagnosis",
     heroCasesCta: "View success stories",
-    heroKicker: "<span></span> Your growth partner",
+    heroKicker: "<span></span> Your Growth Partner",
     heroAcademyLink: "Explore our academy <span aria-hidden=\"true\">-&gt;</span>",
     heroPartnersLabel: "Partners",
     heroScrollLabel: "Scroll",
@@ -282,9 +263,9 @@ const translations = {
     navAcademy: "Academy",
     navcasosexito: "Success Stories",
     blogNav: "Blog",
-    introTitle: "Strategy, data and Artificial Intelligence in service of growth",
-    introTagline: "We drive your business growth with marketing, data, automation and AI.",
-    introText: "We design and execute information-driven digital systems to scale results sustainably.",
+    introTitle: "Business, Marketing &amp; Technology Consulting",
+    introTagline: "More revenue, lower costs and more productive teams.",
+    introText: "We analyze your business challenges and connect strategy, marketing and technology to improve sales, processes and profitability.",
     aboutTitle: "How we work",
     aboutMethodKicker: "Our methodology",
     aboutSubtitle: "We do not start executing before understanding first. Every project begins with a real diagnosis, without assumptions or generic templates.",
@@ -292,7 +273,7 @@ const translations = {
     aboutText: "We work with systems, data and execution discipline.",
     why0Step: "Step 00",
     why0Title: "Diagnosis",
-    why0Text: "We analyze your business, current funnel and real metrics. We identify the bottleneck before proposing any solution.",
+    why0Text: "We analyze revenue, costs, processes and sales opportunities to identify what limits growth.",
     why0Time: "Week 1",
     why1Step: "Step 01",
     why1Title: "Strategy &amp; Vision",
@@ -300,16 +281,16 @@ const translations = {
     why1Time: "Weeks 2-3",
     why2Step: "Step 02",
     why2Title: "Execution &amp; Technology",
-    why2Text: "We implement marketing, automation, UX and AI solutions defined in the strategy. Execution focuses on performance and scalability.",
+    why2Text: "We implement prioritized improvements: campaigns, software, integrations, data analysis and automation, according to the business challenge.",
     why2Time: "Months 1-3",
     why3Step: "Step 03",
     why3Title: "Growth &amp; Optimization",
-    why3Text: "We measure results, iterate continuously and optimize every decision with real data. The system improves over time.",
+    why3Text: "We measure results and adjust actions to improve revenue, operational efficiency and profitability using real data.",
     why3Time: "Month 3 onward",
-    servicesTitle: "Solutions designed to scale businesses",
-    servicesPortfolio: "SOLUTIONS PORTFOLIO",
+    servicesTitle: "Our <span class=\"solutions-heading-accent\">solutions</span>",
+    servicesPortfolio: "View full portfolio <span aria-hidden=\"true\">↗</span>",
     successtitle: "Experience applied to real businesses",
-    successIntro: "Real execution, measurable results.",
+    successIntro: "Strategy and execution applied to each business.",
     successCardHint: "Explore case &#8594;",
     successDescProntoled: "Digital strategy, performance marketing and commercial growth.",
     successDescLetratec: "Website redesign, positioning and digital optimization.",
@@ -320,19 +301,19 @@ const translations = {
     successTestimonialLetratec: "The new website is no longer just a showcase: it communicates more clearly, generates qualified inquiries, and provides a solid foundation for growth.",
     successTestimonialVcg: "The process clarified our message and established a professional identity that builds trust from the very first interaction.",
     successCtaButton: "View all cases",
-    successCase1: "Prontoled: We directly impacted revenue with the implementation of AI automations, ad management, and the execution of a comprehensive market plan that led to an action plan.",
-    successCase2: "Letratec: We increased revenue by 37% with the implementation of a digital marketing plan, the creation of a website, and lead management.",
-    successCase3: "GP Consultants: We automated lead nurturing and optimized performance media to double the qualified lead conversion rate in just 60 days.",
-    servicesText: "We connect strategy, data, technology and execution to turn opportunities into measurable, sustainable growth.",
+    successCase1: "ProntoLED: We segmented the customer database, designed email campaigns and configured reactivation and follow-up workflows. Communications supported the sales journey and customer relationships.",
+    successCase2: "Letratec: We structured content and technical SEO, developed the website and organized the inquiry journey. The work connected the presentation of the offering with lead capture and sales follow-up.",
+    successCase3: "GOPE Consulting: We defined the consultancy’s visual identity and messaging. We designed and developed a website that presents its services, communicates its specialization and makes business contact easier.",
+    servicesText: "We combine the specialties your project needs, from diagnosis to implementation.",
     closingCtaTitle: "<span>We don't work on intuition.</span><span>We work with systems.</span>",
     blogKicker: "Marketing &middot; Data &middot; Automation",
     blogTitle: "Explore our blog",
     blogSubtitle: "Learn the most common mistakes from our specialists and how to avoid them with data and automation.",
-    blogMeta: "By TrendMakers &middot; Nov 19, 2025",
+    blogMeta: "By TrendMakers · E-commerce & Growth · November 2026",
     blogEyebrow: "Featured article",
-    blogArticleTitle: "Marketing Automation &amp; Growth: Stop Losing Leads",
-    blogExcerpt: "Connect funnels, CRM, automation and data to follow up on every lead and build a measurable growth system.",
-    blogCta: "Read article",
+    blogArticleTitle: "CyberMonday: History and Strategies to Grow Your Business",
+    blogExcerpt: "Explore how CyberMonday began and how planning, campaigns and data can help attract customers and drive profitable growth.",
+    blogCta: "Read article (Spanish)",
     blogViewAll: "View all articles",
     blogStat1: "Of users judge credibility by visual design",
     blogStat2: "Revenue uplift from a consistent identity",
@@ -385,34 +366,13 @@ const translations = {
       </div>
     `,
 
-    aboutUsText: "We are a global marketing agency dedicated to providing excellent services to clients all over the world. With a team of experts in various areas of digital marketing, we specialize in creating personalized strategies that cater to the specific needs of each business. Our mission is to drive growth and success for our clients through innovative and effective solutions. From social media management to the development of comprehensive advertising campaigns, we are committed to excellence and customer satisfaction in every project we undertake.",
+    aboutUsText: "We are a business, marketing and technology consultancy. We help companies identify what limits growth, prioritize investment and improve sales, processes and productivity. We connect strategy, creativity, development, data and AI with a focus on profitability.",
 
     serviceDetails: `
-      <a class="service-card animate__animated" href="/servicios/marketing-automation.html?lang=en" data-service-id="marketing-automation" data-hover-label="Explore service">
-        <img src="${serviceAssetURL('/img/MATION.png')}" alt="Marketing Automation &amp; Growth">
-        <h3>Marketing Automation &amp; Growth</h3>
-        <p>We automate your funnels and processes to generate more qualified leads with less effort.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/branding-communication.html?lang=en" data-service-id="branding-communication" data-hover-label="Explore service">
-        <img src="${serviceAssetURL('/img/BRANDING.png')}" alt="Branding &amp; Communication">
-        <h3>Branding &amp; Communication</h3>
-        <p>We create coherent brands and clear communication that connects with your audience.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/web-ecommerce.html?lang=en" data-service-id="web-ecommerce" data-hover-label="Explore service">
-        <img src="${serviceAssetURL('/img/WEB-ECOMM.png')}" alt="Web &amp; E-Commerce Development">
-        <h3>Web &amp; E-Commerce Development</h3>
-        <p>We build fast, secure and conversion-focused websites and online stores.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/data-analytics.html?lang=en" data-service-id="consulting-data-strategy" data-hover-label="Explore service">
-        <img src="${serviceAssetURL('/img/DATA-STRAT.png')}" alt="Consulting, Data &amp; Strategy">
-        <h3>Consulting, Data &amp; Strategy</h3>
-        <p>We define your growth path through data, analysis and strategic direction.</p>
-      </a>
-      <a class="service-card animate__animated" href="/servicios/ia-hub.html?lang=en" data-service-id="ai-innovation" data-hover-label="Explore service">
-        <img src="${serviceAssetURL('/img/IA-HUB.png')}" alt="AI &amp; Innovation Hub">
-        <h3>AI &amp; Innovation Hub</h3>
-        <p>We implement AI and automations to improve processes and build competitive advantage.</p>
-      </a>
+<a class="service-card animate__animated" href="/servicios/marketing-automation.html?lang=en" data-service-id="marketing-automation" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/marketing-growth-wordmark.png')}" alt="Marketing &amp; Growth"></span><h3>Marketing &amp; Growth</h3><p>Attract customers and turn opportunities into revenue with clear branding, campaigns and sales follow-up.</p></a>
+<a class="service-card animate__animated" href="/servicios/web-ecommerce.html?lang=en" data-service-id="web-ecommerce" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/digital-development-wordmark.png')}" alt="Digital Development"></span><h3>Digital Development</h3><p>Solve manual work and disconnected systems with software, applications, websites and integrations.</p></a>
+<a class="service-card animate__animated" href="/servicios/data-analytics.html?lang=en" data-service-id="consulting-data-strategy" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/business-consulting-data-wordmark.png')}" alt="Business Consulting &amp; Data"></span><h3>Business Consulting &amp; Data</h3><p>Identify what limits profitability and prioritize decisions with strategy, financial analysis and Business Intelligence.</p></a>
+<a class="service-card animate__animated" href="/servicios/ia-hub.html?lang=en" data-service-id="ai-innovation" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/ai-automation-wordmark.png')}" alt="AI &amp; Automation"></span><h3>AI &amp; Automation</h3><p>Reduce repetitive work and improve productivity with AI agents, assistants and process automation.</p></a>
     `,
 
     contactFormTitle: "Start your growth process",
@@ -530,11 +490,10 @@ function applyMailtoLinks(lang){
 function setServiceCardLogos(){
   try {
     const logos = {
-      'marketing-automation': { src: '/img/MATION.png', alt: 'Marketing Automation & Growth' },
-      'branding-communication': { src: '/img/BRANDING.png', alt: 'Branding & Communication' },
-      'web-ecommerce': { src: '/img/WEB-ECOMM.png', alt: 'Web & E-Commerce Development' },
-      'consulting-data-strategy': { src: '/img/DATA-STRAT.png', alt: 'Consulting, Data & Strategy' },
-      'ai-innovation': { src: '/img/IA-HUB.png', alt: 'AI & Innovation Hub' }
+      'marketing-automation': { src: '/img/services/marketing-growth-wordmark.png', alt: 'Marketing & Growth' },
+      'web-ecommerce': { src: '/img/services/digital-development-wordmark.png', alt: 'Digital Development' },
+      'consulting-data-strategy': { src: '/img/services/business-consulting-data-wordmark.png', alt: 'Business Consulting & Data' },
+      'ai-innovation': { src: '/img/services/ai-automation-wordmark.png', alt: 'AI & Automation' }
     };
     Object.keys(logos).forEach(function(key){
       const img = document.querySelector(`.service-card[data-service-id="${key}"] img`);
@@ -548,8 +507,8 @@ function setServiceCardLogos(){
         }
         img.src = serviceAssetURL(logos[key].src);
         img.alt = logos[key].alt;
-        img.width = key === 'consulting-data-strategy' ? 5847 : 2000;
-        img.height = key === 'consulting-data-strategy' ? 606 : 666;
+        img.width = 2000;
+        img.height = 666;
         img.loading = 'lazy';
         img.decoding = 'async';
       }
@@ -778,6 +737,7 @@ function setLanguage(language) {
 
       [
         ['title', 'title'],
+        ['hero-description', 'heroDescription'],
         ['hero-contact-cta', 'heroContactCta'],
         ['hero-cases-cta', 'heroCasesCta'],
         ['hero-kicker', 'heroKicker'],
@@ -826,6 +786,7 @@ function setLanguage(language) {
 
   const elementsToUpdate = {
     'title': 'title',
+    'hero-description': 'heroDescription',
     'nav-inicio': 'navInicio',
     'nav-acerca': 'navAcerca',
     'nav-servicios': 'navServicios',

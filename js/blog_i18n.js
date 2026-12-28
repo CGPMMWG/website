@@ -4,10 +4,10 @@
       kicker: "Marketing · Datos · Automatización",
       title: "Conocé nuestro blog",
       subtitle: "Aprendé con nuestros especialistas los errores más comunes y cómo evitarlos con datos y automatización.",
-      meta: "Por TrendMakers · Marketing Automation & Growth · 2025",
+      meta: "Por TrendMakers · E-commerce & Growth · Noviembre 2026",
       eyebrow: "Artículo destacado",
-      articleTitle: "Marketing Automation & Growth: cómo dejar de perder leads",
-      excerpt: "Conectá funnels, CRM, automatización y datos para dar seguimiento a cada lead y construir un sistema de crecimiento medible.",
+      articleTitle: "CyberMonday: historia y estrategias para hacer crecer tu empresa",
+      excerpt: "Descubrí cómo nació el CyberMonday y cómo conectar planificación, campañas y datos para atraer clientes y crecer con rentabilidad.",
       cta: "Leer artículo",
       stat1: "De los usuarios juzga la credibilidad por el diseño visual",
       stat2: "De ingresos al mantener identidad consistente",
@@ -31,11 +31,11 @@
       kicker: "Marketing · Data · Automation",
       title: "Explore our blog",
       subtitle: "Learn the most common mistakes from our specialists and how to avoid them with data and automation.",
-      meta: "By TrendMakers · Marketing Automation & Growth · 2025",
+      meta: "By TrendMakers · E-commerce & Growth · November 2026",
       eyebrow: "Featured article",
-      articleTitle: "Marketing Automation & Growth: Stop Losing Leads",
-      excerpt: "Connect funnels, CRM, automation and data to follow up on every lead and build a measurable growth system.",
-      cta: "Read article",
+      articleTitle: "CyberMonday: History and Strategies to Grow Your Business",
+      excerpt: "Explore how CyberMonday began and how planning, campaigns and data can help attract customers and drive profitable growth.",
+      cta: "Read article (Spanish)",
       stat1: "Of users judge credibility by visual design",
       stat2: "Revenue uplift from a consistent identity",
       stat3: "Drop in engagement when posting without a goal",
@@ -67,6 +67,8 @@
     set('blog-article-title', t.articleTitle);
     set('blog-excerpt', t.excerpt);
     set('blog-cta', t.cta);
+    const topics = lang === 'en' ? ['Event history','Commercial strategy','Data and profitability'] : ['Historia del evento','Estrategia comercial','Datos y rentabilidad'];
+    topics.forEach((text, i) => set('blog-topic' + (i + 1), text));
     set('blog-stat1', t.stat1);
     set('blog-stat2', t.stat2);
     set('blog-stat3', t.stat3);

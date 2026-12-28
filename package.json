@@ -4,7 +4,10 @@
   "scripts": {
     "build:seo": "node scripts/build-seo.cjs",
     "check:seo": "node scripts/check-seo.cjs",
-    "check:paths": "node scripts/check-paths.cjs"
+    "check:paths": "node scripts/check-paths.cjs",
+    "check:divisions": "node scripts/check-divisions.cjs",
+    "check:typography": "node scripts/check-typography.cjs",
+    "check:case-impact": "node scripts/check-case-impact.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1",

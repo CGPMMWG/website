@@ -4,12 +4,12 @@
     "type": "WebPage",
     "image": "og-trendmakers.png",
     "es": {
-      "title": "Agencia de marketing digital, datos e IA | TrendMakers",
-      "description": "Estrategia, marketing digital, automatización, desarrollo web e inteligencia artificial para empresas en Argentina, Latinoamérica y mercados internacionales."
+      "title": "Business, Marketing & Technology Consulting | TrendMakers",
+      "description": "Consultora de negocios, marketing y tecnología. Integramos estrategia, desarrollo, datos e IA para mejorar ingresos, costos, productividad y rentabilidad. Your Growth Partner."
     },
     "en": {
-      "title": "Digital Marketing, Data & AI Agency | TrendMakers",
-      "description": "Grow your business with digital marketing, automation, branding, web development and AI. Strategy and execution for Argentina, Latin America and global markets."
+      "title": "Business, Marketing & Technology Consulting | TrendMakers",
+      "description": "Business, marketing and technology consulting. Strategy, development, data and AI to improve revenue, costs, productivity and profitability. Your Growth Partner."
     }
   },
   {
@@ -17,77 +17,64 @@
     "type": "CollectionPage",
     "image": "BLOGWEB.jpg",
     "es": {
-      "title": "Servicios de marketing, desarrollo web e IA | TrendMakers",
-      "description": "Conocé nuestros servicios de marketing digital, automatización, branding, desarrollo web, e-commerce, consultoría de datos e inteligencia artificial."
+      "title": "Cuatro divisiones de consultoría | TrendMakers",
+      "description": "Marketing & Growth, Digital Development, Business Consulting & Data y AI & Automation: soluciones integradas para los desafíos de tu negocio."
     },
     "en": {
-      "title": "Digital Marketing, Web Development & AI Services | TrendMakers",
-      "description": "Explore our digital marketing, automation, branding, web development, e-commerce, data consulting and artificial intelligence services."
+      "title": "Four Consulting Divisions | TrendMakers",
+      "description": "Marketing & Growth, Digital Development, Business Consulting & Data and AI & Automation: integrated solutions for your business challenges."
     }
   },
   {
     "file": "servicios/marketing-automation.html",
     "type": "Service",
-    "image": "MAFOTO1.png",
+    "image": "services/marketing-growth-dashboard.png",
     "es": {
-      "title": "Marketing digital y automatización para empresas | TrendMakers",
-      "description": "Conectamos estrategia de marketing, campañas, contenidos, CRM y automatización para atraer clientes, dar seguimiento a leads y mejorar la conversión."
+      "title": "Marketing & Growth: más consultas y ventas | TrendMakers",
+      "description": "Conectamos tus campañas con tu equipo de ventas para que cada consulta tenga seguimiento. Estrategia, campañas, branding, SEO y CRM para empresas B2B."
     },
     "en": {
-      "title": "Digital Marketing & Marketing Automation | TrendMakers",
-      "description": "Connect marketing strategy, campaigns, content, CRM and automation to attract customers, follow up on leads and improve conversion."
-    }
-  },
-  {
-    "file": "servicios/branding-communication.html",
-    "type": "Service",
-    "image": "blogbrand.png",
-    "es": {
-      "title": "Branding y comunicación de marca | TrendMakers",
-      "description": "Estrategia de marca, identidad visual y comunicación para transmitir el valor de tu negocio. Construimos marcas coherentes en cada punto de contacto."
-    },
-    "en": {
-      "title": "Brand Strategy, Identity & Communication | TrendMakers",
-      "description": "Brand strategy, visual identity and communication that convey your business value. Build a consistent brand across every customer touchpoint."
+      "title": "Marketing & Growth: more inquiries and sales | TrendMakers",
+      "description": "We connect your campaigns with your sales team so every inquiry gets a follow-up. Strategy, campaigns, branding, SEO and CRM for B2B businesses."
     }
   },
   {
     "file": "servicios/web-ecommerce.html",
     "type": "Service",
-    "image": "web-ecommerce.png",
+    "image": "services/digital-development-app.png",
     "es": {
-      "title": "Desarrollo web y tiendas e-commerce | TrendMakers",
-      "description": "Diseñamos sitios web, landing pages y tiendas online con foco en velocidad, SEO y conversión. Conectamos tu web con marketing, datos y automatizaciones."
+      "title": "Digital Development: software a medida | TrendMakers",
+      "description": "Creamos sitios web, tiendas online y aplicaciones que conectan tus ventas con el trabajo de tu equipo."
     },
     "en": {
-      "title": "Website & E-Commerce Development | TrendMakers",
-      "description": "Websites, landing pages and online stores built for speed, SEO and conversion. Connect your digital experience with marketing, data and automation."
+      "title": "Digital Development: custom software | TrendMakers",
+      "description": "We build websites, online stores and applications that connect your sales with your team’s work."
     }
   },
   {
     "file": "servicios/data-analytics.html",
     "type": "Service",
-    "image": "og-data-strategy.png",
+    "image": "services/business-consulting-dashboard.png",
     "es": {
-      "title": "Consultoría de datos, analítica y estrategia | TrendMakers",
-      "description": "Diagnóstico digital, análisis de funnels, dashboards y business intelligence para detectar oportunidades y tomar decisiones comerciales basadas en datos."
+      "title": "Business Consulting & Data: estrategia y analítica | TrendMakers",
+      "description": "Cruzamos datos de campañas, web y CRM para saber qué canales traen clientes y dónde se pierden ventas."
     },
     "en": {
-      "title": "Data Analytics & Digital Strategy Consulting | TrendMakers",
-      "description": "Digital diagnostics, funnel analysis, dashboards and business intelligence to identify opportunities and make informed business decisions."
+      "title": "Business Consulting & Data: strategy and analytics | TrendMakers",
+      "description": "We connect campaign, website and CRM data to understand which channels bring customers and where sales are lost."
     }
   },
   {
     "file": "servicios/ia-hub.html",
     "type": "Service",
-    "image": "og-ia-hub.png",
+    "image": "services/ai-innovation-hub.png",
     "es": {
-      "title": "Inteligencia artificial y automatización para empresas | TrendMakers",
-      "description": "Implementamos inteligencia artificial, automatización de procesos y capacitación de equipos para mejorar operaciones, atención al cliente y decisiones."
+      "title": "IA para marketing y ventas | TrendMakers AI & Innovation Hub",
+      "description": "Integramos inteligencia artificial en marketing y ventas para crear contenido, detectar oportunidades y automatizar procesos comerciales."
     },
     "en": {
-      "title": "AI Implementation & Business Automation | TrendMakers",
-      "description": "Implement artificial intelligence, workflow automation and team training to improve operations, customer service and business decisions."
+      "title": "AI for marketing and sales | TrendMakers AI & Innovation Hub",
+      "description": "We integrate artificial intelligence into marketing and sales to create content, identify opportunities and automate commercial processes."
     }
   },
   {
@@ -95,12 +82,12 @@
     "type": "AboutPage",
     "image": "BLOGWEB.jpg",
     "es": {
-      "title": "Equipo de marketing, datos, diseño e IA | TrendMakers",
-      "description": "Conocé al equipo de TrendMakers: especialistas en estrategia, marketing, diseño, datos e inteligencia artificial que trabajan para hacer crecer tu negocio."
+      "title": "Equipo y liderazgo | TrendMakers",
+      "description": "Conocé las disciplinas, la cultura y el liderazgo de TrendMakers. Un equipo que integra negocios, marketing, datos y tecnología con una visión compartida."
     },
     "en": {
-      "title": "Marketing, Data, Design & AI Team | TrendMakers",
-      "description": "Meet the TrendMakers team: specialists in strategy, digital marketing, design, data and artificial intelligence working together to grow your business."
+      "title": "Team & Leadership | TrendMakers",
+      "description": "Meet the disciplines, culture and leadership behind TrendMakers. A team connecting business, marketing, data and technology through a shared vision."
     }
   },
   {
@@ -108,12 +95,12 @@
     "type": "CollectionPage",
     "image": "logo_academy.png",
     "es": {
-      "title": "Cursos de marketing, datos e IA | TrendMakers Academy",
-      "description": "Explorá los cursos de TrendMakers Academy sobre marketing digital, ventas, branding, desarrollo web e IA. Formación práctica aplicada a negocios reales."
+      "title": "Cursos profesionales y Masterclass para CEOs | TrendMakers Academy",
+      "description": "Seis cursos de marketing, tecnología e inteligencia artificial y una Masterclass gratuita, personalizada 1:1 de 90 minutos para CEOs y empresarios."
     },
     "en": {
-      "title": "Marketing, Data & AI Courses | TrendMakers Academy",
-      "description": "Explore TrendMakers Academy courses in digital marketing, sales, branding, websites and AI. Practical learning applied to real business challenges."
+      "title": "Professional Courses & CEO Masterclass | TrendMakers Academy",
+      "description": "Six courses in marketing, technology and artificial intelligence, plus a free, personalized 90-minute 1:1 masterclass for CEOs and business owners."
     }
   },
   {
@@ -142,7 +129,7 @@
       "description": "Learn how clear positioning, visual identity and consistent brand communication build trust and support business growth."
     },
     "relatedFiles": [
-      "servicios/branding-communication.html",
+      "servicios/marketing-automation.html",
       "casos-exito/caso-gope-consulting.html"
     ]
   },
@@ -201,7 +188,7 @@
     "type": "BlogPosting",
     "image": "BLOG1.jpg",
     "es": {
-      "title": "Marketing Automation & Growth sin perder leads | TrendMakers",
+      "title": "Marketing &amp; Growth sin perder leads | TrendMakers",
       "description": "Cómo integrar funnels, CRM, automatización y datos para dejar de perder leads y convertir el marketing en un sistema de crecimiento medible."
     },
     "en": {
@@ -346,12 +333,12 @@
     "type": "Course",
     "image": "logo_academy.png",
     "es": {
-      "title": "Creación de Contenido con IA | TrendMakers Academy",
-      "description": "Curso Creación de Contenido con IA: aprendé a usar IA para generar ideas, textos, calendarios y contenido comercial con más criterio."
+      "title": "Inteligencia Artificial para Empresas | TrendMakers Academy",
+      "description": "Incorporá inteligencia artificial en tu negocio para optimizar tareas, mejorar la productividad y tomar mejores decisiones."
     },
     "en": {
-      "title": "AI Content Creation | TrendMakers Academy",
-      "description": "Learn to use AI for ideas, copy, content calendars and business communication with clearer prompts and a practical editorial process."
+      "title": "Artificial Intelligence for Business | TrendMakers Academy",
+      "description": "Bring artificial intelligence into your business to optimize tasks, improve productivity and make better decisions."
     }
   },
   {
@@ -359,25 +346,25 @@
     "type": "Course",
     "image": "logo_academy.png",
     "es": {
-      "title": "Curso de branding y comunicación | TrendMakers Academy",
-      "description": "Curso Branding & Communication: aprendé a comunicar mejor el valor de tu marca, ordenar mensajes y construir una presencia más clara y profesional."
+      "title": "Branding y Estrategia de Marca | TrendMakers Academy",
+      "description": "Construí una identidad de marca coherente, diferenciada y reconocible que conecte con tu público objetivo."
     },
     "en": {
-      "title": "Branding & Communication | TrendMakers Academy",
-      "description": "Learn to communicate your brand value, organize your message and build a clearer, more professional and differentiated business presence."
+      "title": "Branding and Brand Strategy | TrendMakers Academy",
+      "description": "Build a consistent, distinctive and recognizable brand identity that connects with your target audience."
     }
   },
   {
     "file": "academy-cursos/academy-diagnostico-digital-ceos.html",
-    "type": "Course",
+    "type": "WebPage",
     "image": "logo_academy.png",
     "es": {
-      "title": "Diagnóstico Digital para CEOs | TrendMakers Academy",
-      "description": "Curso Diagnóstico Digital para CEOs de TrendMakers Academy: detectá oportunidades perdidas en web, redes, posicionamiento, embudo y automatización."
+      "title": "Diagnóstico Digital para CEOs · Masterclass gratuita 1:1 | TrendMakers Academy",
+      "description": "Una sesión estratégica de 90 minutos dedicada exclusivamente al crecimiento digital de tu empresa. Sin costo. Sin compromiso. Enfocado en tu negocio."
     },
     "en": {
-      "title": "Digital Diagnosis for CEOs | TrendMakers Academy",
-      "description": "Learn to assess your website, social channels, positioning, sales funnel and automation to identify missed opportunities and prioritize improvements."
+      "title": "Digital Diagnosis for CEOs · Free 1:1 Masterclass | TrendMakers Academy",
+      "description": "A 90-minute strategic session dedicated exclusively to your company’s digital growth. Free. No commitment. Focused on your business."
     }
   },
   {
@@ -386,11 +373,11 @@
     "image": "logo_academy.png",
     "es": {
       "title": "Ventas Digitales para Emprendedores | TrendMakers Academy",
-      "description": "Curso Ventas Digitales para Emprendedores: aprendé a responder consultas, presentar tu oferta y hacer seguimiento para convertir más interesados en clientes."
+      "description": "Convertí consultas en oportunidades comerciales mediante técnicas de venta, negociación y seguimiento digital."
     },
     "en": {
       "title": "Digital Sales for Entrepreneurs | TrendMakers Academy",
-      "description": "Learn to handle inquiries, present your offer and follow up with prospects to improve sales through WhatsApp, Instagram, email and other digital channels."
+      "description": "Turn inquiries into sales opportunities through selling, negotiation and digital follow-up techniques."
     }
   },
   {
@@ -399,11 +386,11 @@
     "image": "logo_academy.png",
     "es": {
       "title": "Marketing Digital desde Cero | TrendMakers Academy",
-      "description": "Curso Marketing Digital desde Cero: aprendé fundamentos, canales, contenido, funnels, métricas y construí un plan inicial de marketing digital."
+      "description": "Aprendé a diseñar una estrategia de marketing digital para posicionar tu negocio y atraer nuevos clientes."
     },
     "en": {
       "title": "Digital Marketing from Scratch | TrendMakers Academy",
-      "description": "Learn digital marketing fundamentals, channels, content, funnels and metrics, then build an initial marketing plan for your business."
+      "description": "Learn to design a digital marketing strategy to position your business and attract new customers."
     }
   },
   {
@@ -411,12 +398,12 @@
     "type": "Course",
     "image": "logo_academy.png",
     "es": {
-      "title": "Webs que convierten | TrendMakers Academy",
-      "description": "Curso Webs que convierten: aprendé cómo estructurar una web o e-commerce para generar consultas, ventas y leads."
+      "title": "Webs que Convierten | TrendMakers Academy",
+      "description": "Aprendé a diseñar experiencias digitales que generen confianza y transformen visitantes en potenciales clientes."
     },
     "en": {
-      "title": "Websites That Convert | TrendMakers Academy",
-      "description": "Learn to structure websites and online stores that build trust, explain your offer and turn visits into inquiries, sales and leads."
+      "title": "Websites that Convert | TrendMakers Academy",
+      "description": "Learn to design digital experiences that build trust and turn visitors into potential customers."
     }
   },
   {
@@ -432,5 +419,18 @@
       "servicios/web-ecommerce.html",
       "casos-exito/caso-prontoled.html"
     ]
+  },
+  {
+    "file": "academy-cursos/academy-automatizacion-procesos-comerciales.html",
+    "type": "Course",
+    "image": "logo_academy.png",
+    "es": {
+      "title": "Automatización de Procesos Comerciales | TrendMakers Academy",
+      "description": "Automatizá tareas repetitivas y conectá tus herramientas para construir procesos comerciales más eficientes."
+    },
+    "en": {
+      "title": "Sales Process Automation | TrendMakers Academy",
+      "description": "Automate repetitive tasks and connect your tools to build more efficient sales processes."
+    }
   }
 ]

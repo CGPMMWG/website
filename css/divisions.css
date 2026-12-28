@@ -1,0 +1,142 @@
+/* Four divisions: retain the existing card surfaces, entrance effects and breakpoints. */
+/* The shared dark-header hover rule must not turn this white CTA text white. */
+html body .cta-panel #svc-cta-btn {
+  background: #ffffff !important;
+  color: #0b1728 !important;
+}
+html body .cta-panel #svc-cta-btn:is(:hover, :focus-visible, :active) {
+  background: #eaf0ff !important;
+  color: #0b1728 !important;
+  border-color: #cbd9ff !important;
+}
+html body .cta-panel #svc-cta-btn::after { color: #245bdb !important; }
+html body .cta-panel #svc-cta-btn:focus-visible {
+  outline: 3px solid #8faeff;
+  outline-offset: 4px;
+}
+html body #servicios #services-title {
+  font-family: var(--font-heading) !important;
+  font-weight: 700 !important;
+  line-height: 1.02 !important;
+  letter-spacing: normal !important;
+}
+@media (min-width: 768px) {
+  html body #servicios #services-title {
+    font-size: clamp(2.35rem, 4vw, 4rem) !important;
+  }
+}
+html body #servicios .service-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+html body #servicios .service-details > .service-card:nth-child(n) {
+  grid-column: auto !important;
+  min-width: 0;
+}
+html body #servicios .service-card[data-service-id] .service-logo-slot {
+  position: relative;
+  width: 100% !important;
+  height: clamp(104px, 10vw, 144px) !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+}
+html body #servicios .service-card[data-service-id] .service-logo-slot img {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  object-position: left center;
+  transform: none !important;
+}
+html body #servicios .service-card {
+  justify-content: flex-start !important;
+  gap: 22px !important;
+  min-height: 300px !important;
+  padding-bottom: 56px !important;
+}
+/* The logo is the visible heading; retain one semantic heading for screen readers. */
+html body #servicios .service-card > h3 {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+html body #servicios .service-card .service-wordmark {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transition: opacity 350ms ease, transform 500ms ease;
+}
+html body #servicios .wordmark-motion-ready:not(.is-wordmark-visible) .service-wordmark {
+  opacity: 0;
+  transform: translateY(10px);
+}
+html body #servicios .is-wordmark-visible .service-wordmark {
+  opacity: 1;
+  transform: translateY(0);
+}
+html body #servicios .is-wordmark-complete .wordmark-stroke {
+  animation: none !important;
+  stroke-dashoffset: 0;
+}
+html body #servicios .is-wordmark-visible .wordmark-stroke {
+  stroke-dasharray: 1;
+  animation: service-wordmark-draw 850ms ease both;
+  animation-delay: calc(var(--part) * 90ms);
+}
+html body #servicios .is-wordmark-visible .wordmark-text {
+  animation: service-wordmark-text 650ms ease 180ms both;
+}
+html body #servicios .service-card:is(:hover, :focus-visible) .is-wordmark-visible .wordmark-stroke {
+  animation-name: service-wordmark-redraw;
+}
+@keyframes service-wordmark-draw { from { stroke-dashoffset: 1; opacity: .3; } to { stroke-dashoffset: 0; opacity: 1; } }
+@keyframes service-wordmark-redraw { from { stroke-dashoffset: 1; opacity: .3; } to { stroke-dashoffset: 0; opacity: 1; } }
+@keyframes service-wordmark-text { from { opacity: .4; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  html body #servicios .service-card .service-wordmark {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  html body #servicios .service-wordmark * {
+    animation: none !important;
+    transition: none !important;
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+  }
+}
+html body .services-grid .service-tile:nth-child(n) {
+  grid-column: auto;
+  min-width: 0;
+}
+html body .services-grid .tile-logo img {
+  max-width: 100%;
+  height: auto;
+  transform: none;
+}
+html body .hero-visual img[src$=".svg"] {
+  width: 100%;
+  height: auto;
+  transform: none !important;
+}
+html body .hero-visual img[data-service-wordmark] {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: contain;
+  filter: none !important;
+  transform: none !important;
+}
+#branding { scroll-margin-top: 112px; }
+@media (max-width: 640px) {
+  html body #servicios .service-details {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

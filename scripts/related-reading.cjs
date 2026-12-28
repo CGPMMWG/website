@@ -32,23 +32,22 @@ function escape(value) { return String(value).replace(/[&<>"']/g, c=>({'&':'&amp
 function relatedReading(page,lang,pages) {
   const en=lang==='en', prefix=en?'/en/':'/';
   const key=page.file.split('/').pop().replace('.html','');
-  const selected=(recommendations[key]||[]).map(slug=>pages.find(p=>p.file==='blog/'+slug+'.html')).filter(p=>p&&p[lang]).slice(0,3);
+  const selected=(recommendations[key]||['blog-errores-marketing','blog-marketing-estrategico','blog-email-marketing-automatizacion']).map(slug=>pages.find(p=>p.file==='blog/'+slug+'.html')).filter(p=>p&&p[lang]).slice(0,3);
   if(selected.length!==3)throw new Error('Expected three localized recommendations: '+page.file+' '+lang);
   const cards=selected.map(entry=>{
     const slug=entry.file.split('/').pop().replace('.html',''), meta=entry[lang];
     return `<a class="reading-card" href="${prefix+entry.file}"><div class="reading-card__image"><img src="/img/optimized/${artwork[slug]}" width="480" height="270" alt="" loading="lazy" decoding="async"></div><div class="reading-card__body"><span class="reading-card__topic">${escape(topics[slug][en?1:0])}</span><h3>${escape(meta.title.split(' | ')[0])}</h3><p>${escape(meta.description)}</p><span class="reading-card__action">${en?'Read article':'Leer artículo'} <span aria-hidden="true">↗</span></span></div></a>`;
   }).join('');
   const practiceLogos = {
-    'servicios/marketing-automation.html':'MATION.png',
-    'servicios/branding-communication.html':'BRANDING.png',
-    'servicios/web-ecommerce.html':'WEB-ECOMM.png',
-    'servicios/data-analytics.html':'DATA-STRAT.png',
-    'servicios/ia-hub.html':'IA-HUB.png',
+    'servicios/marketing-automation.html':'marketing-growth.svg',
+    'servicios/web-ecommerce.html':'digital-development.svg',
+    'servicios/data-analytics.html':'business-consulting-data.svg',
+    'servicios/ia-hub.html':'ai-automation.svg',
     'casos-exito/caso-prontoled.html':'case-logo-prontoled.png',
     'casos-exito/caso-gope-consulting.html':'case-logo-gope.png',
     'casos-exito/caso-letratec.html':'case-logo-letratec.png'
   };
-  const links=(page.relatedFiles||[]).map(file=>{
+  const links=(page.relatedFiles||[]).filter(file=>!file.startsWith('blog/')).map(file=>{
     const entry=pages.find(p=>p.file===file);
     if(!entry||!entry[lang]||!practiceLogos[file])throw new Error('Missing related destination or logo');
     const client=entry.type==='Article',meta=entry[lang];

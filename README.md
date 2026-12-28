@@ -26,6 +26,10 @@ El generador utiliza el HTML español, los diccionarios de traducción y `script
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/audit-seo.ps1
 ```
 
-Con Node y las dependencias instaladas, ejecutar `npm run check:seo` y `npm run check:paths`.
+Con Node y las dependencias instaladas, ejecutar `npm run check:seo`, `npm run check:paths` y `npm run check:divisions`.
+
+Las cuatro divisiones se editan en `index.html`, `js/script.js`, las páginas de `servicios/` y sus diccionarios ES/EN. Los títulos y descripciones SEO se mantienen en `scripts/seo-pages.json`; ejecutar `npm run build:seo` para regenerar inglés, datos estructurados y sitemap. `css/divisions.css` adapta las tarjetas a cuatro divisiones. La antigua URL de Branding se conserva como redirección hacia la sección integrada en Marketing & Growth y se regenera con `scripts/service-redirects.cjs`.
 
 Consultar [SEO](docs/SEO.md), [Analytics](docs/GA4.md) e [informe de auditoría](docs/SEO-AUDIT-2026-10-14.md).
+
+Las fuentes Inter y Space Grotesk se sirven desde `fonts/` mediante `css/fonts.css`, con sus licencias OFL. `npm run check:typography` verifica la carga local y los acentos en HTML estático y con JavaScript. Guardar las fuentes de contenido como UTF-8; evitar reescribir texto acentuado mediante tuberías de consola con otra codificación.

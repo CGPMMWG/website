@@ -1,5 +1,31 @@
 ﻿/* Header and language selector overrides */
 
+/* Stationary hit areas prevent hover feedback loops at menu edges. */
+html body nav .desktop-menu > li > a.menu-item {
+  display: inline-flex;
+  align-items: center;
+}
+html body nav :is(a, button),
+html body nav :is(a, button):is(:hover, :focus, :active) {
+  transform: none !important;
+  translate: none !important;
+  scale: none !important;
+  animation: none !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+  transition: color 120ms ease, background-color 120ms ease, border-color 120ms ease !important;
+}
+html body nav a::after {
+  display: none !important;
+  pointer-events: none !important;
+}
+html body nav .dropdown-menu {
+  top: 100% !important;
+  margin-top: 0 !important;
+  transform: none !important;
+  transition: opacity 120ms ease !important;
+}
+
 /* Glassy, modern nav */
 nav {
   background: rgba(10, 10, 16, 0.28) !important;
@@ -69,7 +95,7 @@ nav ul li a {
 .dropdown .caret { font-size: 0.8em; opacity: 0.8; }
 .dropdown-menu {
   position: absolute;
-  top: 110%;
+  top: 100%;
   left: 0;
   min-width: 200px;
   padding: 10px;
@@ -79,9 +105,9 @@ nav ul li a {
   box-shadow: 0 16px 38px rgba(0,0,0,0.45);
   backdrop-filter: blur(12px) saturate(120%);
   opacity: 0;
-  transform: translateY(10px) scale(0.98);
+  transform: none;
   pointer-events: none;
-  transition: opacity 200ms ease, transform 200ms ease;
+  transition: opacity 120ms ease;
 }
 .dropdown-menu li { list-style: none; margin: 4px 0; }
 .dropdown-menu a { display: block; padding: 8px 10px; border-radius: 10px; color: #e9e4ff; }
@@ -89,7 +115,7 @@ nav ul li a {
 .dropdown:hover .dropdown-menu,
 .dropdown:focus-within .dropdown-menu {
   opacity: 1;
-  transform: translateY(0) scale(1);
+  transform: none;
   pointer-events: auto;
 }
 

@@ -1,0 +1,22 @@
+const {fs,path,root,browser}=require('./site-tools.cjs');
+const version='20261227-center-entry';
+async function files(dir){const out=[];for(const e of await fs.readdir(dir,{withFileTypes:true})){if(e.isDirectory()&&!['node_modules','.git','.validation','.codex','.agents'].includes(e.name))out.push(...await files(path.join(dir,e.name)));else if(e.isFile()&&e.name.endsWith('.html'))out.push(path.join(dir,e.name));}return out;}
+(async()=>{const b=await browser();let changed=0;try{const p=await b.newPage();for(const file of await files(root)){let source=await fs.readFile(file,'utf8');if(!source.includes('top-agency-menu')||/class="[^"]*academy-(?:course-)?page/.test(source))continue;const match=source.match(/<nav\b[^>]*>[\s\S]*?<\/nav>/i);if(!match)continue;const relative=path.relative(root,file),base=path.relative(path.dirname(file),root).replace(/\\/g,'/')||'.';const result=await p.evaluate(({html,english})=>{
+ const doc=new DOMParser().parseFromString(html,'text/html'),nav=doc.querySelector('nav'),desktop=nav.querySelector('.desktop-menu');if(!desktop||!nav.querySelector('.top-agency-menu'))return null;
+ const before=[...nav.querySelectorAll('a')].map(a=>a.getAttribute('href')).sort();
+ nav.classList.add('tm-floating-nav');nav.setAttribute('aria-label',english?'Main navigation':'Navegación principal');nav.querySelector('.tm-nav-actions')?.removeAttribute('hidden');
+ let actions=nav.querySelector('.tm-nav-actions');if(!actions){actions=doc.createElement('div');actions.className='tm-nav-actions';const lang=nav.querySelector('.nav-lang')||nav.querySelector('.language-selector');if(lang)actions.appendChild(lang);const cta=desktop.querySelector('.nav-cta');if(cta){const li=cta.closest('li');actions.appendChild(cta);li?.remove();}nav.appendChild(actions);}
+ nav.querySelectorAll('.nav-cta').forEach(a=>{a.textContent=english?"Let's Talk":'Hablemos';});
+ nav.querySelectorAll('.hamburger:not(.tm-nav-toggle)').forEach(e=>e.remove());
+ let toggle=nav.querySelector('.tm-nav-toggle');if(!toggle){toggle=doc.createElement('button');toggle.type='button';toggle.className='tm-nav-toggle';toggle.innerHTML='<span></span><span></span><span></span>';actions.appendChild(toggle);}toggle.removeAttribute('onclick');toggle.setAttribute('aria-controls','tm-mobile-panel');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label',english?'Toggle navigation':'Abrir o cerrar navegación');
+ const mobile=nav.querySelector('.mobile-menu');if(mobile){mobile.id='tm-mobile-panel';mobile.classList.add('tm-mobile-panel');mobile.classList.remove('active');mobile.querySelectorAll('[onclick]').forEach(a=>a.removeAttribute('onclick'));}
+ const dropdown=nav.querySelector('.dropdown');if(dropdown){dropdown.classList.add('about-dropdown');const button=dropdown.querySelector('.dropdown-toggle');button?.removeAttribute('onclick');button?.setAttribute('aria-expanded','false');button?.setAttribute('aria-controls','tm-about-menu');const submenu=dropdown.querySelector('.dropdown-menu');if(submenu)submenu.id='tm-about-menu';}
+ const chevron='<svg class="tm-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>';
+ nav.querySelectorAll('.caret,.lang-caret').forEach(e=>{e.innerHTML=chevron;e.setAttribute('aria-hidden','true');});
+ const after=[...nav.querySelectorAll('a')].map(a=>a.getAttribute('href')).sort();if(JSON.stringify(before)!==JSON.stringify(after))throw Error('Navigation destinations changed');return nav.outerHTML;
+ },{html:match[0],english:/^en[\\/]/.test(relative)});if(!result)continue;
+ const old=source;source=source.replace(match[0],result);const css=/<link\b[^>]*href="[^"]*css\/navigation\.css[^\"]*"[^>]*>/g,js=/<script\b[^>]*src="[^"]*js\/navigation\.js[^\"]*"[^>]*><\/script>/g;
+ source=source.replace(css,'').replace(js,'').replace('</body>',`<link rel="stylesheet" href="${base}/css/navigation.css?v=${version}"><script src="${base}/js/navigation.js?v=${version}"></script></body>`);
+ const strip=s=>s.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/i,'').replace(css,'').replace(js,'');if(strip(old)!==strip(source))throw Error('Unexpected changes outside navigation: '+relative);
+ await fs.writeFile(file,source,'utf8');changed++;
+ }console.log('Updated shared main navigation on '+changed+' pages; Academy excluded.');}finally{await b.close();}})().catch(e=>{console.error(e);process.exit(1)});

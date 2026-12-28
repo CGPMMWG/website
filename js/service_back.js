@@ -16,7 +16,7 @@
       }
     }
 
-    button.href = cameFromPortfolio ? '/servicios/' : '/index.html#problema';
+    button.href = cameFromPortfolio ? '/servicios/' : '/index.html#servicios';
   }
 
   if (document.readyState === 'loading') {

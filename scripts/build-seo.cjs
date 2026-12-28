@@ -4,7 +4,8 @@ const {fs,path,root,origin,pages,route,localized,browser,server} = require('./si
 const { portableMarkup } = require('./portable-paths.cjs');
 const { relatedReading } = require('./related-reading.cjs');
 const { relatedContent } = require('./related-content.cjs');
-const stamp = '20260921-seo';
+const { writeServiceRedirects } = require('./service-redirects.cjs');
+const stamp = '20261222-typefix';
 const optimizedDir = path.join(root,'img/optimized');
 const assets = {};
 const plainLogo = /^(DATA-STRAT|IA-HUB|MATION|BRANDING|WEB-ECOMM|LETRA|logo1)\./i;
@@ -48,7 +49,7 @@ async function optimizeImages() {
 function configFor(page,lang) {
   const meta = page[lang];
   const topics = {
-    branding:['servicios/branding-communication.html','blog/blog-branding.html','casos-exito/caso-gope-consulting.html'],
+    branding:['servicios/marketing-automation.html','blog/blog-branding.html','casos-exito/caso-gope-consulting.html'],
     web:['servicios/web-ecommerce.html','blog/blog-websites1.html','casos-exito/caso-letratec.html'],
     ai:['servicios/ia-hub.html','blog/blog-ia-marketing-growth.html','servicios/data-analytics.html'],
     marketing:['servicios/marketing-automation.html','blog/blog-email-marketing-automatizacion.html','casos-exito/caso-prontoled.html']
@@ -75,7 +76,7 @@ function schemaFor(page,lang,heading) {
   const image = {'@type':'ImageObject','@id':canonical+'#image',url:origin+asset.src,width:asset.width,height:asset.height};
   const orgId=origin+'/#organization',siteId=origin+'/#website';
   const graph = [
-    {'@type':'Organization','@id':orgId,name:'TrendMakers',alternateName:'TrendMakers Agency',url:origin+'/',logo:{'@type':'ImageObject',url:origin+'/img/logo1.png',width:384,height:379},email:'info@trendmakers.agency',telephone:'+54 11 2254-9351',sameAs:['https://www.linkedin.com/company/trendmakersagency','https://www.instagram.com/trendmakersagency.ok?rpxt=cTN1Z3N0ejk1YmJu'],contactPoint:[{'@type':'ContactPoint',contactType:'sales',email:'info@trendmakers.agency',availableLanguage:['Spanish','English']}]},
+    {'@type':'Organization','@id':orgId,name:'TrendMakers',alternateName:'TrendMakers ? Your Growth Partner',description:'Business, Marketing & Technology Consulting',url:origin+'/',logo:{'@type':'ImageObject',url:origin+'/img/logo1.png',width:384,height:379},email:'info@trendmakers.agency',telephone:'+54 11 2254-9351',sameAs:['https://www.linkedin.com/company/trendmakersagency','https://www.instagram.com/trendmakersagency.ok?rpxt=cTN1Z3N0ejk1YmJu'],contactPoint:[{'@type':'ContactPoint',contactType:'sales',email:'info@trendmakers.agency',availableLanguage:['Spanish','English']}]},
     {'@type':'WebSite','@id':siteId,url:origin+'/',name:'TrendMakers',inLanguage:['es','en'],publisher:{'@id':orgId}},
     image,
     {'@type':['CollectionPage','AboutPage'].includes(page.type)?page.type:'WebPage','@id':canonical+'#webpage',url:canonical,name:meta.title,description:meta.description,inLanguage:lang,isPartOf:{'@id':siteId},primaryImageOfPage:{'@id':image['@id']},about:{'@id':orgId}}
@@ -110,12 +111,18 @@ function schemaFor(page,lang,heading) {
 // This function runs in Chromium's parser, with no page scripts or network requests.
 function transform({html,page,lang,assets,config,graph,stamp,origin,cleanup}) {
   const doc = new DOMParser().parseFromString(html.replace(/\uFEFF/g,''),'text/html');
+  // Consent is live, stateful UI, never part of a static translated snapshot.
+  doc.querySelectorAll('.tm-consent').forEach(el=>el.remove());
+  doc.querySelectorAll('.tm-privacy-links').forEach(el=>{el.querySelectorAll('.tm-footer-social-inline').forEach(social=>doc.body.appendChild(social));el.remove();});
+  doc.querySelectorAll('link[href*="css/consent.css"]').forEach(el=>el.remove());
   const canonical=origin+(lang==='en'?'/en':'')+'/'+page.file.replace(/index\.html$/,'');
   const originalUrl=origin+(cleanup&&lang==='en'?'/en/':'/')+page.file;
   const meta=page[lang];
   doc.querySelectorAll('.seo-related').forEach(el=>el.remove());
   doc.documentElement.lang=lang;doc.documentElement.dataset.siteLanguage=lang;
   doc.title=meta.title;
+  doc.querySelectorAll('link[href*="/fonts.css"]').forEach(el=>el.remove());
+  const fontLink=doc.createElement('link');fontLink.rel='stylesheet';fontLink.href='/css/fonts.css?v='+stamp;doc.head.appendChild(fontLink);
   doc.querySelectorAll('meta[name="description"],meta[name="robots"],meta[property^="og:"],meta[name^="twitter:"],meta[name="thumbnail"],link[rel="canonical"],link[rel="alternate"][hreflang],link[rel="image_src"],script[type="application/ld+json"],#page-seo,script[src*="site-locale.js"],link[href*="/seo.css"],#seo-noscript').forEach(el=>el.remove());
   const add=(tag,attrs,content)=>{const el=doc.createElement(tag);for(const [key,value]of Object.entries(attrs))el.setAttribute(key,value);if(content!==undefined)el.textContent=content;doc.head.appendChild(el);return el;};
   add('meta',{name:'description',content:meta.description});
@@ -306,6 +313,7 @@ async function main() {
     })]);
     await fs.writeFile(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+entries.join('\n')+'\n</urlset>\n');
     await fs.writeFile(path.join(root,'robots.txt'),'User-agent: *\nAllow: /\n\nSitemap: '+origin+'/sitemap.xml\n');
+    await writeServiceRedirects();
     console.log(`SEO: ${pages.length} Spanish + ${pages.filter(p=>p.en).length} English pages. Sitemap rebuilt.`);
   } finally {await chrome.close();}
 }
