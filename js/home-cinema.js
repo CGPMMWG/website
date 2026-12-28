@@ -1,7 +1,7 @@
 (()=>{const hero=document.querySelector('#tm-cinema-hero');if(!hero)return;const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,key='tm-cinema-intro-2027',controls=hero.querySelector('.tmc-intro-controls'),progress=hero.querySelector('.tmc-progress'),copy=hero.querySelector('.tmc-final-copy');let start=0,raf=0,intro=false,scene=3;
 function store(){try{sessionStorage.setItem(key,'seen');}catch{}}function setScene(n){if(scene===n)return;scene=n;hero.dataset.scene=n;copy.inert=n!==3;hero.dispatchEvent(new CustomEvent('cinema-scene',{detail:{scene:n}}));if(n===3){hero.classList.remove('tmc-final-enter');void hero.offsetWidth;hero.classList.add('tmc-final-enter');}}
 let pending=false,elapsed=0;
-const timeline={first:2200,second:4400,final:7200,end:8000};
+const timeline={first:2050,second:4100,final:6750,end:7500};
 function finish(){pending=false;hero.classList.remove('tmc-waiting');intro=false;cancelAnimationFrame(raf);setScene(3);controls.hidden=true;copy.inert=false;store();}
 function tick(now){if(!intro)return;const delta=now-start;start=now;if(!document.hidden)elapsed+=Math.min(delta,100);const n=elapsed<timeline.first?0:elapsed<timeline.second?1:elapsed<timeline.final?2:3;setScene(n);const pct=Math.min(100,elapsed/timeline.end*100);progress.style.setProperty('--progress',pct+'%');progress.setAttribute('aria-valuenow',Math.round(pct));if(elapsed>=timeline.end)finish();else raf=requestAnimationFrame(tick);}
 function play(){if(reduce){finish();return;}cancelAnimationFrame(raf);intro=true;controls.hidden=false;hero.classList.remove('tmc-final-enter','tmc-waiting');elapsed=0;progress.style.setProperty('--progress','0%');progress.setAttribute('aria-valuenow','0');start=performance.now();setScene(0);raf=requestAnimationFrame(tick);}
