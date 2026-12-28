@@ -15,11 +15,11 @@ const {browser,server}=require('./site-tools.cjs'),assert=require('node:assert/s
   await p.waitForFunction(()=>!document.querySelector('.tmc-waiting'));
   const hero=p.locator('#tm-cinema-hero');
   assert.equal(await hero.getAttribute('data-scene'),'0');
-  await p.waitForTimeout(3200);assert.equal(await hero.getAttribute('data-scene'),'0','first phrase gets four readable seconds');
+  await p.waitForTimeout(1600);assert.equal(await hero.getAttribute('data-scene'),'0','first phrase gets 2.2 seconds');
   await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='1',{},{timeout:5000});
-  await p.waitForTimeout(3000);assert.equal(await hero.getAttribute('data-scene'),'1','second phrase stays readable');
+  await p.waitForTimeout(1600);assert.equal(await hero.getAttribute('data-scene'),'1','second phrase stays readable');
   await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='2',{},{timeout:5000});
-  await p.waitForTimeout(4000);assert.equal(await hero.getAttribute('data-scene'),'2','longest phrase gets five seconds');
+  await p.waitForTimeout(2200);assert.equal(await hero.getAttribute('data-scene'),'2','longest phrase gets 2.8 seconds');
   await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='3',{},{timeout:5000});
   await p.locator('[data-cinema-replay]').click();assert.equal(await hero.getAttribute('data-scene'),'0');
   await p.locator('[data-cinema-skip]').click();assert.equal(await hero.getAttribute('data-scene'),'3');
