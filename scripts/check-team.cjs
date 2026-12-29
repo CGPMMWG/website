@@ -39,7 +39,7 @@ async function main(){
    const label=lang+' '+width;
    assert.equal(result.sections.length,7,label+': seven sections');
    for(const [i,name]of ['hero','expertise','culture','ecosystem','leadership','people','careers'].entries())assert.ok(result.sections[i].includes('tm-'+(i===0?'team-':'')+name),label+': ordered section '+name);
-   assert.equal(result.h1,1);assert.equal(result.disciplines,4);assert.equal(result.cols,width>700?2:1,label+': discipline grid');assert.equal(result.principles,4);assert.equal(result.logos,9);assert.equal(result.members,0);
+   assert.equal(result.h1,1);assert.equal(result.disciplines,4);assert.equal(result.cols,width>700?2:1,label+': discipline grid');assert.equal(result.principles,4);assert.equal(result.logos,18);assert.equal(result.members,0);
    assert.equal(result.hero,lang==='es'?'Mentes distintas.Una visión.':'Different minds.One vision.',label+': translated hero');
    if(lang==='es')assert.ok(!/OUR EXPERTISE|OUR DNA|TECHNOLOGY ECOSYSTEM|Great things|Founder & Managing Director/.test(result.text),label+': untranslated headings');
    assert.equal(result.linkedin,'https://www.linkedin.com/in/gottler/');assert.equal(decodeURIComponent(result.career),'mailto:info@trendmakers.agency?subject=Trabajá con nosotros');
