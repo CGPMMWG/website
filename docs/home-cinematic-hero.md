@@ -45,3 +45,5 @@ El reflejo móvil se integra en el shader de la propia superficie, sin una segun
 `scripts/check-home-logo-motion.cjs` captura seis posiciones del cursor durante la animación a 375 y 1440 px, comprueba errores de shaders, las cuatro barras y el CTA. Se revisaron las secuencias capturadas sin observar los cuadrados negros reportados.
 
 La prueba `scripts/check-home-cinema-timing.cjs` retiene el preloader y las descargas de fondos para verificar el arranque y los tiempos de lectura en ES/EN, desktop y mobile.
+
+La intro se marca como vista al comenzar, para no repetirse al recargar a mitad de la secuencia. El scroll permanece libre y la termina por rueda, gesto de un dedo o scroll del body/teclado. Saltar intro tiene un objetivo de al menos 44 px.

@@ -11,7 +11,7 @@ const {browser,server}=require('./site-tools.cjs'),assert=require('node:assert/s
   assert.equal(await p.locator('.tmc-waiting').count(),1,'wait for loader');
   release();await p.waitForFunction(()=>[...document.querySelectorAll('.tmc-background img')].every(i=>i.complete));
   await p.waitForTimeout(1000);assert.equal(await p.locator('.tmc-waiting').count(),1,'loaded images must not start before loader clears');
-  await hold.evaluate(e=>e.remove());
+  await p.addStyleTag({content:'.tm-consent{display:none!important}'});await hold.evaluate(e=>e.remove());
   await p.waitForFunction(()=>!document.querySelector('.tmc-waiting'));
   const hero=p.locator('#tm-cinema-hero');
   assert.equal(await hero.getAttribute('data-scene'),'0');
@@ -21,9 +21,9 @@ const {browser,server}=require('./site-tools.cjs'),assert=require('node:assert/s
   await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='2',{},{timeout:5000});
   await p.waitForTimeout(2200);assert.equal(await hero.getAttribute('data-scene'),'2','longest phrase gets 2.65 seconds');
   await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='3',{},{timeout:5000});
-  await p.locator('[data-cinema-replay]').click();assert.equal(await hero.getAttribute('data-scene'),'0');
+  await p.locator('[data-cinema-replay]').click();await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='0');assert.equal(await hero.getAttribute('data-scene'),'0');
   await p.locator('[data-cinema-skip]').click();assert.equal(await hero.getAttribute('data-scene'),'3');
-  assert.deepEqual(errors,[]);await p.close();console.log(file+' '+width+': loader gate, assets, reading time, replay and skip passed');
+  await p.locator('[data-cinema-replay]').click();await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='0');await p.evaluate(()=>{document.body.scrollTop=200;window.scrollTo(0,200)});await p.waitForFunction(()=>document.querySelector('#tm-cinema-hero').dataset.scene==='3');assert.ok(await p.evaluate(()=>Math.max(scrollY,document.body.scrollTop)>50),'scroll remains free');await p.reload();assert.equal(await hero.getAttribute('data-scene'),'3','intro does not repeat this session');assert.deepEqual(errors,[]);await p.close();console.log(file+' '+width+': loader gate, assets, reading time, replay and skip passed');
  }));
  const p=await b.newPage({reducedMotion:'reduce'});await p.goto(s.url+'/index.html');assert.equal(await p.locator('#tm-cinema-hero').getAttribute('data-scene'),'3');assert.equal(await p.locator('.tmc-waiting').count(),0);await p.close();console.log('Reduced motion passed');
 }finally{await b.close();await s.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

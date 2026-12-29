@@ -10,3 +10,7 @@ html body header.tm-cinema .tmc-final-copy h1,html body header.tm-cinema .tmc-fi
 
 /* Keep the presentation clock and visuals waiting for the loader and hero assets. */
 .tm-cinema.tmc-waiting :is(.tmc-world,.tmc-webgl,.tmc-story,.tmc-final-copy,.tmc-fallback-art,.tmc-client-icons,.tmc-chip-mark){opacity:0!important;transition:none!important}
+
+/* Clear, touch-friendly exit while the first-session story plays. */
+.tm-cinema .tmc-intro-controls [data-cinema-skip]{min-height:44px;padding:10px 17px;border:1px solid #9cbbdf70;border-radius:999px;background:#07152ed9;color:#fff;font-size:13px;backdrop-filter:blur(8px)}
+.tm-cinema .tmc-intro-controls [data-cinema-skip]:hover{background:#163361;border-color:#8edfff}
