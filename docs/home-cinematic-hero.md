@@ -4,7 +4,7 @@ Se reemplazó únicamente el hero de `index.html` y `en/index.html`. La siguient
 
 ## Secuencia
 
-La secuencia espera a que termine el preloader y se decodifiquen los fondos y las fuentes. Las escenas duran 2,05, 2,05 y 2,65 segundos; la escena final aparece a los 6,75 segundos y permanece disponible. El tiempo se pausa con la ventana oculta y no consume saltos largos de renderizado.
+La secuencia espera a que termine el preloader y se decodifiquen los fondos y las fuentes. Las escenas duran 2,05, 2,05 y 2,65 segundos; la escena final aparece a los 6,75 segundos y permanece disponible. El tiempo se pausa con la ventana oculta y mantiene el tiempo real aunque bajen los FPS.
 
 Se puede saltar con el botón, Escape o al comenzar a hacer scroll. `sessionStorage` reproduce la intro una vez por sesión. Hay un botón discreto de reproducción. Movimiento reducido muestra directamente la escena final. El CTA funciona incluso sin JavaScript o WebGL mediante un respaldo SVG.
 
@@ -49,3 +49,5 @@ La prueba `scripts/check-home-cinema-timing.cjs` retiene el preloader y las desc
 La intro se marca como vista al comenzar, para no repetirse al recargar a mitad de la secuencia. El scroll permanece libre y la termina por rueda, gesto de un dedo o scroll del body/teclado. Saltar intro tiene un objetivo de al menos 44 px.
 
 Mensaje vigente: El mundo cambió. / La tecnología evolucionó. / La manera de competir también. / Tu empresa está preparada? / Hagamos que lo esté.
+
+El reloj de la intro usa tiempo visible real, con un intervalo de respaldo independiente de requestAnimationFrame. Evita que una baja de FPS alargue la tercera escena. Se verificaron frames demorados 300 ms en 390 y 1440 px.
