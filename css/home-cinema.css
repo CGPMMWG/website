@@ -18,3 +18,6 @@ html body header.tm-cinema .tmc-final-copy h1,html body header.tm-cinema .tmc-fi
 /* Keep the longer closing message balanced beside the isotype. */
 html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{font-size:clamp(2rem,4.2vw,5.25rem)!important}
 @media(max-width:600px){html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{font-size:clamp(2rem,8.6vw,3.2rem)!important}}
+
+/* Extend the gradient paint box below descenders, without shifting the CTA. */
+html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{padding-bottom:.2em;margin-bottom:-.2em;overflow:visible}
