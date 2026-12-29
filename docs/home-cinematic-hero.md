@@ -47,3 +47,5 @@ El reflejo móvil se integra en el shader de la propia superficie, sin una segun
 La prueba `scripts/check-home-cinema-timing.cjs` retiene el preloader y las descargas de fondos para verificar el arranque y los tiempos de lectura en ES/EN, desktop y mobile.
 
 La intro se marca como vista al comenzar, para no repetirse al recargar a mitad de la secuencia. El scroll permanece libre y la termina por rueda, gesto de un dedo o scroll del body/teclado. Saltar intro tiene un objetivo de al menos 44 px.
+
+Mensaje vigente: El mundo cambió. / La tecnología evolucionó. / La manera de competir también. / Tu empresa está preparada? / Hagamos que lo esté.
