@@ -51,3 +51,9 @@ La intro se marca como vista al comenzar, para no repetirse al recargar a mitad 
 Mensaje vigente: El mundo cambió. / La tecnología evolucionó. / La manera de competir también. / Tu empresa está preparada? / Hagamos que lo esté.
 
 El reloj de la intro usa tiempo visible real, con un intervalo de respaldo independiente de requestAnimationFrame. Evita que una baja de FPS alargue la tercera escena. Se verificaron frames demorados 300 ms en 390 y 1440 px.
+
+## Estabilidad de la escena completa
+
+El hero usa ahora un render nativo de una sola pasada, sin recomponer alpha y bloom en buffers de pantalla completa. Se conserva el material, geometría y animación del logo. El canvas se redimensiona solo ante un cambio real y su resolución interna se limita a 2,5 millones de píxeles. Fondo y canvas tienen pintura aislada; se elimina la perspectiva global y las promociones permanentes de los fondos.
+
+Prueba de 12 capturas sucesivas por viewport, con movimiento de cursor, en 390, 1440 y 2520 px: sin errores WebGL ni caídas bruscas de luminancia. Esta prueba local no reproduce todos los drivers o navegadores posibles.

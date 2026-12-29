@@ -21,3 +21,8 @@ html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{font-size:clamp(2rem,4
 
 /* Extend the gradient paint box below descenders, without shifting the CTA. */
 html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{padding-bottom:.2em;margin-bottom:-.2em;overflow:visible}
+
+/* Keep the background and live canvas in separate paint layers. */
+html body header.tm-cinema{perspective:none!important}
+.tm-cinema .tmc-world,.tm-cinema .tmc-webgl{contain:paint}
+.tm-cinema .tmc-background{will-change:auto}
