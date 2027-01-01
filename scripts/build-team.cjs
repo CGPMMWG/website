@@ -18,11 +18,11 @@ async function main(){
     const floating=[...doc.querySelectorAll('a.whatsapp-button,a.email-button')].map(el=>el.outerHTML).join('');
     const original={nav,footer};
     doc.body.className='team-page';
-    doc.body.innerHTML=`<div class="content">${nav}<main id="equipo" data-team-language="${lang}">${main}</main>${footer}</div>${floating}<script src="${base}js/script.js?v=20261223-founder-bio"></script><script src="${base}js/team-config.js?v=20261223-founder-bio"></script><script src="${base}js/team-i18n.js?v=20261223-founder-bio"></script><script src="${base}js/navigation.js?v=20261227-center-entry"></script>`;
+    doc.body.innerHTML=`<div class="content">${nav}<main id="equipo" data-team-language="${lang}">${main}</main>${footer}</div>${floating}<script src="${base}js/script.js?v=20261223-founder-bio"></script><script src="${base}js/team-config.js?v=20261223-founder-bio"></script><script src="${base}js/team-purpose-art.js?v=20261230-purpose"></script><script src="${base}js/team-i18n.js?v=20261230-team-order"></script><script src="${base}js/team-purpose-motion.js?v=20261230-purpose"></script><script src="${base}js/team-worldwide.js?v=20261230-worldwide"></script><script src="${base}js/navigation.js?v=20261227-center-entry"></script>`;
     doc.documentElement.lang=lang;doc.documentElement.dataset.siteLanguage=lang;
     doc.querySelectorAll('link[rel="stylesheet"]').forEach(el=>el.remove());
-    for(const name of ['style','header_overrides','header_dark_global','casos_overrides','social-footer','seo','fonts','team','navigation']){
-     const link=doc.createElement('link');link.rel='stylesheet';link.href=base+'css/'+name+'.css?v='+(name==='navigation'?'20261227-center-entry':name==='team'?'20261223-executive':'20261223-founder-bio');doc.head.appendChild(link);
+    for(const name of ['style','header_overrides','header_dark_global','casos_overrides','social-footer','seo','fonts','team','team-purpose','team-worldwide','navigation']){
+     const link=doc.createElement('link');link.rel='stylesheet';link.href=base+'css/'+name+'.css?v='+(name==='navigation'?'20261227-center-entry':name==='team-worldwide'?'20261230-worldwide':name==='team-purpose'?'20261230-purpose':name==='team'?'20261223-executive':'20261223-founder-bio');doc.head.appendChild(link);
     }
     const icon=doc.createElement('link');icon.rel='icon';icon.type='image/png';icon.href=base+'img/logo1.png';
     if(!doc.querySelector('link[rel="icon"]'))doc.head.appendChild(icon);
@@ -53,9 +53,6 @@ async function main(){
    },{source,main,base,t,lang,config});
    await fs.writeFile(file,html);console.log('Team: '+file);
   }
-  const file='scripts/seo-pages.json',pages=JSON.parse(await fs.readFile(file,'utf8')),team=pages.find(p=>p.file==='equipo/index.html');
-  for(const lang of ['es','en'])team[lang]={title:copy[lang].metaTitle,description:copy[lang].metaDescription};
-  await fs.writeFile(file,JSON.stringify(pages,null,2)+'\n');
  }finally{await chrome.close();}
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

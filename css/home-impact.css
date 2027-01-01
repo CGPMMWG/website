@@ -51,3 +51,8 @@ html body #inicio.tm-impact .impact-item p{font-family:var(--font-body);font-siz
 @media(prefers-reduced-motion:reduce){#inicio.tm-impact *,#inicio.tm-impact *::before,#inicio.tm-impact *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.impact-pulse{display:none}#inicio.tm-impact svg :is(path,circle){stroke-dashoffset:0!important}}
 
 .impact-arrival-glow{position:absolute;inset:-2px;border-radius:50%;pointer-events:none;opacity:0;box-shadow:0 0 18px #67d9ff70,0 0 42px #5d87ff55;outline:1px solid #8bcfff70}
+/* Draw each glyph when its own card or diagram reaches the visitor. */
+html body #inicio.tm-impact.impact-motion-ready [data-tm-reveal="entered"] :is(.impact-disc,.impact-icon) svg :is(path,circle){animation:impact-draw .85s cubic-bezier(.3,.65,.3,1) both!important;animation-delay:calc(.12s + var(--glyph-order,0)*.28s + var(--stroke-step,0)*.07s)!important}
+html body #inicio.tm-impact.impact-motion-ready [data-tm-reveal="pending"] :is(.impact-disc,.impact-icon) svg :is(path,circle){animation:none!important;stroke-dasharray:1!important;stroke-dashoffset:1!important}
+html body #inicio.tm-impact:not(.impact-visible) :is(.impact-disc,.impact-icon) svg :is(path,circle){animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){html body #inicio.tm-impact.impact-motion-ready :is(.impact-disc,.impact-icon) svg :is(path,circle){animation:none!important;stroke-dashoffset:0!important}}

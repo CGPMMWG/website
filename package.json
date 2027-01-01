@@ -7,7 +7,12 @@
     "check:paths": "node scripts/check-paths.cjs",
     "check:divisions": "node scripts/check-divisions.cjs",
     "check:typography": "node scripts/check-typography.cjs",
-    "check:case-impact": "node scripts/check-case-impact.cjs"
+    "check:case-impact": "node scripts/check-case-impact.cjs",
+    "build:services": "node scripts/build-services-overview.cjs",
+    "check:services": "node scripts/check-services-overview.cjs",
+    "check:ai-lab": "node scripts/check-services-ai-lab-engine.cjs && node scripts/check-services-ai-lab.cjs",
+    "build:contact": "node scripts/build-home-contact.cjs",
+    "check:contact": "node scripts/check-home-contact.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1",

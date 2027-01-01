@@ -1,0 +1,122 @@
+/* Cinematic homepage contact only. Native HTML submission remains usable. */
+html body #contact-form.hc-contact{position:relative!important;isolation:isolate;overflow:hidden!important;padding:100px 0 95px!important;margin:0!important;background:radial-gradient(ellipse at 85% 15%,#16255180,transparent 52%),radial-gradient(ellipse at 0 95%,#0c367c75,transparent 55%),#020817!important;color:#fff!important;text-align:left!important;font-family:Inter,Arial,sans-serif!important;border:0!important}
+#contact-form.hc-contact *,#contact-form.hc-contact *:before,#contact-form.hc-contact *:after{box-sizing:border-box}
+#contact-form.hc-contact [hidden]{display:none!important}
+#contact-form.hc-contact :is(h2,h3,p,fieldset){margin:0}
+#contact-form.hc-contact :is(a,button,input,textarea):focus-visible{outline:2px solid #57ddff!important;outline-offset:4px}
+#contact-form.hc-contact .hc-wrap{position:relative;z-index:1;width:min(1360px,calc(100% - 96px));margin:auto;display:grid;grid-template-columns:minmax(0,.45fr) minmax(0,.55fr);gap:65px;align-items:start}
+#contact-form.hc-contact .hc-copy{min-width:0;padding-top:34px;padding-bottom:210px}
+#contact-form.hc-contact .hc-eyebrow{font-size:11px;font-weight:700;letter-spacing:.24em;color:#5de5fa;line-height:1.6;margin-bottom:27px}
+html body #contact-form.hc-contact h2{font-family:Inter,Arial,sans-serif!important;font-size:clamp(2.6rem,4.35vw,4.8rem)!important;font-weight:700!important;line-height:1.07!important;letter-spacing:-.055em!important;color:#fff!important;margin:0 0 29px!important;padding:0!important;text-align:left!important;background:none!important;border:0!important;text-shadow:none!important;max-width:650px!important}
+#contact-form.hc-contact h2>span,#contact-form.hc-contact h2>strong{display:block}
+#contact-form.hc-contact h2>strong{background:linear-gradient(100deg,#1470ff,#00d9ff 82%);background-clip:text;-webkit-background-clip:text;color:transparent!important;font-weight:700;padding-bottom:.12em}
+#contact-form.hc-contact h2:after,#contact-form.hc-contact h2:before{display:none!important}
+#contact-form.hc-contact .hc-intro{font-size:17px;line-height:1.75;color:#bccce3;max-width:440px;margin-bottom:34px}
+#contact-form.hc-contact .hc-direct{display:grid;gap:18px}
+#contact-form.hc-contact .hc-direct>a{display:flex;align-items:center;gap:12px;width:fit-content;font-size:14px;font-weight:500;color:#d3e4f8;text-decoration:none;transition:color .2s}
+#contact-form.hc-contact .hc-direct>a:hover{color:#65e4ff}
+#contact-form.hc-contact .hc-direct svg{width:21px;height:21px;color:#6fbbec;flex-shrink:0}
+#contact-form.hc-contact .hc-arrow{display:inline-block;transition:transform .25s;flex-shrink:0}
+#contact-form.hc-contact :is(a,button):hover .hc-arrow{transform:translate(3px,-3px)}
+#contact-form.hc-contact .hc-ambient{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#contact-form.hc-contact .hc-world{position:absolute;width:min(920px,70vw);height:520px;bottom:-45px;left:-170px;opacity:.58;mask-image:radial-gradient(ellipse 58% 60% at 50% 65%,#000 10%,#000c 48%,transparent 95%);transform:translate(var(--hc-world-x,0px),var(--hc-world-y,0px));transition:transform 1s ease-out}
+#contact-form.hc-contact .hc-world picture{position:absolute;inset:0;transform-origin:50% 75%;animation:hc-earth-turn 100s ease-in-out infinite alternate}
+#contact-form.hc-contact .hc-world img{width:100%!important;height:100%!important;object-fit:cover;object-position:50% 60%;filter:saturate(.85) brightness(.8);display:block}
+#contact-form.hc-contact .hc-world>svg{position:absolute;inset:0;width:100%;height:100%;opacity:.75}
+#contact-form.hc-contact .hc-flow{stroke-dasharray:.018 .982;animation:hc-data-flow 7s var(--flow-delay) linear infinite}
+#contact-form.hc-contact .hc-particle{animation:hc-particle 6s var(--particle-delay) ease-in-out infinite}
+#contact-form.hc-contact.hc-paused .hc-ambient *{animation-play-state:paused!important}
+#contact-form.hc-contact .hc-card{position:relative;min-width:0;padding:38px;border:1px solid #bdd8ff2e;border-radius:30px;background:radial-gradient(ellipse at var(--hc-light-x,20%) var(--hc-light-y,0%),#19519d26,transparent 65%),linear-gradient(145deg,#182a469e,#0d192dce);backdrop-filter:blur(20px);box-shadow:0 18px 75px #0004,0 0 45px #056aff0c;transition:border-color .3s,box-shadow .3s}
+#contact-form.hc-contact .hc-card:focus-within{border-color:#688edc70;box-shadow:0 18px 75px #0004,0 0 45px #056aff14}
+#contact-form.hc-contact h3{font-size:25px;font-weight:600;line-height:1.2;letter-spacing:-.035em;color:#fff;margin-bottom:29px}
+html body #contact-form.hc-contact form{position:relative!important;display:block!important;width:100%!important;max-width:none!important;background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important}
+#contact-form.hc-contact .hc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
+#contact-form.hc-contact .hc-field{min-width:0}
+#contact-form.hc-contact .hc-full{grid-column:1/-1}
+html body #contact-form.hc-contact :is(label,legend){font-size:12px!important;font-weight:500!important;color:#d5e3f4!important;line-height:1.5!important;text-align:left!important;padding:0;display:block}
+#contact-form.hc-contact .hc-field>label{margin-bottom:9px}
+#contact-form.hc-contact .hc-required>span[aria-hidden]{color:#71d5f0}
+html body #contact-form.hc-contact :is(input:not([type=checkbox]):not([type=hidden]),textarea){display:block!important;width:100%!important;min-width:0!important;min-height:49px!important;padding:12px 13px!important;border:1px solid #a9c2e52e!important;border-radius:12px!important;background:#eff8ff07!important;color:#fff!important;font:400 13px/1.5 Inter,Arial,sans-serif!important;box-shadow:none!important;margin:0!important;transition:border-color .2s,background-color .2s,box-shadow .2s!important;outline:0!important}
+html body #contact-form.hc-contact textarea{height:110px!important;min-height:110px!important;resize:vertical!important}
+#contact-form.hc-contact :is(input,textarea)::placeholder{color:#8498b4!important;opacity:1!important}
+html body #contact-form.hc-contact :is(input,textarea):focus{border-color:#3a90ff!important;background:#eff8ff0d!important;box-shadow:0 0 0 3px #0055ff20!important}
+html body #contact-form.hc-contact :is(input,textarea)[aria-invalid=true]{border-color:#ed9ca9!important}
+#contact-form.hc-contact .hc-services{padding:0;border:0;min-width:0}
+#contact-form.hc-contact legend{margin-bottom:11px}
+#contact-form.hc-contact .hc-service-options{display:flex;flex-wrap:wrap;gap:9px}
+#contact-form.hc-contact label.hc-service{position:relative;cursor:pointer;display:block;margin:0!important;font-size:11px!important;font-weight:400!important}
+#contact-form.hc-contact .hc-service>input{position:absolute;opacity:0;width:1px;height:1px;padding:0;left:15px;top:20px}
+#contact-form.hc-contact .hc-service-face{display:flex;align-items:center;gap:7px;min-height:40px;padding:8px 12px;border:1px solid #9cbed72e;border-radius:999px;background:#d3e5ff06;color:#b9cbe3;transition:border-color .2s,background-color .2s,color .2s,box-shadow .2s}
+#contact-form.hc-contact .hc-service-face>svg:first-child{width:16px;height:16px;flex-shrink:0;color:#7faae3}
+#contact-form.hc-contact .hc-service-check{width:13px;height:13px;opacity:0;scale:.5;transition:opacity .2s,scale .2s;margin-left:-4px}
+#contact-form.hc-contact .hc-service:hover .hc-service-face{border-color:#6e9dca80;color:#fff}
+#contact-form.hc-contact .hc-service>input:checked+.hc-service-face{background:#0754e8;border-color:#347dff;color:#fff;box-shadow:0 2px 15px #0055ff1c}
+#contact-form.hc-contact .hc-service>input:checked+.hc-service-face>svg{color:#fff}
+#contact-form.hc-contact .hc-service>input:checked+.hc-service-face .hc-service-check{opacity:1;scale:1}
+#contact-form.hc-contact .hc-service>input:focus-visible+.hc-service-face{outline:2px solid #57ddff;outline-offset:3px}
+html body #contact-form.hc-contact button.hc-submit{display:flex!important;align-items:center!important;justify-content:center!important;gap:11px!important;width:100%!important;min-height:55px!important;border:1px solid #2875ff!important;border-radius:13px!important;padding:15px 20px!important;margin:26px 0 0!important;background:linear-gradient(100deg,#0055ff,#185cf0 70%,#2069fa)!important;color:#fff!important;font:600 15px/1.4 Inter,Arial,sans-serif!important;letter-spacing:0!important;cursor:pointer!important;text-transform:none!important;box-shadow:0 8px 25px #0055ff1a!important;transition:box-shadow .25s,filter .25s!important}
+html body #contact-form.hc-contact button.hc-submit:hover{box-shadow:0 8px 30px #0055ff40!important;filter:brightness(1.09)}
+#contact-form.hc-contact .hc-submit:disabled{cursor:wait!important;opacity:.75}
+#contact-form.hc-contact .hc-spinner{width:17px;height:17px;border:2px solid #ffffff4d;border-top-color:#fff;border-radius:50%;animation:hc-spin .7s linear infinite}
+#contact-form.hc-contact .hc-field-error{font-size:11px;color:#ffb6c2;line-height:1.5;margin-top:7px}
+#contact-form.hc-contact .hc-error-panel{padding:16px;border:1px solid #b86f8559;border-radius:13px;background:#9e244515;margin-top:20px;color:#f8c6d0}
+#contact-form.hc-contact .hc-error-panel strong{font-size:13px;font-weight:600}
+#contact-form.hc-contact .hc-error-panel p{font-size:12px;line-height:1.6;margin:6px 0 10px}
+#contact-form.hc-contact .hc-error-panel>div{display:flex;gap:10px 15px;flex-wrap:wrap;align-items:center}
+#contact-form.hc-contact .hc-error-panel :is(a,button){font-size:11px;color:#e3efff;background:none;border:0;cursor:pointer;text-decoration:underline;padding:3px 0}
+#contact-form.hc-contact .tm-form-status{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;padding:0!important;border:0!important}
+#contact-form.hc-contact .hc-form-view,#contact-form.hc-contact .hc-success{transition:opacity .2s,translate .2s}
+#contact-form.hc-contact .hc-card.hc-changing>.hc-form-view,#contact-form.hc-contact .hc-card.hc-changing>.hc-success{opacity:0;translate:0 7px}
+#contact-form.hc-contact .hc-success{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:var(--hc-confirm-height,530px);text-align:center;padding:20px 5px}
+#contact-form.hc-contact .hc-success-icon{width:90px;height:90px;border-radius:50%;display:grid;place-items:center;border:1px solid #6ce2ff80;background:radial-gradient(circle at 30% 20%,#55d9ff33,#063b8f44);box-shadow:0 0 45px #00d9ff16,inset 0 0 25px #88eaff14;color:#8aeaff;margin-bottom:29px;animation:hc-confirm-pulse 2s ease-out}
+#contact-form.hc-contact .hc-success-icon svg{width:56px;height:56px}
+#contact-form.hc-contact .hc-success-icon path{stroke-dasharray:1;stroke-dashoffset:0;animation:hc-check .7s .12s both}
+#contact-form.hc-contact .hc-success h3{font-size:31px;line-height:1.2;margin-bottom:18px;overflow-wrap:anywhere}
+#contact-form.hc-contact .hc-success>p{font-size:15px;line-height:1.8;color:#b9cce5;max-width:390px}
+#contact-form.hc-contact .hc-success-actions{display:grid;gap:20px;margin-top:35px;justify-items:center}
+#contact-form.hc-contact .hc-success-actions :is(a,button){color:#c7e9ff;font:500 13px Inter,Arial,sans-serif;cursor:pointer;text-decoration:none;border:0;background:transparent}
+#contact-form.hc-contact .hc-success-actions a{border:1px solid #81afd14d;padding:12px 22px;border-radius:999px}
+#contact-form.hc-contact.hc-motion-ready:not(.hc-arrived) .hc-copy{opacity:0;translate:0 18px}
+#contact-form.hc-contact .hc-copy{transition:opacity .7s,translate .7s}
+#contact-form.hc-contact.hc-motion-ready .hc-field,#contact-form.hc-contact.hc-motion-ready .hc-services{opacity:0;translate:0 10px;transition:opacity .5s,translate .5s;transition-delay:calc(var(--field-order)*.065s)}
+#contact-form.hc-contact.hc-fields-arrived :is(.hc-field,.hc-services){opacity:1;translate:0 0}
+@keyframes hc-spin{to{transform:rotate(360deg)}}
+@keyframes hc-earth-turn{from{transform:rotate(-2deg) scale(1.02)}to{transform:rotate(2deg) scale(1.045)}}
+@keyframes hc-data-flow{to{stroke-dashoffset:-1}}
+@keyframes hc-particle{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:.9;transform:translateY(-5px)}}
+@keyframes hc-confirm-pulse{0%{box-shadow:0 0 0 0 #00d9ff33}100%{box-shadow:0 0 0 30px #00d9ff00}}
+@keyframes hc-check{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-width:1150px){#contact-form.hc-contact .hc-wrap{gap:35px;width:calc(100% - 64px)}#contact-form.hc-contact .hc-card{padding:30px}#contact-form.hc-contact .hc-intro{font-size:15px}#contact-form.hc-contact .hc-direct>a{font-size:12px}#contact-form.hc-contact .hc-grid{gap:20px 13px}}
+@media(max-width:850px){html body #contact-form.hc-contact{padding:70px 0!important}#contact-form.hc-contact .hc-wrap{grid-template-columns:1fr;gap:38px;max-width:650px}#contact-form.hc-contact .hc-copy{padding:0}html body #contact-form.hc-contact h2{font-size:clamp(2.6rem,6.8vw,3.8rem)!important;max-width:none!important}#contact-form.hc-contact .hc-intro{max-width:530px;margin-bottom:25px}#contact-form.hc-contact .hc-direct{gap:13px}#contact-form.hc-contact .hc-world{width:800px;left:-340px;bottom:35%;opacity:.22;height:450px}body.hc-contact-active>a:is(.whatsapp-button,.email-button){opacity:0!important;visibility:hidden!important;pointer-events:none!important}}
+@media(max-width:540px){html body #contact-form.hc-contact{padding:58px 0 65px!important}#contact-form.hc-contact .hc-wrap{width:calc(100% - 36px);gap:32px}#contact-form.hc-contact .hc-card{padding:25px 21px;border-radius:26px}#contact-form.hc-contact .hc-eyebrow{margin-bottom:22px}html body #contact-form.hc-contact h2{font-size:clamp(2.4rem,10.3vw,3.1rem)!important;margin-bottom:20px!important}#contact-form.hc-contact .hc-intro{font-size:14px;line-height:1.75}#contact-form.hc-contact .hc-direct>a{font-size:12px}#contact-form.hc-contact .hc-grid{grid-template-columns:1fr;gap:19px}#contact-form.hc-contact .hc-card h3{font-size:23px;margin-bottom:25px}#contact-form.hc-contact .hc-service-options{gap:8px}#contact-form.hc-contact .hc-service-face{padding:8px 10px;font-size:10px;gap:6px}#contact-form.hc-contact .hc-service-check{width:12px}#contact-form.hc-contact .hc-world{left:-400px;bottom:50%;opacity:.18}#contact-form.hc-contact .hc-success h3{font-size:27px}}
+@media(prefers-reduced-motion:reduce){#contact-form.hc-contact *,#contact-form.hc-contact *:before,#contact-form.hc-contact *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#contact-form.hc-contact .hc-copy,#contact-form.hc-contact .hc-field,#contact-form.hc-contact .hc-services{opacity:1!important;translate:none!important}#contact-form.hc-contact .hc-world{transform:none!important}}
+/* Reset the old fixed-height contact shell so the mobile form can grow naturally. */
+html body #contact-form.hc-contact{display:block!important;height:auto!important;min-height:0!important;max-height:none!important}
+html body #contact-form.hc-contact h2>span{font-weight:700!important;font-family:inherit!important;letter-spacing:inherit!important}
+html body #contact-form.hc-contact{scroll-margin-top:90px}
+
+/* Browser autofill paints its own background; cover that layer without changing saved values. */
+html body #contact-form.hc-contact input:not([type=checkbox]):not([type=hidden]):-webkit-autofill,
+html body #contact-form.hc-contact input:not([type=checkbox]):not([type=hidden]):-webkit-autofill:hover,
+html body #contact-form.hc-contact input:not([type=checkbox]):not([type=hidden]):-webkit-autofill:focus,
+html body #contact-form.hc-contact input:not([type=checkbox]):not([type=hidden]):-webkit-autofill:active{
+ -webkit-text-fill-color:#ffffff!important;
+ caret-color:#ffffff!important;
+ -webkit-box-shadow:0 0 0 1000px #17253d inset!important;
+ box-shadow:0 0 0 1000px #17253d inset!important;
+ border-color:#a9c2e54d!important;
+ color-scheme:dark;
+ transition:border-color .2s ease!important;
+}
+html body #contact-form.hc-contact input:not([type=checkbox]):not([type=hidden]):-webkit-autofill:focus{
+ -webkit-box-shadow:0 0 0 1000px #1b2b47 inset,0 0 0 3px #0055ff20!important;
+ box-shadow:0 0 0 1000px #1b2b47 inset,0 0 0 3px #0055ff20!important;
+ border-color:#3a90ff!important;
+}
+html body #contact-form.hc-contact input:not([type=checkbox]):not([type=hidden]):autofill{
+ color:#ffffff!important;
+ caret-color:#ffffff!important;
+ box-shadow:0 0 0 1000px #17253d inset!important;
+ color-scheme:dark;
+ transition:border-color .2s ease!important;
+}

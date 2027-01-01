@@ -1,4 +1,4 @@
 html body #blog .home-featured-topics{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:24px 0 0;text-align:left}
 html body #blog .home-featured-topics li{display:inline-flex;align-items:center;margin:0;padding:8px 12px;border-radius:999px;background:#e7efff;color:#315178;font:500 .78rem/1.4 Inter,Arial,sans-serif}
-html body #blog .home-cybermonday-feature .blog-card__media img{width:100%;height:100%;object-fit:cover;object-position:52% center}
-@media(max-width:768px){html body #blog .home-cybermonday-feature .blog-card__media{aspect-ratio:16/9;min-height:0}html body #blog .home-featured-topics{margin-top:18px}}
+html body #blog .home-featured-article .blog-card__media img{width:100%;height:100%;object-fit:cover;object-position:52% center}
+@media(max-width:768px){html body #blog .home-featured-article .blog-card__media{aspect-ratio:16/9;min-height:0}html body #blog .home-featured-topics{margin-top:18px}}

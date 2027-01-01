@@ -230,6 +230,9 @@
     return form && form.tagName === 'FORM' && form.method.toLowerCase() === 'post' &&
       form.action === 'https://formspree.io/f/xyzwvwop';
   }
+  function formState(form, state) {
+    if (form.hasAttribute('data-home-contact-form')) form.dispatchEvent(new CustomEvent('tm-form-state', {detail: {state: state}}));
+  }
   document.addEventListener('click', function (event) {
     if (event.button !== 0) return;
     var anchor = event.target.closest && event.target.closest('a[href]');
@@ -263,6 +266,7 @@
     var data = new FormData(form);
     if (event.submitter && event.submitter.name) data.append(event.submitter.name, event.submitter.value);
     controls.forEach(function (button) { button.disabled = true; });
+    formState(form, 'pending');
     var controller = new AbortController();
     var timer = setTimeout(function () { controller.abort(); }, 30000);
     window.fetch(form.action, {
@@ -277,17 +281,20 @@
     }).then(function (result) {
       if (result.ok !== true) { var error = new Error('Unconfirmed submission'); error.category = 'server'; throw error; }
       emit('generate_lead', 'contact');
+      formState(form, 'success');
       status.textContent = en ? 'Your request was sent successfully. Thank you!' : 'Tu consulta se envió correctamente. ¡Gracias!';
       form.reset(); started.delete(form);
     }).catch(function (error) {
       var category = error.category || 'network';
       emit('form_submit_error', category);
+      formState(form, 'error');
       status.textContent = category === 'rate_limit'
         ? (en ? 'Too many requests. Please wait a few minutes and try again.' : 'Hubo demasiados envíos. Esperá unos minutos y volvé a intentarlo.')
         : (en ? 'We could not confirm delivery. Your details are preserved. Check your connection or contact info@trendmakers.agency.' : 'No pudimos confirmar el envío. Conservamos tus datos. Revisá tu conexión o escribinos a info@trendmakers.agency.');
     }).finally(function () {
       clearTimeout(timer); pending.delete(form); form.removeAttribute('aria-busy');
       controls.forEach(function (button, index) { button.disabled = previous[index]; });
+      formState(form, 'settled');
     });
   });
 })();

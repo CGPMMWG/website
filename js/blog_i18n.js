@@ -2,12 +2,12 @@
   const blogCopy = {
     es: {
       kicker: "Marketing · Datos · Automatización",
-      title: "Conocé nuestro blog",
-      subtitle: "Aprendé con nuestros especialistas los errores más comunes y cómo evitarlos con datos y automatización.",
-      meta: "Por TrendMakers · E-commerce & Growth · Noviembre 2026",
+      title: "Artículos destacados",
+      subtitle: "Las últimas ideas y herramientas para mejorar tu negocio con marketing, datos y tecnología.",
+      meta: "Por TrendMakers · Digital Development · Diciembre 2026",
       eyebrow: "Artículo destacado",
-      articleTitle: "CyberMonday: historia y estrategias para hacer crecer tu empresa",
-      excerpt: "Descubrí cómo nació el CyberMonday y cómo conectar planificación, campañas y datos para atraer clientes y crecer con rentabilidad.",
+      articleTitle: "¿Tu web es una vidriera o un vendedor?",
+      excerpt: "Detectá dónde se pierden consultas en tu web y qué mejorar. Incluye ejemplos concretos y una prueba interactiva para revisar tu sitio.",
       cta: "Leer artículo",
       stat1: "De los usuarios juzga la credibilidad por el diseño visual",
       stat2: "De ingresos al mantener identidad consistente",
@@ -17,24 +17,22 @@
       stat6: "Conversiones con CTA claro",
       stat7: "Crecimiento con inversión constante en anuncios",
       stat8: "Del presupuesto se desperdicia por mala segmentación"
-      ,moreKicker: "Seguir explorando"
-      ,moreTitle: "Más ideas para empezar a crecer"
+      ,moreKicker: "Últimas publicaciones"
+      ,moreTitle: "Más para descubrir"
       ,moreAll: "Ver todos los artículos"
-      ,mini1Meta: "Marketing · Estrategia"
-      ,mini1Title: "Dejar de improvisar y crecer con un sistema"
-      ,mini2Meta: "IA · Marketing"
-      ,mini2Title: "Usar IA sin perder estrategia ni criterio"
-      ,mini3Meta: "Web · E-Commerce"
-      ,mini3Title: "Diseñar experiencias digitales que convierten"
+      ,mini1Meta: "B2B · IA · Automatización"
+      ,mini1Title: "El futuro de las ventas B2B: inteligencia artificial, datos y automatización"
+      ,mini2Meta: "Marketing industrial · B2B"
+      ,mini2Title: "Marketing industrial B2B: cómo ganar pedidos rentables"
     },
     en: {
       kicker: "Marketing · Data · Automation",
-      title: "Explore our blog",
-      subtitle: "Learn the most common mistakes from our specialists and how to avoid them with data and automation.",
-      meta: "By TrendMakers · E-commerce & Growth · November 2026",
+      title: "Featured articles",
+      subtitle: "The latest ideas and practical tools to improve your business with marketing, data and technology.",
+      meta: "By TrendMakers · Digital Development · December 2026",
       eyebrow: "Featured article",
-      articleTitle: "CyberMonday: History and Strategies to Grow Your Business",
-      excerpt: "Explore how CyberMonday began and how planning, campaigns and data can help attract customers and drive profitable growth.",
+      articleTitle: "Is your website a storefront or a salesperson?",
+      excerpt: "Find where your website loses inquiries and what to improve. Includes practical examples and an interactive website review.",
       cta: "Read article (Spanish)",
       stat1: "Of users judge credibility by visual design",
       stat2: "Revenue uplift from a consistent identity",
@@ -44,15 +42,13 @@
       stat6: "Conversion lift with a clear CTA",
       stat7: "Growth with consistent ad investment",
       stat8: "Of the budget is wasted by poor targeting"
-      ,moreKicker: "Keep exploring"
-      ,moreTitle: "More ideas to grow your business"
+      ,moreKicker: "Latest articles"
+      ,moreTitle: "More to discover"
       ,moreAll: "View all articles"
-      ,mini1Meta: "Marketing · Strategy"
-      ,mini1Title: "Stop improvising and grow with a system"
-      ,mini2Meta: "AI · Marketing"
-      ,mini2Title: "Use AI without losing strategy or judgment"
-      ,mini3Meta: "Web · E-Commerce"
-      ,mini3Title: "Design digital experiences that convert"
+      ,mini1Meta: "B2B · AI · Automation · Spanish"
+      ,mini1Title: "The future of B2B sales: AI, data and automation"
+      ,mini2Meta: "Industrial marketing · B2B · Spanish"
+      ,mini2Title: "Industrial B2B marketing: how to win valuable orders"
     }
   };
 
@@ -67,7 +63,7 @@
     set('blog-article-title', t.articleTitle);
     set('blog-excerpt', t.excerpt);
     set('blog-cta', t.cta);
-    const topics = lang === 'en' ? ['Event history','Commercial strategy','Data and profitability'] : ['Historia del evento','Estrategia comercial','Datos y rentabilidad'];
+    const topics = lang === 'en' ? ["User experience","Sales inquiries","Interactive review"] : ["Experiencia de usuario","Consultas comerciales","Prueba interactiva"];
     topics.forEach((text, i) => set('blog-topic' + (i + 1), text));
     set('blog-stat1', t.stat1);
     set('blog-stat2', t.stat2);

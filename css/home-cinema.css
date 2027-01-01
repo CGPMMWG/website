@@ -15,6 +15,14 @@ html body header.tm-cinema .tmc-final-copy h1,html body header.tm-cinema .tmc-fi
 .tm-cinema .tmc-intro-controls [data-cinema-skip]{min-height:44px;padding:10px 17px;border:1px solid #9cbbdf70;border-radius:999px;background:#07152ed9;color:#fff;font-size:13px;backdrop-filter:blur(8px)}
 .tm-cinema .tmc-intro-controls [data-cinema-skip]:hover{background:#163361;border-color:#8edfff}
 
+/* Intro exit and scroll cue share one position and appear in sequence. */
+.tm-cinema .tmc-intro-controls{inset:0;display:block;pointer-events:none}
+.tm-cinema .tmc-intro-controls[hidden]{display:none}
+.tm-cinema .tmc-intro-controls [data-cinema-skip]{position:absolute;top:auto;bottom:18px;left:50%;right:auto;transform:translateX(-50%);white-space:nowrap;pointer-events:auto;min-height:44px;padding:10px 14px;background:transparent;border:0;border-radius:0;color:#c2cee0;font-size:11px;font-weight:400;letter-spacing:.02em;opacity:.65;box-shadow:none;backdrop-filter:none;transition:opacity .2s,color .2s}
+.tm-cinema .tmc-intro-controls [data-cinema-skip]:is(:hover,:focus-visible){background:transparent;color:#fff;opacity:1}
+.tm-cinema .tmc-progress{position:absolute;bottom:72px;left:50%;width:72px;transform:translateX(-50%);opacity:.6}
+.tm-cinema .tmc-scroll[hidden]{display:none!important}
+
 /* Keep the longer closing message balanced beside the isotype. */
 html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{font-size:clamp(2rem,4.2vw,5.25rem)!important}
 @media(max-width:600px){html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{font-size:clamp(2rem,8.6vw,3.2rem)!important}}
@@ -26,3 +34,17 @@ html body header.tm-cinema .tmc-final-copy h1>.tmc-answer{padding-bottom:.2em;ma
 html body header.tm-cinema{perspective:none!important}
 .tm-cinema .tmc-world,.tm-cinema .tmc-webgl{contain:paint}
 .tm-cinema .tmc-background{will-change:auto}
+
+/* Quiet slide markers, aligned to the edge of the presentation. */
+.tmc-slide-indicator{position:absolute;z-index:8;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:9px;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}
+.tmc-slide-indicator i{display:block;width:3px;height:26px;border-radius:3px;background:rgba(215,231,248,.22);transition:background .4s ease}
+.tmc-slide-indicator i.is-active{background:rgba(65,202,240,.78)}
+.tm-cinema .tmc-progress{display:none}
+.tm-cinema.tmc-waiting .tmc-slide-indicator{visibility:hidden}
+@media(max-width:600px){.tmc-slide-indicator{right:12px;gap:7px}.tmc-slide-indicator i{width:2px;height:20px}}
+@media(prefers-reduced-motion:reduce){.tmc-slide-indicator i{transition:none}}
+
+.tmc-slide-indicator.is-visible{opacity:1;visibility:visible}
+.tm-cinema .tmc-scroll svg{animation:tmc-scroll-invite 2.2s ease-in-out infinite}
+@keyframes tmc-scroll-invite{0%,65%,100%{transform:translateY(0)}30%{transform:translateY(6px)}45%{transform:translateY(2px)}}
+@media(prefers-reduced-motion:reduce){.tmc-slide-indicator{transition:none}.tm-cinema .tmc-scroll svg{animation:none!important}}

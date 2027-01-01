@@ -88,6 +88,7 @@ async function main(){
     }
     doc.querySelectorAll('link[href*="academy-catalog.css"],script[src*="academy-catalog.js"],script[src*="academy-booking-config.js"],script[src*="academy-booking.js"]').forEach(el=>el.remove());
     const css=doc.createElement('link');css.rel='stylesheet';css.href=base+'css/academy-catalog.css?v='+stamp;doc.head.appendChild(css);
+    if(!doc.querySelector('link[href*="academy-launch-status.css"]')){const launch=doc.createElement('link');launch.rel='stylesheet';launch.href=base+'css/academy-launch-status.css?v=20261230-ribbon';doc.head.appendChild(launch);}
     for(const name of ['academy-catalog.js',...(!isHome?['academy_course_i18n.js',...(!isMaster?['academy_course_mailto.js']:[])]:[]),'academy-booking-config.js','academy-booking.js']){
      const script=doc.createElement('script');script.src=base+'js/'+name+'?v='+stamp;doc.body.appendChild(script);
     }

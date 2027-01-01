@@ -67,7 +67,7 @@ function takeI18nSnapshot(){
       ids.push(id);
     });
 
-    ids.forEach(id=>{ const el=document.getElementById(id); if(el) __orig.elems[id]=el.innerHTML; });
+    ids.forEach(id=>{ const el=document.getElementById(id); if(el&&!el.closest('[data-home-contact]')) __orig.elems[id]=el.innerHTML; });
 
     const svc = document.querySelector('.service-details');
     if (svc) __orig.serviceDetailsHTML = svc.innerHTML;
@@ -153,12 +153,12 @@ const translations = {
     servicesText: "Combinamos las especialidades que tu proyecto necesita, desde el diagnóstico hasta la implementación.",
     closingCtaTitle: "<span>No trabajamos con intuici&oacute;n.</span><span>Trabajamos con sistemas.</span>",
     blogKicker: "Marketing &middot; Datos &middot; automatizaci&oacute;n",
-    blogTitle: "Conoc&eacute; nuestro blog",
-    blogSubtitle: "Aprend&eacute; con nuestros especialistas los errores m&aacute;s comunes y c&oacute;mo evitarlos con datos y automatizaci&oacute;n.",
-    blogMeta: "Por TrendMakers · E-commerce & Growth · Noviembre 2026",
+    blogTitle: "Artículos destacados",
+    blogSubtitle: "Las últimas ideas y herramientas para mejorar tu negocio con marketing, datos y tecnología.",
+    blogMeta: "Por TrendMakers · Digital Development · Diciembre 2026",
     blogEyebrow: "Art&iacute;culo destacado",
-    blogArticleTitle: "CyberMonday: historia y estrategias para hacer crecer tu empresa",
-    blogExcerpt: "Descubrí cómo nació el CyberMonday y cómo conectar planificación, campañas y datos para atraer clientes y crecer con rentabilidad.",
+    blogArticleTitle: "¿Tu web es una vidriera o un vendedor?",
+    blogExcerpt: "Detectá dónde se pierden consultas en tu web y qué mejorar. Incluye ejemplos concretos y una prueba interactiva para revisar tu sitio.",
     blogCta: "Leer artículo",
     blogViewAll: "Ver todos los art&iacute;culos",
     blogStat1: "De los usuarios juzga la credibilidad por el dise&ntilde;o visual",
@@ -217,7 +217,7 @@ const translations = {
     serviceDetails: `
 <a class="service-card animate__animated" href="/servicios/marketing-automation.html" data-service-id="marketing-automation" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/marketing-growth-wordmark.png')}" alt="Marketing &amp; Growth"></span><h3>Marketing &amp; Growth</h3><p>Atraé clientes y convertí oportunidades en ingresos con una marca clara, campañas y seguimiento comercial.</p></a>
 <a class="service-card animate__animated" href="/servicios/web-ecommerce.html" data-service-id="web-ecommerce" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/digital-development-wordmark.png')}" alt="Digital Development"></span><h3>Digital Development</h3><p>Resolvé tareas manuales y sistemas desconectados con software, aplicaciones, sitios web e integraciones.</p></a>
-<a class="service-card animate__animated" href="/servicios/data-analytics.html" data-service-id="consulting-data-strategy" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/business-consulting-data-wordmark.png')}" alt="Business Consulting &amp; Data"></span><h3>Business Consulting &amp; Data</h3><p>Identificá qué frena la rentabilidad y priorizá decisiones con estrategia, análisis financiero y Business Intelligence.</p></a>
+<a class="service-card animate__animated" href="/servicios/data-analytics.html" data-service-id="consulting-data-strategy" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/business-consulting-data-wordmark.png')}" alt="Business Consulting &amp; Data"></span><h3>Business Consulting &amp; Data</h3><p>Impulsá tu negocio con una mirada integral: estrategia, mejora de procesos, gestión y decisiones basadas en datos.</p></a>
 <a class="service-card animate__animated" href="/servicios/ia-hub.html" data-service-id="ai-innovation" data-hover-label="Explorar división"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/ai-automation-wordmark.png')}" alt="AI &amp; Automation"></span><h3>AI &amp; Automation</h3><p>Reducí trabajo repetitivo y mejorá la productividad con agentes de IA, asistentes y automatización de procesos.</p></a>
     `,
 
@@ -307,12 +307,12 @@ const translations = {
     servicesText: "We combine the specialties your project needs, from diagnosis to implementation.",
     closingCtaTitle: "<span>We don't work on intuition.</span><span>We work with systems.</span>",
     blogKicker: "Marketing &middot; Data &middot; Automation",
-    blogTitle: "Explore our blog",
-    blogSubtitle: "Learn the most common mistakes from our specialists and how to avoid them with data and automation.",
-    blogMeta: "By TrendMakers · E-commerce & Growth · November 2026",
+    blogTitle: "Featured articles",
+    blogSubtitle: "The latest ideas and practical tools to improve your business with marketing, data and technology.",
+    blogMeta: "By TrendMakers · Digital Development · December 2026",
     blogEyebrow: "Featured article",
-    blogArticleTitle: "CyberMonday: History and Strategies to Grow Your Business",
-    blogExcerpt: "Explore how CyberMonday began and how planning, campaigns and data can help attract customers and drive profitable growth.",
+    blogArticleTitle: "Is your website a storefront or a salesperson?",
+    blogExcerpt: "Find where your website loses inquiries and what to improve. Includes practical examples and an interactive website review.",
     blogCta: "Read article (Spanish)",
     blogViewAll: "View all articles",
     blogStat1: "Of users judge credibility by visual design",
@@ -371,7 +371,7 @@ const translations = {
     serviceDetails: `
 <a class="service-card animate__animated" href="/servicios/marketing-automation.html?lang=en" data-service-id="marketing-automation" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/marketing-growth-wordmark.png')}" alt="Marketing &amp; Growth"></span><h3>Marketing &amp; Growth</h3><p>Attract customers and turn opportunities into revenue with clear branding, campaigns and sales follow-up.</p></a>
 <a class="service-card animate__animated" href="/servicios/web-ecommerce.html?lang=en" data-service-id="web-ecommerce" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/digital-development-wordmark.png')}" alt="Digital Development"></span><h3>Digital Development</h3><p>Solve manual work and disconnected systems with software, applications, websites and integrations.</p></a>
-<a class="service-card animate__animated" href="/servicios/data-analytics.html?lang=en" data-service-id="consulting-data-strategy" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/business-consulting-data-wordmark.png')}" alt="Business Consulting &amp; Data"></span><h3>Business Consulting &amp; Data</h3><p>Identify what limits profitability and prioritize decisions with strategy, financial analysis and Business Intelligence.</p></a>
+<a class="service-card animate__animated" href="/servicios/data-analytics.html?lang=en" data-service-id="consulting-data-strategy" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/business-consulting-data-wordmark.png')}" alt="Business Consulting &amp; Data"></span><h3>Business Consulting &amp; Data</h3><p>Move your business forward with an integrated approach to strategy, process improvement, management and data-informed decisions.</p></a>
 <a class="service-card animate__animated" href="/servicios/ia-hub.html?lang=en" data-service-id="ai-innovation" data-hover-label="Explore division"><span class="service-logo-slot"><img src="${serviceAssetURL('/img/services/ai-automation-wordmark.png')}" alt="AI &amp; Automation"></span><h3>AI &amp; Automation</h3><p>Reduce repetitive work and improve productivity with AI agents, assistants and process automation.</p></a>
     `,
 
@@ -550,42 +550,57 @@ function getRequestedLanguage() {
   return stored ? stored.toLowerCase() : 'es';
 }
 
-// IntersectionObserver para disparar animaciones solo cuando el usuario vea el elemento
-let scrollObserver;
-function setupScrollAnimations(rescan) {
-  if (document.body.classList.contains('home-page')) {
-    document.querySelectorAll('.animate__animated, .service-card').forEach(element => {
-      element.classList.add('visible');
-    });
-    return;
-  }
-  const observerOptions = {
-    root: null,
-    rootMargin: '0px 0px -10% 0px',
-    threshold: 0.12
-  };
-
-  if (!scrollObserver) {
-    scrollObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          entry.target.style.animationPlayState = 'running';
-          observer.unobserve(entry.target);
-        }
-      });
-    }, observerOptions);
-  }
-
-  const animatedElements = document.querySelectorAll('.animate__animated, .service-card');
-  animatedElements.forEach(element => {
-    if (!rescan && element.dataset.animObserved === '1') return;
-    element.dataset.animObserved = '1';
-    if (!element.classList.contains('visible')) {
-      element.style.animationPlayState = 'paused';
-    }
-    scrollObserver.observe(element);
-  });
+// Reveal each block on arrival, after overlays and the cinematic intro have cleared.
+const viewportReveals=new Map(),completedReveals=new WeakSet();
+let scrollObserver,scrollRescanObserver,scrollRescanQueued=false,readinessTimer=0,motionWasReady=false;
+const revealSelector='.animate__animated,.service-card,#inicio.tm-impact .impact-copy>h2,#inicio.tm-impact .impact-item,#inicio.tm-impact .impact-ecosystem,#servicios .glass-service-tile,.tm-portfolio .pf-title,.tm-portfolio .pf-client,.tm-portfolio .pf-stage,body:has(#tm-cinema-hero) #contact-form h2,body:has(#tm-cinema-hero) #contact-form form';
+function scrollMotionReady(){
+ if(document.hidden)return false;
+ const loader=document.getElementById('preloader');
+ if(loader){const style=getComputedStyle(loader);if(style.display!=='none'&&style.visibility!=='hidden'&&Number(style.opacity)>.01)return false;}
+ const cinema=document.getElementById('tm-cinema-hero');
+ return !cinema||(!cinema.classList.contains('tmc-waiting')&&cinema.querySelector('.tmc-intro-controls')?.hidden!==false);
+}
+function motionInView(el){const r=el.getBoundingClientRect();return r.width>0&&r.height>0&&r.top<innerHeight*.92&&r.bottom>0;}
+window.TMScrollMotion={ready:scrollMotionReady,inView:motionInView};
+function restoreReveal(el,state){for(const [name,value,priority]of state.styles){if(value)el.style.setProperty(name,value,priority);else el.style.removeProperty(name);}}
+function enterViewportReveal(el,immediate=false){
+ const state=viewportReveals.get(el);if(!state||state.entered)return;
+ state.entered=true;completedReveals.add(el);scrollObserver?.unobserve(el);el.dataset.tmReveal='entered';el.classList.add('visible');
+ if(immediate){restoreReveal(el,state);viewportReveals.delete(el);return;}
+ const siblings=[...el.parentElement.children].filter(n=>n.matches(revealSelector)),delay=Math.min(Math.max(0,siblings.indexOf(el))*65,195);
+ el.style.setProperty('transition','opacity 600ms ease, translate 600ms cubic-bezier(.2,.65,.3,1)','important');el.style.setProperty('transition-delay',delay+'ms','important');
+ // Commit the pending frame before setting the visible state.
+ void el.offsetWidth;el.style.setProperty('opacity','1','important');el.style.setProperty('translate','0 0','important');el.style.setProperty('animation-play-state','running');
+ el.dispatchEvent(new CustomEvent('tm:reveal',{bubbles:true}));
+ state.timer=setTimeout(()=>{restoreReveal(el,state);viewportReveals.delete(el);},650+delay);
+}
+function pumpViewportReveals(){
+ const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches,ready=scrollMotionReady();
+ if(ready&&!motionWasReady){motionWasReady=true;document.dispatchEvent(new CustomEvent('tm-motion-ready'));}
+ if(!ready)motionWasReady=false;
+ for(const [el,state]of viewportReveals){if(!el.isConnected){clearTimeout(state.timer);viewportReveals.delete(el);scrollObserver?.unobserve(el);continue;}if(!state.entered&&(reduced||(ready&&state.intersecting&&motionInView(el))))enterViewportReveal(el,reduced);}
+ clearTimeout(readinessTimer);if(!ready&&!document.hidden)readinessTimer=setTimeout(pumpViewportReveals,120);
+}
+function setupScrollAnimations(){
+ if(!document.getElementById('tm-viewport-animation-gate')){const style=document.createElement('style');style.id='tm-viewport-animation-gate';style.textContent='[data-tm-reveal=\"pending\"] *{animation-play-state:paused!important}';document.head.appendChild(style);}
+ const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(!scrollObserver&&'IntersectionObserver'in window)scrollObserver=new IntersectionObserver(entries=>{for(const entry of entries){const state=viewportReveals.get(entry.target);if(state)state.intersecting=entry.isIntersecting;}pumpViewportReveals();},{root:null,rootMargin:'0px 0px -8% 0px',threshold:.08});
+ document.querySelectorAll(revealSelector).forEach(el=>{
+  if(el.closest('nav,footer,dialog,#tm-cinema-hero')||completedReveals.has(el)||viewportReveals.has(el))return;
+  // A parent reveal owns its content, avoiding stacked fades on nested cards.
+  if(el.parentElement.closest(revealSelector))return;
+  if(reduced||!scrollObserver){el.classList.add('visible');completedReveals.add(el);return;}
+  const styles=['opacity','translate','transition','transition-delay','animation-play-state'].map(name=>[name,el.style.getPropertyValue(name),el.style.getPropertyPriority(name)]);
+  viewportReveals.set(el,{styles,entered:false,intersecting:false});el.dataset.tmReveal='pending';
+  // The viewport transition replaces legacy load-time keyframes, avoiding a second fade.
+  if(el.classList.contains('animate__animated'))el.style.setProperty('animation','none','important');
+  el.style.setProperty('transition','none','important');el.style.setProperty('opacity','0','important');el.style.setProperty('translate','0 16px','important');el.style.setProperty('animation-play-state','paused');
+  // Rewind finite CSS details (rings, strokes, etc.) while their parent is still hidden.
+  el.getAnimations({subtree:true}).forEach(animation=>{if(typeof CSSAnimation!=='undefined'&&animation instanceof CSSAnimation&&animation.effect?.getTiming().iterations!==Infinity)animation.currentTime=0;});scrollObserver.observe(el);
+ });
+ if(!scrollRescanObserver){scrollRescanObserver=new MutationObserver(entries=>{if(scrollRescanQueued||!entries.some(e=>[...e.addedNodes].some(n=>n.nodeType===1)))return;scrollRescanQueued=true;requestAnimationFrame(()=>{scrollRescanQueued=false;setupScrollAnimations();});});scrollRescanObserver.observe(document.querySelector('.content')||document.body,{childList:true,subtree:true});document.addEventListener('visibilitychange',pumpViewportReveals);document.addEventListener('focusin',e=>{for(const [el,state]of viewportReveals)if(!state.entered&&el.contains(e.target))enterViewportReveal(el,true);});matchMedia('(prefers-reduced-motion:reduce)').addEventListener('change',pumpViewportReveals);}
+ pumpViewportReveals();
 }
 
 // Conteo animado para stats del blog
@@ -594,7 +609,7 @@ function initCountUps() {
   const counters = document.querySelectorAll('[data-count-target]');
   if (!counters.length) return;
 
-  if (document.body.classList.contains('home-page') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     counters.forEach(el => {
       el.textContent = (el.dataset.countPrefix || '') + el.dataset.countTarget + (el.dataset.countSuffix || '');
     });
@@ -690,7 +705,7 @@ function setLanguage(language) {
   if (language === 'es') {
     try {
       // Restore original ES content
-      Object.keys(__orig.elems).forEach(function(id){ const el=document.getElementById(id); if(el) el.innerHTML = __orig.elems[id]; });
+      Object.keys(__orig.elems).forEach(function(id){ const el=document.getElementById(id); if(el&&!el.closest('[data-home-contact]')) el.innerHTML = __orig.elems[id]; });
 
       const svc = document.querySelector('.service-details');
       if (svc && __orig.serviceDetailsHTML) { svc.innerHTML = __orig.serviceDetailsHTML; }
@@ -759,13 +774,7 @@ function setLanguage(language) {
       });
       setHeroMetricSuffixes('es');
 
-      // Ensure restored ES service/team cards are visible
-      try {
-        document.querySelectorAll('#servicios .service-card, .animate__animated').forEach(function(el){
-          if (el.matches('#equipo .team-card')) return;
-          el.classList.add('visible');
-        });
-      } catch(e) { /* noop */ }
+      setupScrollAnimations(true);
 
       initMobileServiceCards();
       document.querySelectorAll('[data-count-target]').forEach(function(counter) {
@@ -913,7 +922,7 @@ function setLanguage(language) {
   for (const id in elementsToUpdate) {
     const translationKey = elementsToUpdate[id];
     const element = document.getElementById(id);
-    if (element && translations[language] && translations[language][translationKey] !== undefined) {
+    if (element && !element.closest('[data-home-contact]') && translations[language] && translations[language][translationKey] !== undefined) {
       element.innerHTML = translations[language][translationKey];
     }
   }
@@ -926,7 +935,7 @@ function setLanguage(language) {
     serviceDetailsElement.innerHTML = translations[language].serviceDetails;
     try {
       const newCards = document.querySelectorAll('#servicios .service-card');
-      newCards.forEach(el => el.classList.add('visible'));
+      setupScrollAnimations(true);
     } catch (e) { /* noop */ }
     try { initMobileServiceCards(); } catch (e) { /* noop */ }
     setServiceCardLogos();

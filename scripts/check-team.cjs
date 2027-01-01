@@ -8,7 +8,7 @@ async function main(){
   await page.route('**/*',r=>r.request().url().startsWith(local.url)?r.continue():r.abort());
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.url().startsWith(local.url)&&r.status()>=400)missing.push(r.url());});
-  for(const lang of ['es','en'])for(const width of [320,390,768,1440]){
+  for(const lang of ['es','en'])for(const width of [375,768,1024,1440,1920]){
    await page.setViewportSize({width,height:1000});
    const route=(lang==='en'?'/en':'')+'/equipo/';
    await page.goto(local.url+route,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);
@@ -37,15 +37,15 @@ async function main(){
     alt:[...document.querySelectorAll('#equipo img')].every(img=>!!img.alt)
    }));
    const label=lang+' '+width;
-   assert.equal(result.sections.length,7,label+': seven sections');
-   for(const [i,name]of ['hero','expertise','culture','ecosystem','leadership','people','careers'].entries())assert.ok(result.sections[i].includes('tm-'+(i===0?'team-':'')+name),label+': ordered section '+name);
-   assert.equal(result.h1,1);assert.equal(result.disciplines,4);assert.equal(result.cols,width>700?2:1,label+': discipline grid');assert.equal(result.principles,4);assert.equal(result.logos,30);assert.equal(result.members,0);
+   assert.equal(result.sections.length,9,label+': nine sections');
+   for(const [i,name]of ['hero','expertise','ecosystem','purpose','culture','worldwide','leadership','people','careers'].entries())assert.ok(result.sections[i].includes('tm-'+(i===0?'team-':'')+name),label+': ordered section '+name);
+   assert.equal(result.h1,1);assert.equal(result.disciplines,4);assert.equal(result.cols,width>700?2:1,label+': discipline grid');assert.equal(result.principles,6);assert.equal(result.logos,30);assert.equal(result.members,0);
    assert.equal(result.hero,lang==='es'?'Mentes distintas.Una visión.':'Different minds.One vision.',label+': translated hero');
    if(lang==='es')assert.ok(!/OUR EXPERTISE|OUR DNA|TECHNOLOGY ECOSYSTEM|Great things|Founder & Managing Director/.test(result.text),label+': untranslated headings');
    assert.equal(result.linkedin,'https://www.linkedin.com/in/gottler/');assert.equal(decodeURIComponent(result.career),'mailto:info@trendmakers.agency?subject=Trabajá con nosotros');
    assert.equal(result.title,copy[lang].metaTitle);assert.equal(result.description,copy[lang].metaDescription);
    assert.equal(result.person.name,'Matías Gottler');assert.deepEqual(result.person.sameAs,['https://www.linkedin.com/in/gottler/']);
-   assert.equal(result.portraitWidth,width<=700?88:160,label+': discreet portrait');
+   assert.equal(result.portraitWidth,width<=700?88:180,label+': discreet portrait');
    assert.ok(result.nameX>result.photoX,label+': portrait beside name');
    assert.ok(result.text.includes(lang==='es'?'firmas multinacionales':'multinational firms'),label+': multinational experience');
    assert.ok(result.text.includes(lang==='es'?'adopción de nuevas tecnologías':'adopting new technologies'),label+': technology adoption');
@@ -57,7 +57,7 @@ async function main(){
     const target=decodeURIComponent(url.pathname).replace(/^\//,'').replace(/\/$/,'/index.html');
     await fs.access(path.join(root,target));
    }
-   if(width===390||width===1440){
+   if(width===375||width===1440){
     const reject=page.getByRole('button',{name:/^(Rechazar analítica|Reject analytics)$/});if(await reject.isVisible())await reject.click();
     await fs.mkdir(path.join(root,'.validation'),{recursive:true});
     await page.screenshot({path:path.join(root,'.validation','team-'+lang+'-'+width+'.png'),fullPage:true});
@@ -71,9 +71,9 @@ async function main(){
   // Static HTML remains usable and translated with JavaScript disabled.
   const staticPage=await chrome.newPage({javaScriptEnabled:false,viewport:{width:390,height:844}});
   await staticPage.route('**/*',r=>r.request().url().startsWith(local.url)?r.continue():r.abort());
-  for(const lang of ['es','en']){await staticPage.goto(local.url+(lang==='en'?'/en':'')+'/equipo/');assert.equal(await staticPage.locator('#equipo>section').count(),7);assert.equal(await staticPage.locator('.tm-founder-link').getAttribute('href'),'https://www.linkedin.com/in/gottler/');}
+  for(const lang of ['es','en']){await staticPage.goto(local.url+(lang==='en'?'/en':'')+'/equipo/');assert.equal(await staticPage.locator('#equipo>section').count(),9);assert.equal(await staticPage.locator('.tm-founder-link').getAttribute('href'),'https://www.linkedin.com/in/gottler/');}
   await staticPage.close();await page.close();
-  console.log('PASS: seven ordered sections, four disciplines, nine logos, real founder photo, LinkedIn, careers CTA, ES/EN, 320–1440px, static HTML, assets and local links.');
+  console.log('PASS: nine ordered sections, four disciplines, six values, thirty tools, real founder photo, LinkedIn, careers CTA, ES/EN, 375-1920px, static HTML, assets and local links.');
  }finally{await chrome.close();await local.close();}
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

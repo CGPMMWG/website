@@ -22,3 +22,5 @@ html body #casos-exito.tm-portfolio:before,html body #casos-exito.tm-portfolio:a
 
 /* Compact desktop portfolio: 25% smaller, with its natural layout height. */
 @media(min-width:801px){.tm-portfolio .pf-layout{zoom:.75;width:75%;margin-inline:auto}}
+/* The shared viewport entrance owns each client card; do not consume its old load-time fade. */
+.tm-portfolio.pf-motion .pf-client[data-tm-reveal] .pf-client-card{animation:none!important;opacity:1!important;translate:none!important}

@@ -57,11 +57,11 @@
     "image": "services/business-consulting-dashboard.png",
     "es": {
       "title": "Business Consulting & Data: estrategia y analítica | TrendMakers",
-      "description": "Cruzamos datos de campañas, web y CRM para saber qué canales traen clientes y dónde se pierden ventas."
+      "description": "Acompañamos a tu empresa para definir su estrategia, mejorar la gestión, optimizar procesos y convertir sus datos en decisiones."
     },
     "en": {
       "title": "Business Consulting & Data: strategy and analytics | TrendMakers",
-      "description": "We connect campaign, website and CRM data to understand which channels bring customers and where sales are lost."
+      "description": "We help your business define its strategy, improve management, optimize processes and turn data into decisions."
     }
   },
   {
@@ -432,5 +432,47 @@
       "title": "Sales Process Automation | TrendMakers Academy",
       "description": "Automate repetitive tasks and connect your tools to build more efficient sales processes."
     }
+  },
+  {
+    "file": "blog/marketing-industrial-b2b-ferias.html",
+    "type": "BlogPosting",
+    "image": "optimized/marketing-industrial-ferias.webp",
+    "es": {
+      "title": "Marketing industrial B2B: cómo ganar pedidos rentables | TrendMakers",
+      "description": "Estrategias de marketing industrial para conectar campañas, ferias, CRM y ventas rentables. Casos internacionales y una calculadora de pedidos para recuperar tu inversión."
+    },
+    "relatedFiles": [
+      "servicios/marketing-automation.html",
+      "servicios/web-ecommerce.html",
+      "casos-exito/caso-prontoled.html"
+    ]
+  },
+  {
+    "file": "blog/ventas-b2b-inteligencia-artificial.html",
+    "type": "BlogPosting",
+    "image": "optimized/ventas-b2b-inteligencia-artificial.webp",
+    "es": {
+      "title": "El futuro de las ventas B2B: inteligencia artificial, datos y automatización | TrendMakers",
+      "description": "Cómo conectar marketing, CRM e inteligencia artificial para vender entre empresas. Casos de Shipnow y PA Consulting, simulador de horas y guía de implementación."
+    },
+    "relatedFiles": [
+      "servicios/marketing-automation.html",
+      "servicios/ia-hub.html",
+      "casos-exito/caso-prontoled.html"
+    ]
+  },
+  {
+    "file": "blog/web-vidriera-o-vendedor.html",
+    "type": "BlogPosting",
+    "image": "optimized/web-vidriera-o-vendedor.webp",
+    "es": {
+      "title": "¿Tu web es una vidriera o un vendedor? Qué cambiar para recibir consultas | TrendMakers",
+      "description": "Cómo detectar dónde se pierden consultas en tu web. Datos sobre compradores B2B, ejemplos de formularios y una prueba interactiva para revisar tu sitio."
+    },
+    "relatedFiles": [
+      "servicios/marketing-automation.html",
+      "servicios/web-ecommerce.html",
+      "casos-exito/caso-prontoled.html"
+    ]
   }
 ]
