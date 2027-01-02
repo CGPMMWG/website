@@ -155,7 +155,7 @@ const translations = {
     blogKicker: "Marketing &middot; Datos &middot; automatizaci&oacute;n",
     blogTitle: "Artículos destacados",
     blogSubtitle: "Las últimas ideas y herramientas para mejorar tu negocio con marketing, datos y tecnología.",
-    blogMeta: "Por TrendMakers · Digital Development · Diciembre 2026",
+    blogMeta: "Por TrendMakers · Digital Development · Enero 2027",
     blogEyebrow: "Art&iacute;culo destacado",
     blogArticleTitle: "¿Tu web es una vidriera o un vendedor?",
     blogExcerpt: "Detectá dónde se pierden consultas en tu web y qué mejorar. Incluye ejemplos concretos y una prueba interactiva para revisar tu sitio.",
@@ -191,7 +191,7 @@ const translations = {
     labelEmail: "Email de contacto",
     labelProblema: "Proyecto:",
     submitButton: "Enviar",
-    footerText: "&copy; 2026 TrendMakers. Todos los derechos reservados.",
+    footerText: "&copy; 2027 TrendMakers. Todos los derechos reservados.",
 
     teamDetails: `
       <div class="team-card animate__animated">
@@ -309,7 +309,7 @@ const translations = {
     blogKicker: "Marketing &middot; Data &middot; Automation",
     blogTitle: "Featured articles",
     blogSubtitle: "The latest ideas and practical tools to improve your business with marketing, data and technology.",
-    blogMeta: "By TrendMakers · Digital Development · December 2026",
+    blogMeta: "By TrendMakers · Digital Development · January 2027",
     blogEyebrow: "Featured article",
     blogArticleTitle: "Is your website a storefront or a salesperson?",
     blogExcerpt: "Find where your website loses inquiries and what to improve. Includes practical examples and an interactive website review.",
@@ -345,7 +345,7 @@ const translations = {
     labelEmail: "Contact email",
     labelProblema: "Project:",
     submitButton: "Submit",
-    footerText: "&copy; 2026 TrendMakers. All rights reserved.",
+    footerText: "&copy; 2027 TrendMakers. All rights reserved.",
 
     teamDetails: `
       <div class="team-card animate__animated">

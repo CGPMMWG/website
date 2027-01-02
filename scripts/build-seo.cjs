@@ -189,7 +189,7 @@ function transform({html,page,lang,assets,config,graph,stamp,origin,cleanup}) {
     doc.querySelectorAll('nav a,nav .dropdown-toggle').forEach(el=>{
       for(const node of el.childNodes)if(node.nodeType===3&&labels[node.textContent.trim()])node.textContent=labels[node.textContent.trim()];
     });
-    doc.querySelectorAll('.case-footer-copy').forEach(el=>el.textContent='© 2026 TrendMakers. All rights reserved.');
+    doc.querySelectorAll('.case-footer-copy').forEach(el=>el.textContent='© 2027 TrendMakers. All rights reserved.');
     const alts={
       'BRAIN-BIENVENIDOS.png':'Artificial intelligence applied to business growth',
       'PRONTO.png':'Prontoled logo','LETRA.png':'Letratec logo','VCG IMAGEN.png':'GOPE Consulting logo',
